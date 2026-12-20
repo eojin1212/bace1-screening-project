@@ -1,5 +1,5 @@
 {
-  "status": "READY_FOR_USER_REVIEW_NOT_UPLOADED",
+  "status": "INITIAL_UPLOAD_7fe283c_SKILL_v1.4.1_UPDATE_PENDING_USER_PUSH",
   "generated_utc": "2026-12-20T05:14:12.768837+00:00",
   "selection_method": ".gitignore evaluated using existing pathspec.GitIgnoreSpec; no Git initialization, staging, commit or upload",
   "approved_report": {
@@ -2133,8 +2133,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3395,
-      "sha256": "2e39c71e0d7b73dace827df1e1b143b8fffafe70cef6bc471b2ad58926521589",
+      "bytes": 4390,
+      "sha256": "9f6d1b0f70e21928d1fe1b4bdae7d91a26a2c474e2389151f41fbd19a9fca51a",
       "role": "submission_or_reproducibility_support"
     },
     {
@@ -2577,8 +2577,8 @@
     },
     {
       "path": "skill/bace1-screening-report/references/final_submission_revision.md",
-      "bytes": 15365,
-      "sha256": "8ebdfd71bdaf76c7707ca8b61a393197a5396a856dadaf1278ce1f78bdf70f77",
+      "bytes": 15636,
+      "sha256": "58faab3917fb4e4b32a2a6d8445e189cb124e2b91d82f44d0931f407ec2b9a31",
       "role": "canonical_skill"
     },
     {
@@ -2727,8 +2727,8 @@
     },
     {
       "path": "skill/bace1-screening-report/SKILL.md",
-      "bytes": 4752,
-      "sha256": "9777ce2ef9373eb6bc7a9e6fed99009dc485b2641287f6eba5eba02eb6ec33c0",
+      "bytes": 6772,
+      "sha256": "575967aab03fb8d80b3e69e57ae587eb58855c1edf61c202dd929faa7bb00b62",
       "role": "canonical_skill"
     },
     {
@@ -2757,14 +2757,20 @@
     },
     {
       "path": "submission/README.md",
-      "bytes": 6733,
-      "sha256": "e94425c28c1890a65da1d5a6166ddcd391e5a2177cf8118717cad0860daecf84",
+      "bytes": 8079,
+      "sha256": "48ca3657632d68a5715985d35c3faf5f47b1ba5334b8893d16480de315780df2",
       "role": "submission_or_reproducibility_support"
     },
     {
       "path": "THIRD_PARTY_LICENSES.md",
       "bytes": 3866,
       "sha256": "35184f00aec716c091f93d4701105dcc3572fa79e4773f03c3783f6d54a64f54",
+      "role": "submission_or_reproducibility_support"
+    },
+    {
+      "path": "submission/reproduction_test_record.md",
+      "bytes": 2806,
+      "sha256": "60c3869add28a69962b7c4a654ca4bc7443a9011fd17005fdc21346074be2769",
       "role": "submission_or_reproducibility_support"
     }
   ],
@@ -6580,7 +6586,7 @@
       "reason": "local_helper_or_non_submission_root_file"
     }
   ],
-  "included_total_bytes": 150048292,
+  "included_total_bytes": 150055730,
   "excluded_total_bytes": 335715294,
   "note": "Included file list/totals omit this manifest itself to avoid a circular hash. Raw logs and local originals remain on disk. No physical staging copy or upload was performed.",
   "manifest_self": {
@@ -6595,5 +6601,37 @@
     "required_indexed_paths_present": 57,
     "no_original_files_deleted": true,
     "approved_report_unchanged": true
+  },
+  "post_upload_update_20261220": {
+    "previous_status": "READY_FOR_USER_REVIEW_NOT_UPLOADED",
+    "initial_upload_commit": "7fe283c (local checkout git log; push performed by user)",
+    "scope": "Report-request handling clarified in Skill/README; reproduction test record added. Approved report, research data, figures, models and scripts unchanged.",
+    "updated_files": [
+      {
+        "path": "README.md",
+        "old_sha256": "2e39c71e0d7b73dace827df1e1b143b8fffafe70cef6bc471b2ad58926521589",
+        "new_sha256": "9f6d1b0f70e21928d1fe1b4bdae7d91a26a2c474e2389151f41fbd19a9fca51a"
+      },
+      {
+        "path": "skill/bace1-screening-report/SKILL.md",
+        "old_sha256": "9777ce2ef9373eb6bc7a9e6fed99009dc485b2641287f6eba5eba02eb6ec33c0",
+        "new_sha256": "575967aab03fb8d80b3e69e57ae587eb58855c1edf61c202dd929faa7bb00b62"
+      },
+      {
+        "path": "skill/bace1-screening-report/references/final_submission_revision.md",
+        "old_sha256": "8ebdfd71bdaf76c7707ca8b61a393197a5396a856dadaf1278ce1f78bdf70f77",
+        "new_sha256": "58faab3917fb4e4b32a2a6d8445e189cb124e2b91d82f44d0931f407ec2b9a31"
+      },
+      {
+        "path": "submission/README.md",
+        "old_sha256": "e94425c28c1890a65da1d5a6166ddcd391e5a2177cf8118717cad0860daecf84",
+        "new_sha256": "48ca3657632d68a5715985d35c3faf5f47b1ba5334b8893d16480de315780df2"
+      }
+    ],
+    "added_files": [
+      "submission/reproduction_test_record.md"
+    ],
+    "included_file_count_with_manifest": 453,
+    "revised_skill_reproduction_tested": false
   }
 }
