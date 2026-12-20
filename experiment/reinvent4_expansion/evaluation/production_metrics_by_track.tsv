@@ -1,0 +1,6 @@
+track	prod_wall_seconds	prod_peak_vram_mib	prod_raw_generated	prod_validity_pct	prod_uniqueness_pct	prod_strict_novel	prod_strict_novelty_pct	prod_gnn2_pct	prod_gnn3_pct	prod_mandatory_count	prod_tier1_count	prod_tier1_pct	prod_tier1_gnn3_count	prod_tier1_per_min	prod_novel_scaf_vs185	prod_tier1_unique_scaf	prod_intdiv1	prod_nn_tan_185_med	prod_nn_tan_bace_med	prod_sa_med	integ_strict_novel	integ_tier1_count	integ_tier1_gnn3_count	integ_tier1_unique_scaf
+A1_Scaffold	120.48	3920	2150	86.14	54.27	990	98.51	68.7	44.7	311	218	22.0	135	108.6	141	61	0.841	0.5185	0.2453	3.033	1570	343	212	88
+A2_ScafGen	124.22	3842	2150	97.44	63.44	1221	91.87	64.1	40.5	430	276	22.6	160	133.3	309	116	0.8374	0.5714	0.25	2.973	1767	412	236	153
+B1_MMP	138.87	5922	2700	98.52	69.17	1672	90.87	76.6	47.9	750	519	31.0	284	224.2	582	258	0.8397	0.7239	0.25	2.941	2543	779	420	342
+B2_MedSim	144.62	5948	2700	98.59	89.97	2263	94.49	59.1	34.0	668	397	17.5	190	164.7	1321	264	0.8424	0.5469	0.2574	2.806	3661	655	322	399
+C_DeNovo	355.67	2902	16000	97.49	99.96	15314	98.21	38.4	22.1	1217	656	4.3	288	110.7	14251	634	0.8783	0.2353	0.2472	3.074	16529	663	289	641

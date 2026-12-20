@@ -1,0 +1,141 @@
+{
+  "created_utc": "2026-12-15T02:40:14.155647+00:00",
+  "os_and_gpu": {
+    "os": "Windows 11 (10.0.26300)",
+    "gpu": "NVIDIA GeForce RTX 4060 8GB"
+  },
+  "environments": {
+    "bace-env": {
+      "python": "3.12.10",
+      "torch": "2.3.0+cpu",
+      "dgl": "2.2.1",
+      "dgllife": "0.3.2",
+      "rdkit": "2026.09.2",
+      "lockfile": "experiment/final_audit_remediation/reproducibility/requirements_bace_env.txt"
+    },
+    "admet-gpu-env": {
+      "python": "3.12.10",
+      "torch": "2.14.1+cu130",
+      "admet_ai": "2.0.1",
+      "chemprop": "2.3.1",
+      "rdkit": "2026.09.2",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "lockfile": "experiment/final_audit_remediation/reproducibility/requirements_admet_gpu_env.txt"
+    },
+    "reinvent4-gpu-env": {
+      "python": "3.12.10",
+      "torch": "2.12.0+cu126",
+      "reinvent": "4.8.24",
+      "rdkit": "2026.09.3",
+      "scipy": "1.18.1",
+      "lockfile": "experiment/final_audit_remediation/reproducibility/requirements_reinvent4_gpu_env.txt"
+    },
+    "rdkit_patch_note": "bace-env & admet-gpu-env use RDKit 2026.09.2 while reinvent4-gpu-env uses RDKit 2026.09.3; all downstream Tier 1 evaluation, standardization, and docking used admet-gpu-env (RDKit 2026.09.2) uniformly."
+  },
+  "docker_gnina": {
+    "image_tag": "gnina/gnina:v1.3.3",
+    "image_id": "9da3dc61eef2",
+    "digest": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2"
+  },
+  "verified_seeds": {
+    "bace_gnn_checkpoints_training_metadata": 2026,
+    "bace_sample_and_admet_scaffold_split": 20261213,
+    "gnina_all_gate2_gate3_5HU1_4DJV_docking_exact": 20261213,
+    "erratum_note": "final_denovo_optionC_report.md line 8 erroneously typed seed=42; all 4 docking scripts and all JSON logs used seed=20261213.",
+    "reinvent4_pilots": {
+      "A1": 20261214,
+      "A2": 20261215,
+      "B1": 20261216,
+      "B2": 20261217,
+      "C_TL": 20261218,
+      "C_RL": 20261219
+    },
+    "reinvent4_production": {
+      "A1": 20261221,
+      "A2": 20261222,
+      "B1": 20261223,
+      "B2": 20261224,
+      "C_TL": 20261225,
+      "C_RL_S1": 20261226,
+      "C_RL_S2": 20261227
+    }
+  },
+  "model_checksums": {
+    "bace_gnn_sha256": {
+      "gcn": "90ce114874d85f4690c2e318850e485e857643669b3785c351375a545acbbb92",
+      "gat": "a670ef119a9d3e2b8e7c41ef18db9e59d7afba80135f0a7d24db22c6a3ea454c",
+      "attentivefp": "c057244fc8061ef0931072416e996f6b56e6ccca727ea938189d15c89a27f200"
+    },
+    "reinvent4_priors_sha256": {
+      "reinvent.prior": "b6513ec6dbc54c87ea45cdbf9b4aaefadd7652548b74175366b27f12ec5732fe",
+      "mol2mol_scaffold.prior": "1040732985249cfb011ce2b775a350439f66dd734f131390e9c71d10f3df3f63",
+      "mol2mol_scaffold_generic.prior": "3f9228117d58535398a4e0cba47fa99f415109310658f2f2c661ddce1a9f380c",
+      "mol2mol_mmp.prior": "840dcd7c3ecf2dff999a93315524831e38ef0d0c802857a069d0d961f872f0b1",
+      "mol2mol_medium_similarity.prior": "a0f40a2fb4baedaf51ae199bb38a61a8c8d26f03062977eaf06e34079e9f22ca"
+    }
+  },
+  "portable_templates_count": 15,
+  "portable_templates": [
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackA1_m2m_scaffold.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackA1_m2m_scaffold.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackA2_m2m_scafgen.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackA2_m2m_scafgen.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackB1_m2m_mmp.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackB1_m2m_mmp.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackB2_m2m_medsim.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackB2_m2m_medsim.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackC_rl.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackC_rl.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/pilots/trackC_tl.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pilots/trackC_tl.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackA1_m2m_scaffold.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackA1_m2m_scaffold.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackA2_m2m_scafgen.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackA2_m2m_scafgen.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackB1_m2m_mmp.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackB1_m2m_mmp.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackB2_m2m_medsim.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackB2_m2m_medsim.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackC_rl_stage1.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackC_rl_stage1.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackC_rl_stage2.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackC_rl_stage2.toml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/configs/production/prod_trackC_tl.toml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/production/prod_trackC_tl.toml"
+    },
+    {
+      "source": "experiment/final_candidates_optionC/visualizations/inspect_rep4_in_pymol.pml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pymol/inspect_chembl_rep4_in_pymol_portable.pml"
+    },
+    {
+      "source": "experiment/reinvent4_expansion/final_denovo_optionC/visualizations/inspect_denovo_rep4_in_pymol.pml",
+      "portable": "experiment/final_audit_remediation/reproducibility/portable_configs/pymol/inspect_denovo_rep4_in_pymol_portable.pml"
+    }
+  ]
+}

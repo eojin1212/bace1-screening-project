@@ -1,0 +1,59 @@
+{
+  "source": "C:\\Users\\DS\\deep-learning\\chembl_37_id_smiles\\chembl_37_id_smiles.txt",
+  "output": "C:\\Users\\DS\\deep-learning\\experiment\\chembl_ro5_unique.tsv",
+  "mode": "full",
+  "criteria": "retain structures satisfying at least 3 of the 4 Lipinski Rule-of-Five limits",
+  "sample_limit_rows": null,
+  "input_rows": 2897819,
+  "counts": {
+    "input_rows": 2897819,
+    "valid_smiles": 2897804,
+    "unique_valid_structures": 2897639,
+    "ro5_pass_unique": 2501910,
+    "cyclic_ro5_pass": 2480952,
+    "ro5_excluded_more_than_one_violation": 395729,
+    "acyclic_ro5_pass": 20958,
+    "duplicate_valid_structures": 165,
+    "invalid_smiles": 15
+  },
+  "failure_counts_nonexclusive": {
+    "MW>500": 646655,
+    "HBD>5": 113437,
+    "HBA>10": 127177,
+    "LogP>5": 548399,
+    "invalid_or_empty_smiles": 15
+  },
+  "condition_pass_counts_unique_valid": {
+    "0": 5774,
+    "1": 88188,
+    "2": 301767,
+    "3": 544474,
+    "4": 1957436
+  },
+  "condition_pass_counts_retained": {
+    "3": 544474,
+    "4": 1957436
+  },
+  "condition_pass_counts_excluded": {
+    "0": 5774,
+    "1": 88188,
+    "2": 301767
+  },
+  "ro5_thresholds_inclusive": {
+    "MW_max": 500.0,
+    "LogP_max": 5.0,
+    "HBD_max": 5,
+    "HBA_max": 10
+  },
+  "duplicate_key": "RDKit canonical isomeric SMILES after sanitization; first row retained",
+  "standardization": "No salt, tautomer, charge, or parent-compound standardization",
+  "rdkit_version": "2026.09.2",
+  "elapsed_seconds": 2044.971,
+  "rows_per_second": 1417.05,
+  "unique_cyclic_murcko_scaffolds": 781759,
+  "cyclic_scaffold_molecules": 2480952,
+  "scaffold_singleton_count": 513074,
+  "scaffold_singleton_fraction": 0.6563071227833642,
+  "top_10_scaffold_molecule_fraction": 0.037771790828681893,
+  "scaffold_entropy_nats": 12.150188231744812
+}

@@ -1,0 +1,7 @@
+compound_id	isomer_id	n_isomers_for_compound	n_conformers	formal_charge_pH5	isomer_smiles_neutral	isomer_smiles_pH5	best_conformer_instance_id	CNN_VS	CNNaffinity	CNNscore	Vina_neg	minimizedAffinity	ASP93_dist_A	ASP289_dist_A
+Verubecestat	Verubecestat__iso1	1	2	1	CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O	CN1C(=[NH+][C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O)N	Verubecestat__iso1__c2	4.0404	6.5935	0.6128	9.23	-9.23	4.67	3.23
+Lanabecestat	Lanabecestat__iso1	1	2	1	CC#Cc1cncc(-c2ccc3c(c2)[C@@]2(N=C(C)C(N)=N2)[C@]2(CC[C@H](OC)CC2)C3)c1	CC#Cc1cncc(c2ccc3c(c2)[C@@]2(N=C(C)C(=[NH+]2)N)[C@]2(CC[C@H](OC)CC2)C3)c1	Lanabecestat__iso1__c1	6.2066	7.287	0.8517	10.033	-10.033	2.88	2.82
+Atabecestat	Atabecestat__iso1	1	2	1	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(N)=N1	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(=[NH+]1)N	Atabecestat__iso1__c2	4.6717	6.6442	0.7031	8.09	-8.09	4.99	6.49
+Elenbecestat	Elenbecestat__iso1	1	1	1	C[C@H]1OC[C@]2(c3cc(NC(=O)c4cnc(C(F)F)cn4)ccc3F)N=C(N)SC[C@H]12	C[C@H]1OC[C@]2(c3cc(NC(=O)c4cnc(C(F)F)cn4)ccc3F)[NH+]=C(N)SC[C@H]12	Elenbecestat__iso1__c1	6.2245	7.0407	0.8841	9.151	-9.151	2.81	3.13
+Umibecestat	Umibecestat__iso1	1	1	1	C[C@@]1(c2nc(NC(=O)c3ncc(C(F)(F)F)cc3Cl)ccc2F)CO[C@@](C)(C(F)(F)F)C(N)=N1	C[C@@]1(c2nc(NC(=O)c3ncc(C(F)(F)F)cc3Cl)ccc2F)CO[C@@](C)(C(F)(F)F)C(=[NH+]1)N	Umibecestat__iso1__c1	3.9692	7.24	0.5482	9.23	-9.23	4.63	2.94
+LY2811376	LY2811376__iso1	1	2	1	C[C@@]1(c2cc(-c3cncnc3)c(F)cc2F)CCSC(N)=N1	C[C@@]1(c2cc(c3cncnc3)c(F)cc2F)CCSC(=[NH+]1)N	LY2811376__iso1__c1	6.6836	6.9793	0.9576	8.113	-8.113	2.88	3.12

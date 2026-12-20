@@ -1,0 +1,138 @@
+{
+  "author": "Codex",
+  "scope": "User-authorized eight corrections; no Solar/API call",
+  "changes": [
+    {
+      "item": 7,
+      "line_before": 9,
+      "old_fragment": "REINVENT4는 Part 1에서 선별된 ChEMBL Option C 185종을 출발 시드로 활용하여 신규 화학 공간을 확장한 뒤 두 후보군을 통합하였다. 즉 Part 2는 Part 1과 분리된 독립 실행이 아니라, Part 1의 ChEMBL Option C 185종을 Prior·RL 시드로 재사용하여 생성물을 다시 통합한 구조이다.",
+      "new_fragment": "REINVENT4는 Part 1 후보군에서 전략별로 구성한 입력 자료로 화학 공간을 확장한 뒤 두 후보군을 통합하였다."
+    },
+    {
+      "item": 1,
+      "line_before": 11,
+      "old_fragment": "QED·LLE·hERG·Tier C1 친화도 차이는 보정 후 소멸하였다.",
+      "new_fragment": "QED·LLE·hERG·Tier C1 친화도 차이는 골격 단위 보정 후 통계적 유의성이 확인되지 않았다."
+    },
+    {
+      "item": 1,
+      "line_before": 308,
+      "old_fragment": "QED·LLE·hERG·Tier C1 친화도 차이는 보정 후 소멸하였다.",
+      "new_fragment": "QED·LLE·hERG·Tier C1 친화도 차이는 골격 단위 보정 후 통계적 유의성이 확인되지 않았다."
+    },
+    {
+      "item": 7,
+      "line_before": 31,
+      "old_fragment": "REINVENT4로 생성한 신규 화합물군에서 출발하는 Part 2는 Part 1에서 선별된 ChEMBL Option C 185종을 Prior 및 RL 시드로 삼아 신규 화학 공간을 확장한 뒤, 두 후보군을 통합하여 최종 647종을 구성하였다. Part 2는 Part 1과 별도 독립 실행이 아니라, Part 1의 ChEMBL Option C 185종을 Prior 및 RL 시드로 삼아 생성된 결과물을 통합한 구조이다.",
+      "new_fragment": "Part 2는 Part 1 후보군에서 전략별로 구성한 입력을 이용해 분자를 생성하고, 최종 생성 후보를 Part 1 후보와 통합하여 647종을 구성하였다. 전략별 직접 입력의 구성은 6.1절에 제시하였다."
+    },
+    {
+      "item": 7,
+      "line_before": 41,
+      "old_fragment": "ChEMBL Option C 185종을 시드로 신규 스캐폴드 생성",
+      "new_fragment": "Part 1 후보군의 전략별 입력으로 화학 공간 확장"
+    },
+    {
+      "item": 2,
+      "line_before": 134,
+      "old_fragment": "P10–90/perceptron 범위·중앙값",
+      "new_fragment": "P10–90 범위·P25–75 사분위 범위·중앙값"
+    },
+    {
+      "item": 8,
+      "line_before": 150,
+      "old_fragment": "5HU1의 공결정 리간드 66F는 처음에 고리 퍼커(ring pucker, 포화고리의 3차원 형태 유연성을 열거하는 설정)를 1개로 두고 시도했을 때 RMSD가 2.307~7.131 Å로 넓게 퍼져 포즈를 재현하지 못했다. 이는 포화고리 결합체의 단일 컨포머 한계 때문이다. 이후 ring_puckers를 2개로 늘려 다시 시도한 결과, RMSD 0.308~0.949 Å로 재현에 성공했고, 이 경험을 바탕으로 본 도킹 프로토콜에는 ring_puckers=2를 고정하였다.",
+      "new_fragment": "5HU1의 공결정 리간드 66F는 고리 형태 탐색을 2개로 설정했을 때, 비교 조건인 Asp93 양성자화·새로 생성한 입력에서 RMSD 0.308 Å, 최종 주 조건인 Asp289 양성자화·결정 고리 통제 입력에서 0.949 Å를 보였다. 두 값은 입력과 양성자화 조건이 다른 결과이며, 본 도킹에는 고리 형태 탐색 2개를 적용하였다."
+    },
+    {
+      "item": 8,
+      "line_before": 161,
+      "old_fragment": "ring_puckers=1: 2.307~7.131 Å 실패 → ring_puckers=2: 0.308~0.949 Å 재현 성공",
+      "new_fragment": "고리 탐색 2개: 비교 Asp93 양성자화·새 생성 입력 0.308 Å; 최종 Asp289 양성자화·결정 고리 통제 입력 0.949 Å"
+    },
+    {
+      "item": 7,
+      "line_before": 185,
+      "old_fragment": "REINVENT4는 Part 1(ChEMBL Option C 185종)을 출발 시드로 활용하여 신규 화학 공간을 확장한 뒤 두 후보군을 통합하는 방식으로 진행되었다.",
+      "new_fragment": "Track A는 핵심 43개 구조, Track B는 Option C 185종을 표준화·비이성질체 중복 제거한 180개 구조를 직접 입력으로 사용했다. Track C는 이 180개를 학습 153개·검증 27개로 나눠 전이학습하고 초기 RL 메모리에 핵심 43개 구조를 사용했다."
+    },
+    {
+      "item": 3,
+      "line_before": 189,
+      "old_fragment": "Track별 Option C 기여는 Track A 132종, Track B 285종, Track C 52종이었다.",
+      "new_fragment": "트랙 소속을 중복 허용하면 A 132종·B 285종·C 52종으로, A/B 공통 7종을 포함한다. 그림 5는 공통 7종을 A에 배정한 배타 집계(A 132·B 278·C 52, 합계 462종)를 사용했다."
+    },
+    {
+      "item": 1,
+      "line_before": 201,
+      "old_fragment": "보정 후 통계적 유의성이 사라진 지표들",
+      "new_fragment": "보정 후 통계적 유의성이 확인되지 않은 지표들"
+    },
+    {
+      "item": 1,
+      "line_before": 201,
+      "old_fragment": "Option C QED는 스캐폴드 중앙값 p=0.893으로 소멸했고, 5HU1 LLE_CNN은 p=0.103으로 소멸하였다.",
+      "new_fragment": "Option C QED와 5HU1 LLE_CNN의 스캐폴드 중앙값 비교는 각각 p=0.893과 p=0.103으로, 이 분석에서 차이의 통계적 유의성이 확인되지 않았다."
+    },
+    {
+      "item": 1,
+      "line_before": 217,
+      "old_fragment": "→ 소멸",
+      "new_fragment": "→ 통계적 유의성 미확인"
+    },
+    {
+      "item": 1,
+      "line_before": 218,
+      "old_fragment": "→ 소멸",
+      "new_fragment": "→ 통계적 유의성 미확인"
+    },
+    {
+      "item": 5,
+      "line_before": 249,
+      "old_fragment": "Asp 접촉은 ≤ 3.5 Å 기준의 촉매 Asp93·Asp289 접촉 양상을",
+      "new_fragment": "Asp 접촉은 각 수용체의 Asp93·Asp289 OD1/OD2와 리간드 N/O 사이 최소거리 ≤ 3.5 Å를 기준으로 하며, 접촉 양상을"
+    },
+    {
+      "item": 4,
+      "line_before": 265,
+      "old_fragment": "두 상태 모두 Asp 접촉, 4DJV 이중 확인",
+      "new_fragment": "5HU1·4DJV 모두 Asp 단일 접촉"
+    },
+    {
+      "item": 6,
+      "line_before": 268,
+      "old_fragment": "신규 골격, Joint Pareto P3·4DJV 이중 확인, LLE 3.72.",
+      "new_fragment": "Joint Pareto P3·두 상태 친화도 기준 충족, 5HU1 Asp 단일 접촉·4DJV Asp 접촉 없음, LLE 3.72."
+    },
+    {
+      "item": 6,
+      "line_before": 270,
+      "old_fragment": "순수 신규 골격, 4DJV 이중 확인·LLE 6.30(최고), 양 상태 접촉 없음.",
+      "new_fragment": "두 상태 친화도 기준 충족·LLE 6.30(대표 8종 중 최고), 양 상태 Asp 접촉 없음."
+    },
+    {
+      "item": 5,
+      "line_before": 271,
+      "old_fragment": "4DJV 이중 접촉, LLE 2.73.",
+      "new_fragment": "4DJV Asp 이중 근접(3.01/3.47 Å), LLE 2.73."
+    },
+    {
+      "item": 5,
+      "line_before": 274,
+      "old_fragment": "report/figures/fig_08_denovo_rep4_structures_and_poses.png",
+      "new_fragment": "report/preimplementation/v140/figures/fig_08_denovo_rep4_structures_and_poses.png"
+    },
+    {
+      "item": 8,
+      "line_before": 294,
+      "old_fragment": "GNN의 학습역 근접성을 평가하기 위해 MoleculeNet BACE 1,512종(원시 1,513행)을 참조 데이터로 사용하였다. 그러나 MoleculeNet BACE 1,512종은 사전학습 GNN의 \"확정된 실제 학습셋\"이 아니라, 적용 가능 영역(AD) 평가용 대표 벤치마크 참조 데이터로 보는 것이 정확하다.",
+      "new_fragment": "AD 평가는 MoleculeNet BACE 원입력 1,513행을 참조하였다. 표준화 후 고유 모체 1,512종은 별도의 중복 제거 기준이며, 이 참조 자료가 사전학습 GNN의 확정된 실제 학습셋을 뜻하지는 않는다."
+    },
+    {
+      "item": 7,
+      "line_before": 308,
+      "old_fragment": "Part 1에서 선별된 Option C 185종을 출발 시드로, REINVENT4 기반 신규 생성 화합물군에서 출발하는 Part 2에서 신규 화학 공간을 확장한 뒤",
+      "new_fragment": "Part 1의 후보군에서 전략별 입력을 구성하여 REINVENT4로 화학 공간을 확장한 뒤"
+    }
+  ]
+}

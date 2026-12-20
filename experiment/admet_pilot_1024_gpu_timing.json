@@ -1,0 +1,38 @@
+{
+  "tag": "gpu",
+  "python": "3.12.10",
+  "torch": "2.14.1+cu130",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4060",
+  "device_used": "cuda",
+  "admet_ai": "2.0.1",
+  "chemprop": "2.3.1",
+  "rdkit": "2026.09.2",
+  "num_workers": 0,
+  "batch_size": 64,
+  "include_drugbank": true,
+  "n_valid": 1024,
+  "n_columns": 104,
+  "peak_vram_mb": 57.83,
+  "timing_seconds": {
+    "model_load": 0.094,
+    "smiles_to_mol": 0.235,
+    "physchem_rdkit": 5.284,
+    "dataloader_build": 0.001,
+    "ensemble_inference": 9.948,
+    "drugbank_percentiles": 1.609,
+    "core_without_drugbank": 15.468,
+    "total_predict": 17.077
+  },
+  "throughput_mol_per_sec": {
+    "total_predict": 59.96,
+    "core_without_drugbank": 66.2,
+    "ensemble_inference_only": 102.93
+  },
+  "extrapolated_419865_hours": {
+    "total_predict": 1.95,
+    "core_without_drugbank": 1.76,
+    "ensemble_inference_only": 1.13
+  },
+  "output_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_pilot_1024_gpu.tsv"
+}

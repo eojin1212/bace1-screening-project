@@ -1,0 +1,302 @@
+{
+  "scope": "report figure definitions and stored-coordinate consistency, not docking rerun",
+  "status": "PASS",
+  "errors": [],
+  "figures": 8,
+  "pose_checks": [
+    {
+      "candidate_id": "CHEMBL6193479",
+      "state": "5HU1",
+      "distance_raw": [
+        3.2948570925003717,
+        4.582222698647458
+      ],
+      "source_tsv_rounded": [
+        3.29,
+        4.58
+      ],
+      "max_abs_delta_A": 0.004857092500371696,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL4209360",
+      "state": "5HU1",
+      "distance_raw": [
+        3.218300248578432,
+        3.818455989009169
+      ],
+      "source_tsv_rounded": [
+        3.22,
+        3.82
+      ],
+      "max_abs_delta_A": 0.0016997514215679743,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL5925403",
+      "state": "5HU1",
+      "distance_raw": [
+        3.4389016197035933,
+        5.745756622934877
+      ],
+      "source_tsv_rounded": [
+        3.44,
+        5.75
+      ],
+      "max_abs_delta_A": 0.0042433770651229,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL3965121",
+      "state": "5HU1",
+      "distance_raw": [
+        2.3616208374758227,
+        2.493590259044174
+      ],
+      "source_tsv_rounded": [
+        2.36,
+        2.49
+      ],
+      "max_abs_delta_A": 0.0035902590441736493,
+      "flags": [
+        1,
+        1
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_21483",
+      "state": "5HU1",
+      "distance_raw": [
+        3.4431884090185965,
+        4.128805547613014
+      ],
+      "source_tsv_rounded": [
+        3.44,
+        4.13
+      ],
+      "max_abs_delta_A": 0.0031884090185965164,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_19966",
+      "state": "5HU1",
+      "distance_raw": [
+        3.4713188343913335,
+        2.9224666037441733
+      ],
+      "source_tsv_rounded": [
+        3.47,
+        2.92
+      ],
+      "max_abs_delta_A": 0.0024666037441734012,
+      "flags": [
+        1,
+        1
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_18642",
+      "state": "5HU1",
+      "distance_raw": [
+        4.296844030215665,
+        4.459592741495572
+      ],
+      "source_tsv_rounded": [
+        4.3,
+        4.46
+      ],
+      "max_abs_delta_A": 0.0031559697843350776,
+      "flags": [
+        0,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_21341",
+      "state": "5HU1",
+      "distance_raw": [
+        3.8853026252790133,
+        5.749488854672213
+      ],
+      "source_tsv_rounded": [
+        3.89,
+        5.75
+      ],
+      "max_abs_delta_A": 0.004697374720986858,
+      "flags": [
+        0,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL6193479",
+      "state": "4DJV",
+      "distance_raw": [
+        3.304133319041471,
+        2.8708199873903615
+      ],
+      "source_tsv_rounded": [
+        3.3,
+        2.87
+      ],
+      "max_abs_delta_A": 0.004133319041470962,
+      "flags": [
+        1,
+        1
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL4209360",
+      "state": "4DJV",
+      "distance_raw": [
+        3.4119603133682563,
+        6.133475603603555
+      ],
+      "source_tsv_rounded": [
+        3.41,
+        6.13
+      ],
+      "max_abs_delta_A": 0.003475603603555477,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL5925403",
+      "state": "4DJV",
+      "distance_raw": [
+        4.7215628408398835,
+        4.293443636523019
+      ],
+      "source_tsv_rounded": [
+        4.72,
+        4.29
+      ],
+      "max_abs_delta_A": 0.0034436365230190447,
+      "flags": [
+        0,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "CHEMBL3965121",
+      "state": "4DJV",
+      "distance_raw": [
+        2.9100417763324278,
+        2.848238743504483
+      ],
+      "source_tsv_rounded": [
+        2.91,
+        2.85
+      ],
+      "max_abs_delta_A": 0.0017612564955169496,
+      "flags": [
+        1,
+        1
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_21483",
+      "state": "4DJV",
+      "distance_raw": [
+        5.4835532513143335,
+        7.258674580803303
+      ],
+      "source_tsv_rounded": [
+        5.48,
+        7.26
+      ],
+      "max_abs_delta_A": 0.003553251314333039,
+      "flags": [
+        0,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_19966",
+      "state": "4DJV",
+      "distance_raw": [
+        2.852392753461557,
+        6.901352796372607
+      ],
+      "source_tsv_rounded": [
+        2.85,
+        6.9
+      ],
+      "max_abs_delta_A": 0.0023927534615570956,
+      "flags": [
+        1,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_18642",
+      "state": "4DJV",
+      "distance_raw": [
+        3.750058746206519,
+        7.067982342932102
+      ],
+      "source_tsv_rounded": [
+        3.75,
+        7.07
+      ],
+      "max_abs_delta_A": 0.0020176570678982486,
+      "flags": [
+        0,
+        0
+      ],
+      "flags_match": true
+    },
+    {
+      "candidate_id": "DENOVO_21341",
+      "state": "4DJV",
+      "distance_raw": [
+        3.0080437097888058,
+        3.469569506437361
+      ],
+      "source_tsv_rounded": [
+        3.01,
+        3.47
+      ],
+      "max_abs_delta_A": 0.001956290211194034,
+      "flags": [
+        1,
+        1
+      ],
+      "flags_match": true
+    }
+  ],
+  "max_distance_deviation_A": 0.004857092500371696,
+  "rdkit_runtime": "2022.09.5",
+  "PCA_variance_ratio": [
+    0.10373676074628256,
+    0.04202221665288398
+  ]
+}

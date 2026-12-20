@@ -1,0 +1,205 @@
+run_type = "staged_learning"
+device = "cuda:0"
+tb_logdir = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/production/prod_trackC_denovo/tb_rl_s2"
+json_out_config = "{{REPO_ROOT}}/experiment/reinvent4_expansion/configs/production/prod_trackC_rl_stage2_resolved.json"
+
+[parameters]
+summary_csv_prefix = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/production/prod_trackC_denovo/summary_stage2"
+use_checkpoint = true
+purge_memories = false
+prior_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/priors/reinvent.prior"
+agent_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/production/prod_trackC_denovo/stage1.chkpt"
+batch_size = 64
+randomize_smiles = true
+
+[learning_strategy]
+type = "dap"
+sigma = 128
+rate = 0.0001
+
+[diversity_filter]
+type = "IdenticalMurckoScaffold"
+bucket_size = 20
+minscore = 0.4
+
+[[stage]]
+chkpt_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/production/prod_trackC_denovo/stage2.chkpt"
+termination = "simple"
+max_score = 0.99
+min_steps = 150
+max_steps = 150
+
+[stage.scoring]
+type = "geometric_mean"
+parallel = 1
+
+[[stage.scoring.component]]
+[stage.scoring.component.ExternalProcess]
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "BACE1_Mean_Sigmoid"
+weight = 2.0
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "bace_mean_sigmoid"
+transform.type = "sigmoid"
+transform.low = 0.20
+transform.high = 0.65
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "BACE1_Vote_Frac"
+weight = 1.5
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "bace_vote_frac"
+transform.type = "sigmoid"
+transform.low = 0.30
+transform.high = 0.95
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "BBB_Martins"
+weight = 1.5
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "BBB_Martins"
+transform.type = "sigmoid"
+transform.low = 0.55
+transform.high = 0.85
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "AMES"
+weight = 1.2
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "AMES"
+transform.type = "reverse_sigmoid"
+transform.low = 0.20
+transform.high = 0.52
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "hERG"
+weight = 1.2
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "hERG"
+transform.type = "reverse_sigmoid"
+transform.low = 0.35
+transform.high = 0.75
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "Solubility_AqSolDB"
+weight = 0.8
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "Solubility_AqSolDB"
+transform.type = "sigmoid"
+transform.low = -5.5
+transform.high = -3.5
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "Caco2_Wang"
+weight = 0.8
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "Caco2_Wang"
+transform.type = "sigmoid"
+transform.low = -5.35
+transform.high = -4.65
+transform.k = 0.40
+
+[[stage.scoring.component.ExternalProcess.endpoint]]
+name = "ADMET_Alert_Clean"
+weight = 1.0
+params.executable = "{{REPO_ROOT}}/reinvent4-gpu-env/Scripts/python.exe"
+params.args = "{{REPO_ROOT}}/experiment/reinvent4_expansion/scripts/score_bridge_client.py"
+params.property = "admet_alert_pass"
+transform.type = "sigmoid"
+transform.low = 0.10
+transform.high = 0.90
+transform.k = 0.50
+
+[[stage.scoring.component]]
+[stage.scoring.component.MolecularWeight]
+[[stage.scoring.component.MolecularWeight.endpoint]]
+name = "MW"
+weight = 0.7
+transform.type = "double_sigmoid"
+transform.low = 280.0
+transform.high = 490.0
+transform.coef_div = 500.0
+transform.coef_si = 25.0
+transform.coef_se = 25.0
+
+[[stage.scoring.component]]
+[stage.scoring.component.TPSA]
+[[stage.scoring.component.TPSA.endpoint]]
+name = "TPSA"
+weight = 0.7
+transform.type = "double_sigmoid"
+transform.low = 45.0
+transform.high = 88.0
+transform.coef_div = 100.0
+transform.coef_si = 20.0
+transform.coef_se = 20.0
+
+[[stage.scoring.component]]
+[stage.scoring.component.SlogP]
+[[stage.scoring.component.SlogP.endpoint]]
+name = "SlogP"
+weight = 0.6
+transform.type = "double_sigmoid"
+transform.low = 1.0
+transform.high = 4.6
+transform.coef_div = 5.0
+transform.coef_si = 15.0
+transform.coef_se = 15.0
+
+[[stage.scoring.component]]
+[stage.scoring.component.HBondDonors]
+[[stage.scoring.component.HBondDonors.endpoint]]
+name = "HBD"
+weight = 0.6
+transform.type = "reverse_sigmoid"
+transform.low = 2.0
+transform.high = 3.5
+transform.k = 0.50
+
+[[stage.scoring.component]]
+[stage.scoring.component.QED]
+[[stage.scoring.component.QED.endpoint]]
+name = "QED"
+weight = 0.8
+transform.type = "sigmoid"
+transform.low = 0.45
+transform.high = 0.75
+transform.k = 0.40
+
+[[stage.scoring.component]]
+[stage.scoring.component.SAScore]
+[[stage.scoring.component.SAScore.endpoint]]
+name = "SAScore"
+weight = 0.8
+transform.type = "reverse_sigmoid"
+transform.low = 2.5
+transform.high = 4.8
+transform.k = 0.40
+
+[[stage.scoring.component]]
+[stage.scoring.component.custom_alerts]
+[[stage.scoring.component.custom_alerts.endpoint]]
+name = "Reactive_SMARTS"
+params.smarts = [
+    "[*;r{8-17}]",
+    "[#8][#8]",
+    "[#6;+]",
+    "[#16][#16]",
+    "[#7;!n][S;!$(S(=O)=O)]",
+    "C#C"
+]
+

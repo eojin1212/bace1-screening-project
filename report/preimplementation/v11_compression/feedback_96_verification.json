@@ -1,0 +1,1716 @@
+{
+  "scope": "external detailed checklist; not a narrative outline",
+  "total": 96,
+  "R": 88,
+  "M": 8,
+  "report_application_verified": 0,
+  "records": [
+    {
+      "id": "M1",
+      "original_feedback_row": "| **M1** | `8.1절` | 과학적 오류 | `Low AD (<0.25) 83.3%`를 *\"유사한 화학 공간에 집중\"* 으로 역전 서술 → **참조 구조 유사성이 낮아 외삽 위험을 주의할 집단**으로 정정. 실제 GNN 학습셋/학습영역 이탈 확정과 동일시하지 않음 | 8장 검토 확정(R4-25), AD 실제입력1513 확인 / 본문 반영 대기 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        339
+      ],
+      "v10_finding": "Low AD를 참조 유사도 낮음/외삽 위험으로 설명하며 실제 학습역과 구분함.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M2",
+      "original_feedback_row": "| **M2** | `7.3절` 표 7 하단 해설 | 과학적 오류 | `CHEMBL4209360` 4DJV Asp 접촉을 본문에서 *\"이중\"* 으로 오기 → 표 7(`단일 / 단일`)과 일치하도록 **단일 접촉**으로 정정 | 7장 검토 확정(R4-22), 본문·그림 반영 대기 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        327
+      ],
+      "v10_finding": "4209360의 4DJV 단일 접촉과 표7 일치.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M3",
+      "original_feedback_row": "| **M3** | `7.2절` | 과학적 모순 | `CHEMBL3965121` 앞뒤 문장 모순(*\"혼입 가능성이 배제된 상태\"* vs *\"완전히 배제 불가\"*) → **\"본 연구 외부 보정·Lockbox 분할에서 제외된 상태\"** 로 통일 | 7장 검토 확정(R4-17), 본문 반영 대기; 두 화합물의 서로 다른 이력 구분 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        276
+      ],
+      "v10_finding": "외부 분할 제외와 사전학습 미상은 구분하나 모순 정정 지시문과 혼동되는 표현이 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M4",
+      "original_feedback_row": "| **M4** | `4장` · `7장` | 표 누락 | `표 3`(ADMET 단일 통합표), `표 6`(통합 647종 요약표) 본문 풀이를 표로 복원 | 표3(R2-04)·표6(R4-16) 복원 검토 확정, 모두 본문 반영 대기 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        114,
+        264
+      ],
+      "v10_finding": "표3 및 표6 복원, 원셀 계약 통과.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M5",
+      "original_feedback_row": "| **M5** | `8.4절 참고문헌` | 분량 과다 | 25인 전체 공저자 나열(2.5쪽) → 공저자 4인 이상 학술 약식(`제1저자 et al.`)으로 통일(~1.5쪽 절약) | 8장 검토 확정(R4-33~35) / 본문 반영 대기; 1~1.5쪽은권장·절약량미보장·전체저자별도보존 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        366
+      ],
+      "v10_finding": "23편 약식저자 서지 유지. 번호 첫등장 순서는 실패.",
+      "implementation_route": "E5: preserve23 references and full identifiers",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M6",
+      "original_feedback_row": "| **M6** | 전체 (`23쪽 → ≤20쪽`) · `요약` · `그림 1~8` | 분량·배치·문체 | 20쪽 이하 준수, `{width=11.0}` 축소 그림을 권장 폭(`13.5~15.8 cm`)으로 복원, 요약의 조어 `고조심성` 순화 | 전 장 통합 계획 확정(R4-37) / 본문·판면·실측 검증 대기; 그림7·8은각1쪽활용 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        15,
+        329,
+        331
+      ],
+      "v10_finding": "폭은 복원되었으나 PDF28쪽으로20쪽 상한 실패.",
+      "implementation_route": "L1: strict20 retained;21-22 manual review only",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-01",
+      "original_feedback_row": "| **R1-01** | `요약` | 근거 없는 `'후기 발병'` 삭제 | `v8` 1건 존재, **`v9`에는 이미 0건** (금지 유지) | `v9` 이미 미포함 (규칙 유지) |",
+      "v10_review": "확인",
+      "v10_lines": [
+        9
+      ],
+      "v10_finding": "근거 없는 후기 발병 표현 없음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-02",
+      "original_feedback_row": "| **R1-02** | `요약`, `1.1절` | 알츠하이머병 다인성 병리 설명 간결 유지 | `v9` `1.1절` 1문장 간결 유지 중(현행 수준 유지, 불필요한 확장 금지) | 수정 지침 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        23
+      ],
+      "v10_finding": "다인성 병리 설명은 있으나 임상/병리 문단이 길어 간결화는 불충분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-03",
+      "original_feedback_row": "| **R1-03** | `요약` (L9~L11) | 요약은 **연구 목적·방법·핵심 결과·의의 및 한계** 중심으로 재구성 | `v9` 요약이 인용 14건과 `IC50 8.0 nM / 176.6–177.0 nM` 세부 이력을 포함하며 `고조심성` 오기 존재 → 간결한 학술 요약 4요소로 재구성 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        9,
+        11,
+        13
+      ],
+      "v10_finding": "요약4요소는 있으나 인용13편과 긴 세부 설명이 남아 간결화 미흡.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-04",
+      "original_feedback_row": "| **R1-04** | `요약` (L11) → `7.2절` | 기존 억제제 2종 세부 검증 이력은 결과(`7.2절`)에서 설명 | `v9` 요약에서 `IC50 8.0 nM 및 176.6–177.0 nM` 세부 이력 제거, 요약에서는 `기존 활성 화합물 2종 재확인 포함` 수준만 제시 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        9,
+        274,
+        276
+      ],
+      "v10_finding": "IC50 세부 이력은 요약에 없고7.2에 배치.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-05",
+      "original_feedback_row": "| **R1-05** | 전체 (`요약`, `6장`, `표 5`) | `'보정 후 소멸'` → **통계적 유의성이 확인되지 않았다** 로 수정 | `v8` 본문 2건, `v9` 본문 0건이나 **`v9` 표 5(`비유의(소멸)`)에 잔존** → `\"통계적 유의성 미확인\"` / `\"보정 후 통계적 유의성이 확인되지 않음\"`으로 전면 통일 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        220,
+        242
+      ],
+      "v10_finding": "비유의성을 효과 소멸/동등성으로 풀이하지 않음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-06",
+      "original_feedback_row": "| **R1-06** | `요약`, `1.1~1.2절`, 전체 | 실제 안전성 검증과 **계산적 예측** 명확 구분 | `v9` `1.1절` *\"안전성...까지 통합적으로 고려\"* 등 표현에서 실험 검증으로 오해되지 않도록 `초기 안전성 지표의 계산적 예측·선별`로 명확 구분 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        13,
+        27,
+        81
+      ],
+      "v10_finding": "계산 예측 한계는 명시. BBB 확률 표현/앙상블 안정성 입증 등 과장 검토 필요.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-07",
+      "original_feedback_row": "| **R1-07** | 전체 (`요약`~`8장`) | 어색한 용어 순화: `후향 재발견`(`v9` 6회), `구출`(`v9` 13회), `퍼널`/`funnel`(`v9` 1회), `출발 시드`(`v9` 6회) | 자연스러운 학술 용어로 일관 통일: `후향적 재발견` → `기존 활성 화합물의 재확인`, `구출` → `개방형 구조에서의 보완 선별`(또는 `개방형 도킹 보완 선별`), `funnel` → `단계적 선별 구조`, `출발 시드` → `출발 화합물군`(Part 1) / `초기 분자 구조`(Part 2). *(참고: 자동 생성 표 7 내부의 `구출` 표현 변경 여부는 7장 검토 시 확정)* | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        31,
+        192,
+        274
+      ],
+      "v10_finding": "다수 용어 개선. 시드/후향적 양성/지침 문장 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-08",
+      "original_feedback_row": "| **R1-08** | `요약` 하단 `그림 1` (L13) | 그림 1 확대 및 내부 참조 코드 제거 | `[F0]` 내부 참조 코드는 **`v9`에서 이미 제거됨(0건)**. 단, `v9`에서 `{width=11.0}`으로 축소되어 있으므로 **`{width=15.8}`** 으로 확대 복원 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        15
+      ],
+      "v10_finding": "그림1 새경로·15.8cm·내부 참조코드 없음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-09",
+      "original_feedback_row": "| **R1-09** | `1.3절` (L29) | Part 1과 Part 2 연결 관계는 유지하되 반복 설명 삭제 | `v9` L29 두 문장(*\"Part 1... 출발 시드로 활용하여 Part 2...\"* + *\"독립적 연구가 아니며, Part 2는 Part 1의 최종 후보군을... 시드로 삼아...\"*) 중복 → 1문장으로 깔끔히 통합 | 수정 지시서·Skill 반영 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        31
+      ],
+      "v10_finding": "Part1→Part2 연결이 연속 두 문장으로 반복됨.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-10",
+      "original_feedback_row": "| **R1-10** | `1.1~1.2절`, `2.2절` | `CNS`, `화학 공간`, `Murcko 스캐폴드` 등 주요 개념 첫 등장 시 설명 | `v9`: `중추신경계(CNS)`는 1.2절 풀이 완료; **`화학 공간`**(가능한 유기 분자 구조들의 분포 범위), **`Bemis–Murcko 스캐폴드`**(곁사슬을 제거한 분자의 핵심 고리·연결 골격) 첫 등장 풀이 추가 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        27,
+        51,
+        63
+      ],
+      "v10_finding": "화학공간/골격/GNN 풀이는 있음. 일부 용어는 요약에 풀이 전 출현.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-11",
+      "original_feedback_row": "| **R1-11** | `1.3절` `표 1` (L31~L37) | 표 1은 전체 연구 흐름을 직관적으로 파악할 수 있도록 간결화 | `v9` 표 1 셀에 모든 문헌 인용·세부 수치·버전이 과밀 수록 → `단계 | 연구 목적 | 핵심 방법·기준 | 선별 결과` 4~5열 핵심 요약표로 간결화(세부 인용·수치는 해당 장 본문에 배치) | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        33
+      ],
+      "v10_finding": "표1 개요 있으나 긴 셀과 PDF3→4쪽 행단위 분할 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-12",
+      "original_feedback_row": "| **R1-12** | `2.1절` (L45) | Lipinski 원래 규칙과 본 연구의 `3-of-4` 적용 기준 구분 | 원본 `stage1_ro5` JSON 대조 완료: 원래 Rule-of-5 4조건(**`MW ≤ 500`, `logP ≤ 5.0`, `HBD ≤ 5`, `HBA ≤ 10`**)을 명시하고, 본 연구는 4조건 중 **3조건 이상 충족(`3-of-4`, 최대 1개 위반 허용)** 기준을 적용했음을 명확 구분 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        47
+      ],
+      "v10_finding": "Ro5 네조건과3-of-4를 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-13",
+      "original_feedback_row": "| **R1-13** | `2.1절` (L45) | `3-of-4` 채택 이유는 **초기 화학적 다양성 보존과 과도한 후보 제외 방지**로 설명; 화학적 표준화 미수행을 3-of-4 채택 이유로 연결 금지 | `v9`은 표준화 미수행을 3-of-4와 연결하지 않았으나(`v8` 문제), 3-of-4 이유를 *\"초기 화학적 다양성 보존 및 잠재적 유효 후보의 과도한 초기 배제 방지\"* 로 명확화하고 연결 금지 규칙 유지 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        47
+      ],
+      "v10_finding": "다양성 보존과 후보 제외 방지를 채택 이유로 제시.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-14",
+      "original_feedback_row": "| **R1-14** | `2.2절` (L49) | `'파싱'` → `'분자 구조 해석'`으로 쉽게 표현 | `v9` L49 `SMILES를 파싱하여` 1건 존재 → `SMILES 문자열의 분자 구조를 해석하여`로 수정. 아울러 L49 오타 `canonic` → `canonical`, `parent화합물` → `모체(parent) 화합물`도 함께 교정 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        51
+      ],
+      "v10_finding": "분자 구조 해석/canonical/모체 표현 교정.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-15",
+      "original_feedback_row": "| **R1-15** | `2.2절` (L49) | 중복 제거는 `canonical isomeric SMILES` 일치 `165건` 한정, 별도 화학적 표준화 미수행 사실은 **1회만 간결 설명** | 원본 `stage1_ro5` 대조: `2,897,819행 → 유효 2,897,804행(무효 15행) → canonical isomeric SMILES 완전 일치 165건 제거 → 고유 2,897,639종`. 염·호변이성질체·전하·모체 표준화 미수행은 2.2절 1문장으로만 간결 기재 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        47,
+        51
+      ],
+      "v10_finding": "165건 완전일치 제거와 표준화 미수행은 명시하나 반복 설명 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-16",
+      "original_feedback_row": "| **R1-16** | `2.1~2.2절` | `'정제되지 않은 ChEMBL'`, `'경구 저분자답게 생긴 구조'` 등 비학술적 표현 수정 | `v8` 잔여 표현이며 **`v9`에는 이미 0건** (비학술적 구어체 금지 규칙 유지) | `v9` 이미 미포함 (규칙 유지) |",
+      "v10_review": "확인",
+      "v10_lines": [
+        47,
+        51
+      ],
+      "v10_finding": "지적된 비학술 구어체 두 표현 없음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-17",
+      "original_feedback_row": "| **R1-17** | `2.2절` (L49) | Lipinski 조건별 화합물 수의 반복 나열 삭제 | `v9` L49의 세부 위반 분포(`301,767` 및 *\"1개 조건만 위반한... 아니라...\"* 반복 문장) 정리 → 통과 `2,501,910종`(4/4 `1,957,436` + 3/4 `544,474`), 2가지 이상 위반 제외 `395,729종`만 간결 기재 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        51
+      ],
+      "v10_finding": "주요 통과/제외 수치는 있으나 부정형 반복 문장 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-18",
+      "original_feedback_row": "| **R1-18** | `3.1절` (L61) | `GCN`, `GAT`, `AttentiveFP` 구조적 차이와 선정 이유를 쉽게 설명 | `v9` L61 설명을 학부생 눈높이로 보강: `GCN`(이웃 원자 정보를 균등 평균해 국소 화학 환경 학습), `GAT`(주의 가중치로 활성에 중요한 인접 원자에 더 큰 비중 부여), `AttentiveFP`(원자·분자 수준 순차 주의 전파로 원거리 작용기 조합과 분자 전체 특성 포착) | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        63
+      ],
+      "v10_finding": "GCN/GAT/AttentiveFP 구조와 선정 이유 설명.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-19",
+      "original_feedback_row": "| **R1-19** | `3.2절` (L65) | `ROC-AUC`, `Youden J`, `Calibration`, `Lockbox` 의미와 적용 목적 명확 설명 | `v9` `3.2절`에 용어 풀이 부재 → 첫 등장 시 간결 풀이 추가: `ROC-AUC`(임계값 전반의 활성/비활성 구분력), `Youden J`(민감도+특이도−1을 최대화하는 균형 절단점), `Calibration`(임계값 선정용 분할), `Lockbox`(동결 임계값의 독립 일반화 평가용 분할) | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        71
+      ],
+      "v10_finding": "ROC-AUC/Youden/Calibration/Lockbox 풀이 있음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-20",
+      "original_feedback_row": "| **R1-20** | `3.2절` (L65) | 외부 검증 데이터 `5,880종`의 활성·비활성 분류 기준(`pIC50 ≥ 7`, `≤ 6`), 중간 영역 제외 및 정제 과정 추가 | **원본 `chembl_bace_external_validation_summary.json` 대조 확정**: ChEMBL 37 인간 BACE1(`CHEMBL4822`) 생화학적 정밀 `IC50`(`=`, `nM`, 유효성 경고 제외) 원시 **`13,777`건** → `pIC50 ≥ 7`(`IC50 ≤ 100 nM`) 활성 / `pIC50 ≤ 6`(`IC50 ≥ 1,000 nM`) 비활성 정의, 중간 회색 영역(`6 < pIC50 < 7`) **`2,969`건** 제외 + 비정밀/결측/비생화학 제외 + RDKit 모체 표준화(`Cleanup→FragmentParent→Uncharge`) 후 MoleculeNet BACE(`1,512` 고유 모체) 중복 **`945`건** 및 라벨 충돌 **`101`건** 제외 + 동일 라벨 중복 측정 `2,589`건 통합 → 최종 **`5,880`종**(활성 **`3,594`종**, 비활성 **`2,286`종**, 고유 스캐폴드 **`2,299`종**; Calibration `2,941`[활성 `2,086`/비활성 `855`] vs Lockbox `2,939`[활성 `1,508`/비활성 `1,431`], 공유 스캐폴드 `0`) | 수정 지시서·Skill 반영 (원본 100% 검증) |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        67,
+        69
+      ],
+      "v10_finding": "분류기준/수량/분할은 반영. 모체 정제 단계와2589중복측정 상세는 생략됨.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-21",
+      "original_feedback_row": "| **R1-21** | `3.2절`, `3.4절`, `표 2` | **GAT 단독 vs 2-of-3 합의** 균형 정확도·민감도·특이도 정량 비교 및 합의 채택 근거 설명 | **원본 `stage2_bace_extval` JSON 대조 확정(Lockbox `n=2,939`)**:<br>- **GAT 단독**: 균형 정확도 **`0.7381`**, 민감도 **`0.7725`**, 특이도 **`0.7037`**, Youden J **`0.4763`**, MCC **`0.4777`**<br>- **2-of-3 합의**: 균형 정확도 **`0.7257`**, 민감도 **`0.8070`**, 특이도 **`0.6443`**, Youden J **`0.4513`**, MCC **`0.4582`**<br>- **채택 근거(과장 배제)**: 전체 균형 정확도·특이도는 GAT 단독이 소폭 높으나(`0.7381` vs `0.7257`), 2단계는 대규모 초기 선별(`250만 → 42만`)로서 위양성은 후속 ADMET·3D 도킹에서 추가 걸러지는 반면 **위음성(실제 억제제 누락)은 복구할 수 없으므로**, GAT 단독 대비 **민감도를 `+3.45%p`(`0.7725 → 0.8070`, Lockbox 활성 52종 추가 포착)** 높이면서 단일 아키텍처 편향과 `AttentiveFP` 단독(`특이도 0.5129`)·`1-of-3`(`특이도 0.4312`)의 과도한 위양성 급증을 방지하는 **2-of-3 합의**를 채택함 | 수정 지시서·Skill 반영 (원본 100% 검증) |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        73,
+        81
+      ],
+      "v10_finding": "GAT 대비 합의의 민감도/특이도 교환 설명. 안정성 우월 확인 주장은 비교 근거 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-22",
+      "original_feedback_row": "| **R1-22** | `3.4절` `표 2` (L75~L82) | 표 2를 모델별 성능을 직접 비교할 수 있도록 재구성 | `v9` 표 2는 개별 모델에 ROC-AUC만 적고 2-of-3에만 균형 정확도·민감도·특이도·MCC를 적어 직접 비교 불가 → **`모델 | Cal AUC | Lockbox AUC | Youden 임계값 | 균형 정확도 | 민감도 | 특이도 | MCC`** 로 통일해 GCN·GAT·AttentiveFP·2-of-3 합의를 한 표에서 직접 비교(수치 원본 확인 완료: GCN `0.7088 / 0.7580 / 0.6597 / 0.4200`, GAT `0.7381 / 0.7725 / 0.7037 / 0.4777`, AttentiveFP `0.6772 / 0.8415 / 0.5129 / 0.3765`, 2-of-3 `0.7257 / 0.8070 / 0.6443 / 0.4582`) | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        83
+      ],
+      "v10_finding": "표2 모델별 동일 성능열·합의 지표 계약 통과.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-23",
+      "original_feedback_row": "| **R1-23** | `3.3절` (L69), `표 2` 주석 (L82) | CPU 추론 관련 반복 설명 삭제 | `v9`에서 `1.3절` + `3.3절` 2회(배치 크기 512 포함) + `표 2` 주석까지 총 4회 반복 → `1.3절` 자원 배분 요약 외 `3.3절`에는 불필요한 반복 및 `배치 크기 512` 삭제(1회 간결 언급만 유지) | 수정 지시서·Skill 반영 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        31,
+        77
+      ],
+      "v10_finding": "CPU 추론 설명이1.3과3.3에 반복.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-24",
+      "original_feedback_row": "| **R1-24** | `3.2절` / `표 2` 주석 | 임계값의 소수점 표기 안내는 표 하단 주석으로 이동 | `v8` 잔여 문구이며 `v9`에는 소수점 안내 없음 → 표 2 하단 주석에 *\"임계값은 소수점 넷째 자리까지 반올림 표기하였으며, 실제 계산에는 원시 정밀도를 사용하였다.\"* 1줄 간결 배치 | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        90,
+        104,
+        106
+      ],
+      "v10_finding": "최신 지표별 표시 규칙 우선. 표2 주석은 있으나 다른 본문 긴 원소수 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-25",
+      "original_feedback_row": "| **R1-25** | `3.3절` (L69) | 벤치마크 중복 `567종`과 실제 제외 `291종`의 차이 간결 설명 | 원본 `stage2_bace_full_screen` 대조 확인: 전체 Ro5 통과 `2,501,910종` 중 MoleculeNet BACE 중복은 `567종`이며, 이 가운데 2-of-3 합의 활성(`420,156종`)에 포함된 **`291종`** 을 제외해 최종 `419,865종`을 산출(반복 문장 제거 후 1문장으로 명확화) | 수정 지시서·Skill 반영 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        77
+      ],
+      "v10_finding": "567/291과419865 산식은 정확. 구분 지시/반복은 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R1-26",
+      "original_feedback_row": "| **R1-26** | `3.2~3.3절`, `7.2절`, `8.1절` | 사전학습 데이터 혼입 가능성을 완전히 배제할 수 없다는 한계 유지 | 원본 `stage2_bace_extval`의 `checkpoint_training_independence: \"unknown\"`과 일치 — `3.3절` 및 `7.2·8.1절`에서 일관 유지 | 수정 지시서·Skill 반영 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        276,
+        339,
+        347
+      ],
+      "v10_finding": "원학습 분할 미상과 혼입 배제 불가 한계 유지.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/beginner_friendly_writing_guide.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M7",
+      "original_feedback_row": "| **M7** | `8.1절` 넷째 문단, `7.2절`과 교차 확인 | 과학적 오류 | 두 기존 활성 화합물 모두 외부 보정·Lockbox에서 제외됐다는 서술을 정정한다. **CHEMBL3946221은 외부 임계값 보정셋(threshold_calibration) 1/2,941에 포함**되어 있다. **CHEMBL3965121만 회색 영역(6 < pIC50 < 7)으로 외부 보정·Lockbox에서 제외**되었다. 두 화합물 모두 사전학습 GNN 원본 분할 미상이므로 사전학습 혼입 가능성 배제를 단정하지 않는다. 근거: `experiment/final_audit_remediation/tables/known_bace1_experimental_rediscoveries_2.tsv`, `experiment/final_research_audit.md` 3.1절 및 v9 7.2절. | 7·8장 검토 확정(R4-17·R4-29) / 본문 반영 대기 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        274,
+        276,
+        347
+      ],
+      "v10_finding": "3946221 보정 포함/3965121 제외 구분. 제외민감도 hERG q7 판정 변화는 누락.",
+      "implementation_route": "E2: distinct validation histories and sensitivity scope",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "M8",
+      "original_feedback_row": "| **M8** | `4.4절` 그림 2 설명 | 그림·본문 불일치 | 여섯 번째 지표를 용해도로 설명한 부분을 **QED**로 정정한다. 실제 그림 2의 6항목은 **BBB·AMES·hERG·DILI·Caco-2·QED**이며 용해도는 선별 조건이지만 이 그림의 항목이 아니다. 근거: `skill/bace1-screening-report/scripts/generate_report_figures.py`의 그림 2 생성 목록 및 `references/data_contract_and_ssot.md` 그림 2 명세. | 4장 공동 검토 확정(R2-10과 통합) / 본문·그림 반영 대기 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        127
+      ],
+      "v10_finding": "그림2 실제6지표에 QED 포함, 용해도와 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-01",
+      "original_feedback_row": "| **R2-01** | `3.3절 후반~4.5절`, 전체 | sigmoid 점수의 미보정 설명·CPU 자원 설명은 최초 관련 설명에 한 번만 남기고 반복 정리. `서술해서는 안 된다/유의해야 한다/주장하지는 않는다/입장으로 서술한다` 등 지침 문구를 자연스러운 방법·결과·한계 설명으로 전환. 숫자 인용·지표별 반올림은 C절 적용, 계산 정밀도 보존. | R1-06·R1-23, C절·공통 규칙 확장 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        77,
+        98,
+        139,
+        246,
+        327
+      ],
+      "v10_finding": "미보정점수/자원 설명 반복 및 지침성 문장 다수 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-02",
+      "original_feedback_row": "| **R2-02** | `4.1절` | ADMET-AI와 기반 Chemprop D-MPNN(방향성 결합을 따라 분자 정보를 전달·학습)의 관계 및 대규모 다항목 평가·공개 자료·외부 평가 가능성이라는 선정 이유를 쉽게 설명. 52개 출력 모두를 신경망 예측으로 표현하지 않음. | 새 세부 설명 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        98
+      ],
+      "v10_finding": "ADMET-AI와D-MPNN 관계 풀이. 선정 이유가 충분히 구체적이지 않으며 메타 지시문 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-03",
+      "original_feedback_row": "| **R2-03** | `4.1~4.2절`, 표 3 | BBB 모델 학습 과제 BBB_Martins와 외부 B3DB를 구분. 외부 자료 B3DB 5,991·OECD Ames 2,335·ChEMBL hERG 7,989·DILIst 739종의 출처·선정 이유 유지, 저자 나열 정리. 해당 TDC 과제 중복 제거와 멀티태스크 전체 학습 독립성을 구별. | C절 숫자 인용·문헌 보존 연결 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        100
+      ],
+      "v10_finding": "외부4자료 출처/수량 구분. TDC 과제 중복제거와 멀티태스크 학습 독립성 구분은 불충분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-04",
+      "original_feedback_row": "| **R2-04** | `4.1~4.3절`, 표 3 | 2-Tier 채택 이유와 상호배타 구조 설명. 코드상 **5개 공통 조건군·9개 개별 조건**이며 외부 검증 분류 2 + 구조 경고 2 + 용해도 1 + CNS 물성 4. Tier 1은 추가 4조건 모두 충족한 4,367종, Tier 2는 공통 필수만 통과하고 추가 조건 일부 미충족한 17,357종; 합계 21,724. 표 3 단일 통합표 복원 확정. | M4의 4장 부분 확정, 7장 부분 보존 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        110,
+        112
+      ],
+      "v10_finding": "5조건군9조건과추가4조건·배타적Tier·표3 복원 반영.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-05",
+      "original_feedback_row": "| **R2-05** | `4.2~4.3절`, 표 3 | AMES·hERG는 독성 위음성을 줄이기 위해 Calibration 민감도 ≥85.0% 제약하 특이도 최대화 기준 채택. 목표와 실제 성능을 구분: Cal 실제 85.1%·85.0%, Lockbox **86.5%·82.1%**. hERG 기존 82.2%는 원값 `0.8214676889375685`에서 직접 반올림한 82.1%로 정정. BBB는 실제 Youden J 채택 유지. | 기존 Skill·v9 수치 정정, C절 단일 반올림 적용 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        104
+      ],
+      "v10_finding": "보정 목표/실제Lockbox 구분, hERG82.1% 반영. 긴 원소수 문제는 별도 실패.",
+      "implementation_route": "E6: calibration vs Lockbox metrics incl BBB",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-06",
+      "original_feedback_row": "| **R2-06** | `4.1·4.3절`, 표 3 | ClinTox는 외부 임계값 미검증, HIA는 임계값 미검증 + 공통 필수 풀에서 0.5 미만 0종, CNS MPO_5는 pKa 없는 5항목 대리지표로 공식 6항목 CNS MPO와 다르므로 보조 전환한 이유를 각각 설명. | 기존 보조 전환 지침 구체화 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        112
+      ],
+      "v10_finding": "ClinTox/HIA/MPO 보조 사유는 대체로 있음. HIA 임계값 미검증 명시는 불충분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-07",
+      "original_feedback_row": "| **R2-07** | `4.4절`, 그림 3 | KS를 누적분포의 최대 간격으로 풀이. 평균 KS 원값 `0.3964→0.3000→0.3030→0.2988→0.3429`의 비단조 변화를 설명(필수→Tier 1에서도 반등). 표본 크기·선정 목표는 변화 원인으로 확정하지 않음. | 공통 전문용어 첫 등장 풀이 확장 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        125
+      ],
+      "v10_finding": "KS 정의와 비단조성 명시. 표본수/목표 차이를 원인처럼 설명하는 부분 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-08",
+      "original_feedback_row": "| **R2-08** | `4.4절`, 그림 3·캡션 | `개선/비개선·이탈` → **분포 유사성 증가/미증가**로 본문·그림 내부·캡션 통일. 최종 185에서 초기 대비 증가 33·미증가 19, 핵심 43은 증가 31. ΔKS 부호와 참조군(DrugBank ATC N 388종) 명시. 유사성 증가를 약물 성능·안전성 개선으로 단정하지 않음. | R1-06 및 기존 균형 비교 지침 정밀화 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        125,
+        131
+      ],
+      "v10_finding": "33/19 및31 분포유사성 구분. 참조388종은 있으나 ATC N 명시는 생략.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-09",
+      "original_feedback_row": "| **R2-09** | `4.4절` PAMPA | PAMPA는 인공막 수동 투과성 시험이며 본 분석은 **PAMPA_NCATS 예측 점수 분포**임을 설명. 두 봉우리 관찰은 별도 화학·생물학 집단의 증거 아님. `PAMPA_NCATRS` 오타 수정, 골짜기·BC 세부 수치는 재현성 JSON·TSV·코드 보존. | 기존 두 봉우리 분포 지침 구체화 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        135
+      ],
+      "v10_finding": "PAMPA 예측/수동막/두봉우리 한계는 반영. 골짜기·BC 상세는 본문에 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-10",
+      "original_feedback_row": "| **R2-10** | `4.4절`, 그림 2 | M8(QED/용해도 정정) 확정. 6지표 BBB·AMES·hERG·DILI·Caco-2·QED의 주요 분포 변화를 실제 중앙값·선별 단계와 연결. hERG는 필수 단계에서 상승 후 Tier 1에서 감소, DILI는 참고 경고로 높은 점수가 잔존함을 포함. 직접 선별 지표의 이동을 독립 성능 검증으로 표현하지 않음. | **M8과 통합**, 별도 동일 결함 생성 없음 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        127,
+        139
+      ],
+      "v10_finding": "6지표와위험 설명은 반영. 원중앙값에 따른 주요 이동 해설 부족, 그림2를 박스플롯으로 오기.",
+      "implementation_route": "E7: Figure2 percentile lines vs Figure6 boxplot",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-11",
+      "original_feedback_row": "| **R2-11** | 그림 2·3·캡션 | 권장 폭 약 15.8 cm·내부 글씨·범례·축 판독성 확보, 제목·캡션 중복 축소. 수치·평균 KS 표시 정리. hERG 원임계값의 3자리 표시는 **0.739**이며 현재 그림의 0.740 표시도 후속 정정. 그림 코드·이미지는 이번 단계 보존. | M6 확대·배치, C절 반올림과 통합 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        129,
+        133
+      ],
+      "v10_finding": "그림2/3 15.8cm·선별0.739·범례 판독 가능.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R2-12",
+      "original_feedback_row": "| **R2-12** | `4.5절`, `7~8장` 연결 | 실제 Tier 1 hERG 상한 `0.7394779920578003`와 잔여 경고선 0.50 구분. 감사 마스터 재집계: hERG 396/647(61.2%)·C1 75/146(51.4%), DILI 606/647(93.7%)·C1 138/146(94.5%). 예측 경고 비율을 실제 독성률로 해석하지 않음. DILI AUC 0.579로 참고 경고만 사용. hERG/BRENK 잠재 위험, QED 약물 유사성, Caco-2 장 투과성의 역할 구분 및 후속 실험 필요성 자연스럽게 연결. | R1-06, M1·M7 등 8장 한계 검토와 교차 연결 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        139
+      ],
+      "v10_finding": "hERG경고0.50/선별0.739와DILI 경고·후속검증 필요성 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/admet_pages6_8_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-01",
+      "original_feedback_row": "| **R3-01** | `5.1절` 연구 목적·GNINA | 2D GNN의 활성 패턴 선별과 3D 도킹의 자세·점수·접촉 평가 역할 구분. GNINA 선정은 실제 CNN 재평가 방식·Selection 비교·RTX 4060 병렬 실측에 근거. 전수 도킹 GNINA 6.138시간과 준비 등 포함 배치 합계 6.821시간 구분. 다른 엔진 대비 우월성은 주장하지 않음. | R1-06·R1-23, R2-01 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        147
+      ],
+      "v10_finding": "GNINA 구조평가 목적은 반영. 엔진 선정 실측/6.138 대6.821시간 설명은 없음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-02",
+      "original_feedback_row": "| **R3-02** | `5.1절` 플랩·두 구조 | 플랩을 포켓 입구의 유연한 루프로 풀이. 폐쇄형 5HU1·개방형 4DJV를 이용한 제한적인 구조 유연성 고려이며 전체 개폐·유도 적합·동역학 재현 아님. | R1-10·R1-06 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        147
+      ],
+      "v10_finding": "플랩 풀이와고정2상태/동역학 한계 명시.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-03",
+      "original_feedback_row": "| **R3-03** | `5.1절` Asp 상태 | 양성자화·탈양성자화 의미와 전하/극성 접촉 영향 풀이. 5HU1 Asp289 양성자화는 Selection 결정 근거 확인. 4DJV Asp93 양성자화는 보조 조건으로 사용·리도킹 통과했으나 반대 상태보다 최적이라는 전체 검증 근거는 미확인. 구조와 양성자화의 동시 차이를 단일 요인 효과로 설명하지 않음. | 기존 상태 구분 지침 정밀화 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        147
+      ],
+      "v10_finding": "채택 상태와Selection근거·인과한계는 반영. 양성자화 의미/전하 풀이 미흡.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-04",
+      "original_feedback_row": "| **R3-04** | `5.2절` Gate 1 | 공동 결정 리간드·리도킹·RMSD·고리 퍼커 풀이, RMSD ≤2 Å 판정과 고리 탐색 필요성 설명. **0.308 Å는 Asp93 양성자화 fresh 고리 입력, 0.949 Å는 최종 Asp289 양성자화의 결정 고리 통제 입력**으로 구분. 이를 최종 조건의 동일 fresh 검증 범위로 합치지 않음. 자세 재현과 활성 분류 검증 구분, 내부 설정은 재현성 자료 보존. | R1-10, R2-01·공통 표시 규칙 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        151
+      ],
+      "v10_finding": "리도킹/RMSD/고리퍼커·0.31비교/0.95최종 입력 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-05",
+      "original_feedback_row": "| **R3-05** | `5.3절` Gate 2 | 세 조건의 목적·결과와 접촉 집계(하나 이상/두 Asp 모두: 비교 5HU1 6/6·3/6, 채택 5HU1 5/6·4/6, 4DJV 5/6·3/6)를 설명. 3.5 Å는 리간드 N/O–Asp 산소의 거리 기준이며 결합·수소결합·저해 확정 아님. Elenbecestat은 주 사례로 제시하되 폐쇄형 Vina도 음수여서 양의 Vina 충돌군과 구분. 동결/비동결 순화. | R1-06·R1-10, R2-01 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        155,
+        157
+      ],
+      "v10_finding": "3상태 근접 집계/N-O정의 반영. Elenbecestat 음수Vina와충돌군의 구별 누락.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-06",
+      "original_feedback_row": "| **R3-06** | `5.4절` Gate 3 | Selection/Lockbox 각 120종·활성/비활성 각 60·공유 스캐폴드 0 확인. Lockbox AUC 0.6267/0.6561·ρ 0.2277/0.2616은 중등도 판별력·약한 양의 상관. CNNaffinity와 실측 pKi/pIC50 구분, 임계값에 pK 단위 삭제. 실제 하한 7.0073/6.7674와 표시 7.01/6.77을 분리. | R1-19·R1-06, C절 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        161,
+        163
+      ],
+      "v10_finding": "각120/60+60/0공유·AUC/낮은ρ·실측/예측 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-07",
+      "original_feedback_row": "| **R3-07** | `5.4절` 후보 선별 | Option B 117·P3 76·보완 평가군 125의 조건·목적, 4지표 첫 Pareto 전선 풀이. B/P3 중복 12 →181, 보완군 추가125 →306; 엄격 보완 선별4를 더해 최종185. C1은 상호배타 세부12+18+9+4=43, C2는87+55=142. **C1 전원을 두 상태 통과군으로 설명하지 않음**. 표/흐름도로 간결화. | 기존 306종 인과 구분, M2~M3의 대표 설명 연결 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        165
+      ],
+      "v10_finding": "306/185/C1구성 반영. 선별 조건의 충분한 풀이와 간결한 배치 보완 필요.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-08",
+      "original_feedback_row": "| **R3-08** | `5.4절` 대표·충돌·평가 축 | 낮은 CNNaffinity와 최고 CNNaffinity 자세의 양의 Vina 충돌 표지 구분. CHEMBL3965121의 5HU1/4DJV CNNaffinity 6.1798/7.2670·Vina +4.638/−9.781 확인, 다른 자세의 최소 Vina·촉매 접촉과 구분. 상세 수치·기존 활성 이력은 7장에 집중. RL 보상 미포함 도킹을 별도 계산 평가로 설명. | R1-06·R1-04, M3·M7 및 7장 검토 연결 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        276
+      ],
+      "v10_finding": "5HU1충돌/4DJV보완과실측이력 반영. 낮은CNNaffinity와Vina 충돌을 동일시하는 표현 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-09",
+      "original_feedback_row": "| **R3-09** | 5장·전체 용어/문체 | 재발견→기존 활성 화합물 재확인, 구출→개방형 구조에서의 보완 선별, 고친화도→높은 예측 결합 친화도, 신규 미실험 단정→조사 DB 범위 내 실험 활성 기록 미확인 후보. AI 지침성 문장 제거, 원본 내부 키는 보존. | R1-07·R1-06, R2-01 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        163,
+        188,
+        246,
+        327
+      ],
+      "v10_finding": "지침성/금지형 문장과 과장역할 정정 문장이 연구 서술에 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-10",
+      "original_feedback_row": "| **R3-10** | 표 4 | Gate 1~3의 검증 목적·조건·결과 중심 열 구성과 실제 후보 선별 흐름을 분리. 필요 시 Gate 2 소표 허용 방향 기록, 번호·열 폭·전체 표 구성과 검증기 영향은 후속 확인. 표 7 셀 무결성 유지. | M6·C절, 후속 검증 정비 보류 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        167,
+        172
+      ],
+      "v10_finding": "Gate목적/조건/결과는 있으나 표4 세 셀이 자동표의 한국어 원셀과 달라 계약 실패.",
+      "implementation_route": "E4: exact Table4 source cells",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-11",
+      "original_feedback_row": "| **R3-11** | 그림 4·`5.4절` 해설 | 왼쪽306·오른쪽185를 제목·캡션에 명시. 왼쪽121+142+39+4 집계 및 최종 미포함/도킹 미실행 구별, 오른쪽은 전원5HU1 LLE–hERG 예측 산점도임을 설명. 선별선7.0073/6.7674와 hERG0.50 경고선/실제0.7394779920578003 상한 구분. 최종185의 hERG≥0.50은98종(53.0%). 충분한 확대·용어·표시 정밀도 통일. | M6, R2-11~R2-12·C절 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        180
+      ],
+      "v10_finding": "그림4 자체306/185와5HU1 LLE·경고/선별선 반영. 본문 집계/해설 간결화 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R3-12",
+      "original_feedback_row": "| **R3-12** | 전체·후속 | R1·R2·M 이력 보존·중복 통합, 숫자 인용·원정밀도 보존·공통 반올림 유지. 정확성·설계 설명력·가독성 우선, 공식11pt·20쪽 유지. 문서만 수정·3경로 미러 확인, 실제 구현은 전체 검토 후 진행. | 전체 공통 원칙·보류 작업 기록 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        104,
+        106
+      ],
+      "v10_finding": "원자료·피드백 보존. 숫자인용/반올림/20쪽 조건은 실패.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/docking_ch5_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-01",
+      "original_feedback_row": "| **R4-01** | `6.1절` 목적·모델(1) | DB 수록 구조 탐색의 한계와 새로운 구조 조합 탐색 필요성 설명. REINVENT4의 공개 모델·변환/생성·전이/RL·기존 평가기 연동·실제 자원 사용 근거를 제시하되 다른 모델 대비 우월성은 단정하지 않음. | R1-06·R1-10·R1-23, R3-01 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        188
+      ],
+      "v10_finding": "확장 목적·REINVENT4 활용 설명 있음. 모델 선정 공개/연동 근거와 메타문장 정리 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-02",
+      "original_feedback_row": "| **R4-02** | `6.1절` 트랙·입력·용어(1) | A/B/C는 본 연구 설계임을 명시. A는 핵심43개 구조, B는185종 표준화·비이성질체 중복 제거 후180개, C는153/27 전이학습 및 초기RL 핵심43개 메모리 사용. 모든 트랙에185종 전체 투입·무조건 순수 생성 표현 정정. De Novo·MMP·2단계 교육과정식RL 풀이, 본 실행15에폭 후 산술100→기하150스텝. | R1-07·R1-10, R3-09·R3-12 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        190,
+        192,
+        194
+      ],
+      "v10_finding": "A43/B180/C153+27/RL43과학습 단계 반영. 자체 고정3트랙처럼 시작하는 문장과 정정 지시 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-03",
+      "original_feedback_row": "| **R4-03** | `6.1절` 난수·재현성(1) | 모든 생성/도킹 시드20261213 통일 문장 오류 정정. 도킹20261213·파일럿20261214~19·본 실행20261221~27·입력분할20261218은 매니페스트에 보존. 날짜/시드 구분 지침 문장은 본문에서 정리. | R1-07·R1-23, R2-01·R3-09 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        194
+      ],
+      "v10_finding": "단일시드 통일 오류는 피했으나 시드 정정 지시가 본문에 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-04",
+      "original_feedback_row": "| **R4-04** | `6.2절` 보상15개(2) | 외부연동8+내장7의 실제 항목·가중치·유도 방향을 대조. 활성·CNS 물성·예측 경고·접근성을 함께 유도하는 목적 풀이, 단순 나열은 소표 검토. 상주 점수계산 프로그램 등 쉬운 표현 사용, 가중치 최적성/실험 검증은 주장하지 않음. | R1-10·R1-06, R3-10 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        198
+      ],
+      "v10_finding": "15보상·8+7 및목적/가중치 서술. 긴 나열 반복과반응성 필터 가중치 생략.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-05",
+      "original_feedback_row": "| **R4-05** | `6.2절` 평가 구분(2) | 보상 포함 지표/생성 후 동일 기준 재선별/보상 미포함 계산 평가를 구분. Tier 1 재선별은 독립 검증 아님. GNINA는 보상에 직접 사용하지 않은 별도 계산 평가, Joint Pareto는 보상 포함 GNN/hERG와 섞인 분석. | R1-06, R3-06·R3-08·R3-12 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        200
+      ],
+      "v10_finding": "보상/재선별/별도계산 구분하려 했으나 Tier1과JointPareto를 보상미포함 평가 목록에 넣어 설명 충돌.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-06",
+      "original_feedback_row": "| **R4-06** | `6.3절` 선별 흐름·601(3) | 파일럿+본 실행 통합25795→Tier 1 2758→교차도킹대상601→최종462를 자연스럽게 설명. 신규성은5종 비교 자료 범위로 한정. B395/P3 73 중복23→445, 보완156(47+112−3) 추가→601, 엄격 보완17 추가→462. 단독P3는 군내 전선이며 B와 배타적이지 않음. 지침성 반복 제거. | R1-06·R1-07, R3-07·R3-09 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        204,
+        206
+      ],
+      "v10_finding": "25795→2758→601→462와445+156 및17보완 수치 반영.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-07",
+      "original_feedback_row": "| **R4-07** | `6.3절` 트랙 집계(3) | 중복 제외132/278/52와 허용132/285/52를 간결한 표로 분리. 코드의 소속 라벨 정렬 후 첫 트랙 배정 기준 확인, A/B중복7은A에 배정. 허용합469는 소속 횟수이며 고유 후보462와 구별. | 기존 트랙 집계 구분·R3-07 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        208
+      ],
+      "v10_finding": "132/278/52 대132/285/52·7중복·A배정 반영. 소속합469와 간결한 표는 본문에 없음(그림에는 있음).",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-08",
+      "original_feedback_row": "| **R4-08** | `6.4절` Joint Pareto(4) | 비지배/네지표/목적을 먼저 설명. 실제 LLE는두 상태 최대값, 표5의5HU1 LLE와 구별. 첫전선84의71/13·84.5/15.5% 및 후보군내15.4/7.0% 제시. 표본수·보상중복·선택된 집단의 한계로 생성 모델 우월성 단정하지 않음. | R3-07·R3-11, R1-06 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        212,
+        214
+      ],
+      "v10_finding": "4목적/최대LLE/84와군내비율·한계 반영. 비지배 정의의 이중부정이 모호함.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-09",
+      "original_feedback_row": "| **R4-09** | `6.4절` 통계 방법(4) | δ/h·p/BH q·골격 중앙값을 첫 등장에 풀이. 연속형 양측MW/비율Fisher, 분자69/비교군23·골격중앙값11·기록미확인군7검정 보정 범위 구분. 골격요약은 반복계열 영향 완화이며 완전 독립성 보장 아님. | R1-10·C절, R3-12 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        216,
+        218,
+        220
+      ],
+      "v10_finding": "효과크기·BH·골격 단위 풀이. 양측MW/Fisher·7검정 범위 설명 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-10",
+      "original_feedback_row": "| **R4-10** | 표5·수치(5) | 분자 최대CNNaff q_global은1.74e−10(기존5.79e−11은군내23), 5HU1 q_global은4.59e−10(기존6.12e−10은Bonferroni p), Any Asp q23은0.0195로 정정. hERG p0.247/q11 0.388은골격분석, q23 0.0650은분자분석으로 분리. 각행 효과크기·p·q·표본수·보정범위를 원행에 연결. | C절, R3-10·R3-12 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        220
+      ],
+      "v10_finding": "골격hERG p0.247에 분자q23=0.065를 붙여 혼합. 골격은q11=0.388이어야 함. 표5 자체는 계약 통과.",
+      "implementation_route": "E1: hERG molecule/scaffold p-q pairing",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-11",
+      "original_feedback_row": "| **R4-11** | `6.5절` 결과·한계(5) | 전체CNNaff 차이는분자BH/골격요약에서 확인되나 C1은보정후미확인. QED/LLE는분자BH 유의·골격요약 미확인으로 정밀화, hERG를유리한방향으로 역전하지 않음. 강건우위/소멸 표현을실제예측차이/유의성미확인으로 전환. 도킹한계·회귀경고는쉽게 설명하고 새로운구조탐색·후보확장 성과 중심 결론. | R1-06, M1·M3·M7, R2-12·R3-06·R3-08 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        218,
+        220,
+        246
+      ],
+      "v10_finding": "전체/C1·분자/골격 유의성 대체로 구분. 강건한 우위 표현 및 hERG p/q 혼합 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-12",
+      "original_feedback_row": "| **R4-12** | 공통원칙·후속(6) | 숫자인용·지표별반올림·원정밀도·기존문헌/ID 보존. 정확성·충분한설명·가독성 우선·공식11pt/20쪽 유지. 지침성문장은연구결과로 전환, 틀린피드백은근거로 정정. 표/그림·검증기 후속정비는전체검토후, 이번은문서정비만. | R1~R3·M 전체 공통 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        104,
+        106,
+        246
+      ],
+      "v10_finding": "긴 원소수·인용순서·메타문장·28쪽으로 공통 최종조건 불충족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/reinvent4_ch6_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-13",
+      "original_feedback_row": "| **R4-13** | 그림5 PCA·가독성(1) | Morgan 반경2·2048비트 지문의 PCA, 점 하나는 최종 후보 한 분자임을 풀이. 실제 축 설명력10.4/4.2%의 제한을 설명하고 투영 분리로 신규성·약물성을 입증하지 않음. 범례는 배타적 트랙A132/B278/C52·ChEMBL185, 충분한 출력 폭·글씨로 개선. | R4-02·R4-07, M6 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        248
+      ],
+      "v10_finding": "그림5 축/범례/PCA한계는 반영. 본문의 PCA 개념·설명력이 별도 풀이되지 않음.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-14",
+      "original_feedback_row": "| **R4-14** | 그림5 골격·7.1절(1·2) | 146→318, 추가172/146=117.8% 증가 확인. 신규 기준은ChEMBL185의146개 골격. C1 막대의신규46은C1 ChEMBL40 대비이며 전체146 대비는40개로 기준 차이를 명시. 비이성질체 골격을 쉽게 풀이하고322→318 오류 수정 경위는 감사 기록에만 보존. | R4-01·R4-06, 기존 스캐폴드 정정 기록 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        262
+      ],
+      "v10_finding": "318/172/117.8%와기준은 반영.322정정 경위와isomericSmiles키를 본문에 노출.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-15",
+      "original_feedback_row": "| **R4-15** | 그림6(1) | 분자q23·골격중앙값q11 및 표5 전체q69 범위를 명시하고 각단위 유의성 표시를 일치시킴. C1 골격p0.156/q11 0.682 구별. 양의δ는 값이 큰 방향이지 일괄 우위 아님(hERG 역방향). 점 연결선은신뢰구간 아님, 효과크기 음영과통계유의성도구별. | R4-09~R4-11, M6 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        220,
+        250
+      ],
+      "v10_finding": "그림6 분자q23/골격q11·중앙값은 확인. 캡션은 스캐폴드 보정으로 모호하며본문 hERG p/q 혼합.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-16",
+      "original_feedback_row": "| **R4-16** | 7.1절·표6(2) | 출처×C1/C2×활성기록 여부를 간결한표로 복원: ChEMBL185=183미확인+2확인, REINVENT4 462미확인; C1 146=144+2, C2 501=501+0. 본문 반복 정리, DB범위 내BACE1 활성기록 미확인으로 정확히 표현. | M4(표6 확정), R1-06·R3-09 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        264,
+        270
+      ],
+      "v10_finding": "표6 출처×Tier×활성기록 원셀 계약 통과.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-17",
+      "original_feedback_row": "| **R4-17** | 7.2절 기존활성2종(3) | 3946221은8.0nM·외부보정2941중1행 포함, 3965121은176.6/177.0nM·중간활성범위로외부분할 제외. 두화합물 모두사전학습포함 미상, 독립 성능 검증·완전맹검 과장 제거. 어려운용어를 자연스럽게 풀이. | M3 확정, M7의관련근거 연결만 유지(8장 미검토), R3-08·R4-11 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        274,
+        276
+      ],
+      "v10_finding": "두활성 이력/외부분할/학습미상 반영. 독립성·양성검증 표현과 정정 지시문 정리 필요.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-18",
+      "original_feedback_row": "| **R4-18** | 7.2절 민감도(3) | 462/183·C1 103/41의7검정BH 결과를대조. 전체최대CNNaff δ0.3524/q7 2.04e−11, 5HU1 δ0.3317/q7 1.72e−10·C1 최대δ0.2164/q7 0.303. hERG는q7 0.0232로판정도달라 모든결과동일 주장 정정. | R4-09~R4-11, 기존 민감도 주장 정밀화 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        276
+      ],
+      "v10_finding": "최대CNNaff q7 한 개만 언급. hERG q7=0.0232로 판정 달라짐과기타7검정 결과 누락.",
+      "implementation_route": "E2: report excluded-actives sensitivity including hERG q7 change",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-19",
+      "original_feedback_row": "| **R4-19** | 7.3절 ChEMBL 대표4종(4) | 고정 REP4_IDS·기존역할과실제속성으로 성과/장점/한계를설명. 자동최적순위선정은기록없음. 6193479는복수기준·두상태, 4209360은높은폐쇄형점수·단일/단일접촉, 5925403은폐쇄형의존, 3965121은Asp근접과Vina경고공존·개방형보완 사례. | R3-07~R3-09, M2·M3 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        280,
+        327
+      ],
+      "v10_finding": "고정4종 역할과 자동순위근거 미상 반영. 속성/금지형 설명 반복.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-20",
+      "original_feedback_row": "| **R4-20** | 7.3절 REINVENT4 대표4종(4) | 원코드의조건풀·골격중복회피·입체1개선호·내림차순정렬로4개ID 재현. 21483 복수목적부분변환/개방형Asp없음, 19966 Ro5대비신규골격, 18642 대표8중높은LLE·Asp없음, 21341 Vina경고보완·기존골격재사용으로설명. 실제선정이유와사후속성 구분. | R4-02·R4-08, R3-08 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        280,
+        327
+      ],
+      "v10_finding": "생성4종 역할은 반영. 조건풀/골격회피/입체선호/정렬 근거와사후속성 분리는 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-21",
+      "original_feedback_row": "| **R4-21** | 표7 구성(4) | 고정ChEMBL4+생성4 유지, 핵심물성/도킹과GNN평균·합의·BBB·AMES·hERG·DILI를동일ID분할표7A/7B 등으로비교하도록기록. 과거7열상한은향후표시구성에대한최신요청으로대체하되자동생성·원셀·수용체대응검증은강화/보존. 구현은전체검토후, 현행PASS간주 금지. | 표7 셀무결성, C절·R3-10·R4-12 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        284,
+        297,
+        312
+      ],
+      "v10_finding": "표7A/B/C 고정8ID·모든셀 MD/DOCX/PDF 일치.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-22",
+      "original_feedback_row": "| **R4-22** | 7.3절·표7 접촉/LLE/LE(4) | 두상태선별기준과한수용체의두Asp접촉을구분. 4209360 4DJV3.41/6.13Å단일로정정. 3965121은5HU1 Asp2.36/2.49Å에도Vina+4.638. 18642는LLE6.2984(대표8최고)·LE≈0.2123·양쪽Asp미접촉. 원정의N/O–Asp산소≤3.5Å·수용체별효율식 유지. | M2 확정, R3-05·R3-08·R4-08 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        282,
+        310,
+        327
+      ],
+      "v10_finding": "표7N/O정의와4209360 단일/단일은 정확. 본문282의 모든중원자 설명과 충돌, LE≈0.2123 누락.",
+      "implementation_route": "E3: receptor-specific N/O-Asp definition",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-23",
+      "original_feedback_row": "| **R4-23** | 그림7·8(5) | 각각한페이지로2D/3D확대·축/격자간소화·폐쇄/개방범례·실제포켓맥락 개선. 현재그림의모든중원자/5HU1 Asp공용거리계산을원수용체N/O정의로정정하도록기록. 원SDF16자세의거리/TSV 일치확인. 원분자/입체/자세는보존, 작은반복점수와과장역할명은정리. | M6, R3-09·R4-15·R4-21~22 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        329,
+        331
+      ],
+      "v10_finding": "원16자세거리 계약·그림7/8각전용쪽·약16.5cm 유지.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-24",
+      "original_feedback_row": "| **R4-24** | 공통·범위·후속(6) | 숫자인용·원값반올림·11pt/20쪽·가독성우선 유지. AI지침문장·내부파일명·검증절차설명을본문에서정리. 표7분할/원셀검증과그림수용체/거리대응은후속구현에연결하고이번은문서만정비. 8장은미검토로보존. | R1~R4·M 공통·보류작업 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        262,
+        282
+      ],
+      "v10_finding": "구성/ID/정의 보존. 내부키/지침문장/인용순서/쪽수 조건 미충족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/figures5_8_ch7_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-25",
+      "original_feedback_row": "| **R4-25** | 8.1 AD(1) | Low AD는참조구조유사도낮음·외삽우려, 실제학습셋동일시금지. 실제AD는원본1513행/유효지문1513개, 표준화고유모체1512는별도중복제거기준.647종의저장4자리AD점수모두대응확인. | M1확정·R1-20·R1-26 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        339
+      ],
+      "v10_finding": "1513행과1512모체·LowAD참조구조 한계 구분.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-26",
+      "original_feedback_row": "| **R4-26** | 8.1 회귀경고(1) | 내부열명을단백질결합률·분포용적·반감기·간세포/미소체청소율로풀이.68/185·108/462·176/647은모델예측의범위이탈경고로실측독성/오차율아님. 과거지침의실측값오기도정정. | R2-12·R4-11 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        341
+      ],
+      "v10_finding": "회귀경고를예측범위이탈로 풀이.68/108/176은백분율로만 제시.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-27",
+      "original_feedback_row": "| **R4-27** | 8.1 보상/도킹(1) | 보상15개재나열제거·최적화순환성과사후계산평가한계요약.ρ0.2277/0.2616은낮은양의상관, AUC0.6267/0.6561과구별. Joint Pareto혼합지표·최종도킹선별사용한계유지. | R3-06·R4-04~05·R4-11 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        343
+      ],
+      "v10_finding": "낮은ρ와AUC/도킹한계는 반영.15보상 재나열과지침형 문장 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-28",
+      "original_feedback_row": "| **R4-28** | 8.1 안전성/입체(1) | 예측경고·선택성·입체한계핵심정리.67종/24종은고점수차경고군, 복수이성질체열거는183/647(28.3%)·C1 58/146(39.7%)로정정. 인지악화의특정선택성원인입증단정금지. | R2-12·R1-06·R4-22 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        345
+      ],
+      "v10_finding": "183/58 대67/24는 올바르게 구분. 부정형 정정문장으로 자동과학검사도 실패.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-29",
+      "original_feedback_row": "| **R4-29** | 8.1 기존활성/민감도(1) | 3946221Calibration포함/3965121외부분할제외, 둘다사전학습미상. 제외후전체도킹차이·C1미확인유지범위만설명, hERG q7판정변화등모두동일주장정정. | M7확정·M3·R4-17~18 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        347
+      ],
+      "v10_finding": "외부분할·학습미상 구분. hERG q7 판정 변화 누락.",
+      "implementation_route": "E2: do not claim all significance unchanged",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-30",
+      "original_feedback_row": "| **R4-30** | 8.2 결론(2) | 목적→대규모탐색/다중모델/자원설계/보완도킹/생성확장성과→학술적의의로연결.647·핵심146·골격146→318(+117.8%)의의미풀이, 전체도킹유의/C1미확인·예측/치료효과구별. | R1-03·R4-01~15·R4-16 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        351
+      ],
+      "v10_finding": "647/146/318과계산한계 결론은 있음. 강건한 차이와요약 반복 정리 필요.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-31",
+      "original_feedback_row": "| **R4-31** | 8.2 향후연구(2) | BACE1활성·효소선택성/입체·안전성/BBB·약효/PK평가구체화. PAMPA는수동인공막투과이며BBB유출/생체뇌노출입증아님. 기존PAMPA예측분포와구별. | R2-09·R3-08·R4-28 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        353
+      ],
+      "v10_finding": "BACE1/선택성/입체/안전성/BBB/PAMPA 반영.약효·PK 후속평가 구체성 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-32",
+      "original_feedback_row": "| **R4-32** | 8.3 재현성(3) | 인덱스·실제전체환경매니페스트경로·Skill/실행안내간결화.루트환경파일부재정정. v9Solar Pro4/max이력과FAIL/타임아웃구별, 새최종은실제모델/설정확정후표기.재현성보장과장제거. | R4-03·R1-23·공통경로규칙 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        357,
+        364
+      ],
+      "v10_finding": "실제 인덱스/환경/Skill·Solar max 경로는 정확. 모든수치 재현 가능 단정과검증범위 한계가 충돌.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-33",
+      "original_feedback_row": "| **R4-33** | 8.4 형식/보존(4) | 기존23편분리·본문첫등장숫자번호·et al.형식통일·전체저자상세서지별도보존.1~1.5쪽권장이나출처삭제금지.23편은보존대상/상한아님. | M5확정·C절 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        368
+      ],
+      "v10_finding": "23편과et al.·필수서지 유지.첫등장번호 실패, 문헌은약2쪽.",
+      "implementation_route": "E5: bibliography by first appearance",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-34",
+      "original_feedback_row": "| **R4-34** | 8.4 서지/PDB(4) | 21DOI+2arXiv서지식별대조.4DJV Cumming2012의기존제목오류정정·DOI/쪽유지, 5HU1 Scott2016연결확인.메타데이터/전문검증과논문/실제버전구별. | M5·기존검증문헌목록 |",
+      "v10_review": "확인",
+      "v10_lines": [
+        410,
+        412
+      ],
+      "v10_finding": "5HU1/4DJV 제목·DOI를기존 검증메타와 일치시킴. 전문검증을 새로 수행한 것은 아님.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-35",
+      "original_feedback_row": "| **R4-35** | 8.4 AMES/CNS(4) | Lui2023→gmtames4파일→본연구2335종정제경로확인. CNS MPO_5는MW/logP/예측logD/TPSA/HBD 자체함수의보조대리지표로공식점수동일시금지.전문/보충자료미대조명시. | R2-03·R2-06 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        100,
+        112
+      ],
+      "v10_finding": "AMES2335와MPO5보조지표 반영. gmtames4상류·자체함수/전문미대조 설명 부족.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-36",
+      "original_feedback_row": "| **R4-36** | 전체누적통합(5) | R88+M8·Word26메모·독립감사연결, 중복/빈메모연계·과거모순우선순위명시. 최신코드/원행대조우선, 정오표경위/AI지침은본문에서제거. | R1~R4·M전체 |",
+      "v10_review": "부분반영",
+      "v10_lines": [
+        262,
+        327
+      ],
+      "v10_finding": "96원행과근거 연결 보존.본문에 정오표경위/AI지침 잔존.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-37",
+      "original_feedback_row": "| **R4-37** | 구현계획·판면(5) | 그림1~8·표1~7/분할·숫자인용/반올림·렌더러·검증/독립감사의의존순서통합.권장15~18쪽·본문11pt·하드20쪽, 대표그림각1쪽. 검증기약화없이정비. | M6·R4-12·R4-21~24 |",
+      "v10_review": "미반영",
+      "v10_lines": [
+        15,
+        329,
+        331
+      ],
+      "v10_finding": "11pt/8그림/전용판은 유지되나PDF28쪽 및표1 분할로 최종판면조건 실패.",
+      "implementation_route": "L1: layout and narrative budget",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    },
+    {
+      "id": "R4-38",
+      "original_feedback_row": "| **R4-38** | 범위/승인/무결성(6) | 검토완료와실행승인구별.이번지침문서만정비·3경로미러/기존자료해시보존·보고서PASS간주금지. Solar/생성/연구/유료/업로드실행은승인대기. | 공통보류원칙·유지보수계획 |",
+      "v10_review": "절차보존",
+      "v10_lines": [
+        362
+      ],
+      "v10_finding": "승인된Solar1회만 사용,사후검증은새승인 범위.보호파일/96행/미러 보존을 별도확인.",
+      "implementation_route": "Retain all scientific meaning; apply chapter ownership and concise narrative; verify outside authoring text",
+      "evidence_paths": [
+        "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "skill/bace1-screening-report/plans/2026-12-19-integrated-revision-implementation-plan.md",
+        "skill/bace1-screening-report/references/ch8_final_review_v132.md",
+        "report/preimplementation/v140/input/verified_evidence_pack.json"
+      ],
+      "final_report_applied": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+drug_name	chembl_id	clinical_phase	reported_potency	smiles
+Verubecestat	CHEMBL3301601	Phase 3	Ki 2.2 nM (Scott et al., 2016)	CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O
+Lanabecestat	CHEMBL3989948	Phase 3	Ki 0.4 nM	CC#Cc1cncc(-c2ccc3c(c2)[C@@]2(N=C(C)C(N)=N2)[C@]2(CC[C@H](OC)CC2)C3)c1
+Atabecestat	CHEMBL3916243	Phase 2/3	IC50 ~10 nM	O=C(C1=NC=C(C#N)C=C1)NC2=CC=C(F)C([C@@]3(C)N=C(N)SC=C3)=C2
+Elenbecestat	CHEMBL4204869	Phase 3	IC50 ~7 nM	C[C@H]1OC[C@@]2(N=C(N)SC[C@H]12)C1=CC(NC(=O)C2=NC=C(N=C2)C(F)F)=CC=C1F
+Umibecestat	CHEMBL3670375	Phase 2/3	IC50 ~11 nM	C[C@]1(CO[C@](C)(C(=N1)N)C(F)(F)F)c2nc(NC(=O)c3ncc(cc3Cl)C(F)(F)F)ccc2F
+LY2811376	CHEMBL2333941	Phase 1	IC50 ~240 nM (4YBI)	C[C@]1(CCSC(=N1)N)c2cc(c(F)cc2F)c3cncnc3

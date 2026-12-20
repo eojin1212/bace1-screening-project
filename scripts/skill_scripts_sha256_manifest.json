@@ -1,0 +1,11 @@
+{
+  "skill/bace1-screening-report/scripts/validate_report.py": "4d93a9c6d5dbcba4706edc143f7d8a2a2d381f6b3efb1a0ef0fd12a97563a99e",
+  "skill/bace1-screening-report/scripts/build_rep8_table.py": "7b2c05d680283b9607c0d893cbbed925e5448de5ca2b6ef681645ed37f8ca67c",
+  "skill/bace1-screening-report/scripts/collect_audit_summary.py": "903ec251ed237cdb654c433098618f894edcfcb204427a93ad99626fc2af084e",
+  "skill/bace1-screening-report/scripts/md_to_docx.py": "9f4663c0200dd0c2a9f5facbbb99bce5e0e82e9e5607d314da0943bd9c4491a9",
+  "skill/bace1-screening-report/scripts/generate_report_figures.py": "69884f85097f68d311b8f2d4c34fc61b64d9b386fd14edb826a5d5c7646d8036",
+  "skill/bace1-screening-report/scripts/report_support.py": "8013658e64fd4d8648872d5d0801d1b125f7c49786a631c88e958dc37af4fa59",
+  "skill/bace1-screening-report/scripts/build_support_tables.py": "811be42a860549ec18cdaca5057c240fcd367c74242f74e4f5f26d029d82976e",
+  "skill/bace1-screening-report/scripts/prepare_structure_assets.py": "9131b4b224f98d9f456eababcae58a65167ca10645738754a95b8f65e0bcf3cf",
+  "scripts/independent_report_audit.py": "a6605985bf71e1c4a6cd007d63cab6196391661808f3a5cb7fefce3e8529aac3"
+}

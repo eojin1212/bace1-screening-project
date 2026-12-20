@@ -1,0 +1,1943 @@
+{
+  "CHEMBL6193479": {
+    "title": "Rep 1: Dual-State Flagship (Option B ∩ P1/P2/P3 + 4DJV Dual-Asp)",
+    "final_tier": "Tier_C1_Core",
+    "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+    "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P1_LLE,P2_hERG,P3_4D) + 4DJV_DualConfirmed(Youden+Asp<=3.5A)",
+    "canonical_smiles": "Cc1cccc(-c2nn3c(c2-c2ccnc4c2CN(C(N)=O)CC4)CCC3)n1",
+    "murcko_scaffold": "c1ccc(-c2nn3c(c2-c2ccnc4c2CNCC4)CCC3)nc1",
+    "gnn_mean_prob": 0.7049,
+    "BBB_Martins": 0.9129,
+    "AMES": 0.3704,
+    "hERG": 0.4602,
+    "warning_dili_ge_0_5": 1,
+    "5HU1": {
+      "CNNaffinity": 7.3035,
+      "CNNscore": 0.5498,
+      "Vina": -6.974,
+      "LLE_CNN": 4.605,
+      "ASP93_A": 3.29,
+      "ASP289_A": 4.58,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 3,
+        "n_interacting_residues_le_4_0A": 14,
+        "polar_contacts": [
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "rec_atom": "OG1",
+            "lig_atom": "O17",
+            "dist_A": 3.15,
+            "lig_xyz": [
+              24.849,
+              14.2031,
+              26.7261
+            ],
+            "rec_xyz": [
+              25.566,
+              11.199,
+              27.352
+            ]
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "rec_atom": "NE2",
+            "lig_atom": "N15",
+            "dist_A": 3.16,
+            "lig_xyz": [
+              24.2201,
+              13.0355,
+              24.845
+            ],
+            "rec_xyz": [
+              22.616,
+              15.75,
+              25.029
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N11",
+            "dist_A": 3.29,
+            "lig_xyz": [
+              22.1241,
+              9.7067,
+              23.2954
+            ],
+            "rec_xyz": [
+              22.175,
+              6.552,
+              22.346
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "resnum": 292,
+            "mature_num": 231,
+            "min_dist_A": 3.15,
+            "type": "H-bond/Polar",
+            "rec_atom": "OG1",
+            "lig_atom": "O17"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 3.16,
+            "type": "H-bond/Polar",
+            "rec_atom": "NE2",
+            "lig_atom": "N15"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 3.29,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N11"
+          },
+          {
+            "residue": "LYS168 (Lys107)",
+            "short_label": "Lys107",
+            "resnum": 168,
+            "mature_num": 107,
+            "min_dist_A": 2.78,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C7"
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "resnum": 289,
+            "mature_num": 228,
+            "min_dist_A": 3.01,
+            "type": "vdW",
+            "rec_atom": "OD2",
+            "lig_atom": "C20"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 3.19,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C6"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.29,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C13"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 3.42,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C23"
+          },
+          {
+            "residue": "GLN73 (Gln12)",
+            "short_label": "Gln12",
+            "resnum": 73,
+            "mature_num": 12,
+            "min_dist_A": 3.52,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C23"
+          },
+          {
+            "residue": "ARG296 (Arg235)",
+            "short_label": "Arg235",
+            "resnum": 296,
+            "mature_num": 235,
+            "min_dist_A": 3.54,
+            "type": "vdW",
+            "rec_atom": "NH2",
+            "lig_atom": "O17"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.63,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C23"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.65,
+            "type": "Hydrophobic",
+            "rec_atom": "CD2",
+            "lig_atom": "C5"
+          },
+          {
+            "residue": "GLY135 (Gly74)",
+            "short_label": "Gly74",
+            "resnum": 135,
+            "mature_num": 74,
+            "min_dist_A": 3.69,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C6"
+          },
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "resnum": 293,
+            "mature_num": 232,
+            "min_dist_A": 3.85,
+            "type": "vdW",
+            "rec_atom": "N",
+            "lig_atom": "C26"
+          }
+        ]
+      }
+    },
+    "4DJV": {
+      "CNNaffinity": 7.1285,
+      "CNNscore": 0.8171,
+      "Vina": -7.568,
+      "LLE_CNN": 4.43,
+      "ASP93_A": 3.3,
+      "ASP289_A": 2.87,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 6,
+        "n_interacting_residues_le_4_0A": 14,
+        "polar_contacts": [
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD2",
+            "lig_atom": "N18",
+            "dist_A": 2.87,
+            "lig_xyz": [
+              23.1988,
+              9.385,
+              24.6276
+            ],
+            "rec_xyz": [
+              23.803,
+              9.233,
+              27.43
+            ]
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "rec_atom": "O",
+            "lig_atom": "O17",
+            "dist_A": 3.04,
+            "lig_xyz": [
+              21.0657,
+              9.1904,
+              24.0448
+            ],
+            "rec_xyz": [
+              19.437,
+              7.592,
+              26.046
+            ]
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "N18",
+            "dist_A": 3.14,
+            "lig_xyz": [
+              23.1988,
+              9.385,
+              24.6276
+            ],
+            "rec_xyz": [
+              26.258,
+              9.828,
+              24.064
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N15",
+            "dist_A": 3.3,
+            "lig_xyz": [
+              22.5701,
+              9.8777,
+              22.4443
+            ],
+            "rec_xyz": [
+              22.322,
+              6.6,
+              22.109
+            ]
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD1",
+            "lig_atom": "N18",
+            "dist_A": 3.32,
+            "lig_xyz": [
+              23.1988,
+              9.385,
+              24.6276
+            ],
+            "rec_xyz": [
+              24.282,
+              7.156,
+              26.839
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD1",
+            "lig_atom": "N18",
+            "dist_A": 3.33,
+            "lig_xyz": [
+              23.1988,
+              9.385,
+              24.6276
+            ],
+            "rec_xyz": [
+              23.335,
+              6.113,
+              24.013
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "resnum": 289,
+            "mature_num": 228,
+            "min_dist_A": 2.87,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N18"
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "resnum": 95,
+            "mature_num": 34,
+            "min_dist_A": 3.04,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "O17"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.14,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N18"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 3.3,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N15"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 2.97,
+            "type": "vdW",
+            "rec_atom": "CE1",
+            "lig_atom": "N11"
+          },
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "resnum": 293,
+            "mature_num": 232,
+            "min_dist_A": 3.09,
+            "type": "vdW",
+            "rec_atom": "OG1",
+            "lig_atom": "C7"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 3.36,
+            "type": "Hydrophobic",
+            "rec_atom": "CG",
+            "lig_atom": "C26"
+          },
+          {
+            "residue": "ILE179 (Ile118)",
+            "short_label": "Ile118",
+            "resnum": 179,
+            "mature_num": 118,
+            "min_dist_A": 3.37,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C20"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.46,
+            "type": "vdW",
+            "rec_atom": "N",
+            "lig_atom": "C6"
+          },
+          {
+            "residue": "GLN73 (Gln12)",
+            "short_label": "Gln12",
+            "resnum": 73,
+            "mature_num": 12,
+            "min_dist_A": 3.6,
+            "type": "Hydrophobic",
+            "rec_atom": "C",
+            "lig_atom": "C6"
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "resnum": 96,
+            "mature_num": 35,
+            "min_dist_A": 3.6,
+            "type": "vdW",
+            "rec_atom": "CB",
+            "lig_atom": "O17"
+          },
+          {
+            "residue": "TRP176 (Trp115)",
+            "short_label": "Trp115",
+            "resnum": 176,
+            "mature_num": 115,
+            "min_dist_A": 3.62,
+            "type": "Hydrophobic",
+            "rec_atom": "CH2",
+            "lig_atom": "C10"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.79,
+            "type": "Hydrophobic",
+            "rec_atom": "CE2",
+            "lig_atom": "C26"
+          },
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "resnum": 292,
+            "mature_num": 231,
+            "min_dist_A": 4.0,
+            "type": "vdW",
+            "rec_atom": "OG1",
+            "lig_atom": "C23"
+          }
+        ]
+      }
+    },
+    "pose_RMSD_5HU1_vs_4DJV_A": 5.366,
+    "all_warnings_combined": "DILI>=0.5",
+    "figure_png": "C:\\Users\\DS\\deep-learning\\experiment\\final_candidates_optionC\\visualizations\\rep1_CHEMBL6193479_binding.png"
+  },
+  "CHEMBL4209360": {
+    "title": "Rep 2: High-Affinity Dual-State Flagship (Option B ∩ P2/P3)",
+    "final_tier": "Tier_C1_Core",
+    "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+    "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P2_hERG,P3_4D) + 4DJV_DualConfirmed(Youden+Asp<=3.5A)",
+    "canonical_smiles": "CCC1(C#N)CCN(c2c(C(=O)N3CCN(C(=O)C4CC4)CC3)cnc3ccc(F)cc23)CC1",
+    "murcko_scaffold": "O=C(c1cnc2ccccc2c1N1CCCCC1)N1CCN(C(=O)C2CC2)CC1",
+    "gnn_mean_prob": 0.6828,
+    "BBB_Martins": 0.8507,
+    "AMES": 0.0812,
+    "hERG": 0.4472,
+    "warning_dili_ge_0_5": 1,
+    "5HU1": {
+      "CNNaffinity": 7.9015,
+      "CNNscore": 0.7744,
+      "Vina": -2.828,
+      "LLE_CNN": 4.313,
+      "ASP93_A": 3.22,
+      "ASP289_A": 3.82,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 4,
+        "n_interacting_residues_le_4_0A": 16,
+        "polar_contacts": [
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "N3",
+            "dist_A": 2.77,
+            "lig_xyz": [
+              26.6055,
+              8.0468,
+              21.9645
+            ],
+            "rec_xyz": [
+              26.095,
+              9.884,
+              23.975
+            ]
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "rec_atom": "O",
+            "lig_atom": "N33",
+            "dist_A": 3.06,
+            "lig_xyz": [
+              26.1565,
+              15.4581,
+              18.0939
+            ],
+            "rec_xyz": [
+              23.589,
+              17.07,
+              18.511
+            ]
+          },
+          {
+            "residue": "LYS168 (Lys107)",
+            "short_label": "Lys107",
+            "rec_atom": "O",
+            "lig_atom": "N33",
+            "dist_A": 3.11,
+            "lig_xyz": [
+              26.1565,
+              15.4581,
+              18.0939
+            ],
+            "rec_xyz": [
+              24.29,
+              16.247,
+              15.739
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N13",
+            "dist_A": 3.22,
+            "lig_xyz": [
+              22.6217,
+              9.7006,
+              21.8518
+            ],
+            "rec_xyz": [
+              22.175,
+              6.552,
+              22.346
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 2.77,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N3"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 3.06,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N33"
+          },
+          {
+            "residue": "LYS168 (Lys107)",
+            "short_label": "Lys107",
+            "resnum": 168,
+            "mature_num": 107,
+            "min_dist_A": 3.11,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N33"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 3.22,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N13"
+          },
+          {
+            "residue": "ILE179 (Ile118)",
+            "short_label": "Ile118",
+            "resnum": 179,
+            "mature_num": 118,
+            "min_dist_A": 2.51,
+            "type": "vdW",
+            "rec_atom": "CD1",
+            "lig_atom": "O12"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 2.63,
+            "type": "vdW",
+            "rec_atom": "CD2",
+            "lig_atom": "N3"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 2.93,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C29"
+          },
+          {
+            "residue": "GLY72 (Gly11)",
+            "short_label": "Gly11",
+            "resnum": 72,
+            "mature_num": 11,
+            "min_dist_A": 3.1,
+            "type": "Halogen",
+            "rec_atom": "O",
+            "lig_atom": "F8"
+          },
+          {
+            "residue": "ILE171 (Ile110)",
+            "short_label": "Ile110",
+            "resnum": 171,
+            "mature_num": 110,
+            "min_dist_A": 3.15,
+            "type": "Halogen",
+            "rec_atom": "CD1",
+            "lig_atom": "F8"
+          },
+          {
+            "residue": "GLN73 (Gln12)",
+            "short_label": "Gln12",
+            "resnum": 73,
+            "mature_num": 12,
+            "min_dist_A": 3.26,
+            "type": "Halogen",
+            "rec_atom": "C",
+            "lig_atom": "F8"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.27,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C6"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.4,
+            "type": "Hydrophobic",
+            "rec_atom": "CD2",
+            "lig_atom": "C30"
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "resnum": 95,
+            "mature_num": 34,
+            "min_dist_A": 3.54,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "O18"
+          },
+          {
+            "residue": "GLY135 (Gly74)",
+            "short_label": "Gly74",
+            "resnum": 135,
+            "mature_num": 74,
+            "min_dist_A": 3.62,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C31"
+          },
+          {
+            "residue": "TRP176 (Trp115)",
+            "short_label": "Trp115",
+            "resnum": 176,
+            "mature_num": 115,
+            "min_dist_A": 3.74,
+            "type": "Hydrophobic",
+            "rec_atom": "CH2",
+            "lig_atom": "C28"
+          }
+        ]
+      }
+    },
+    "4DJV": {
+      "CNNaffinity": 6.8768,
+      "CNNscore": 0.5381,
+      "Vina": -8.236,
+      "LLE_CNN": 3.288,
+      "ASP93_A": 3.41,
+      "ASP289_A": 6.13,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 4,
+        "n_interacting_residues_le_4_0A": 14,
+        "polar_contacts": [
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "rec_atom": "OG1",
+            "lig_atom": "O18",
+            "dist_A": 2.86,
+            "lig_xyz": [
+              29.478,
+              10.8228,
+              23.336
+            ],
+            "rec_xyz": [
+              31.803,
+              12.247,
+              24.209
+            ]
+          },
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "rec_atom": "N",
+            "lig_atom": "O18",
+            "dist_A": 3.01,
+            "lig_xyz": [
+              29.478,
+              10.8228,
+              23.336
+            ],
+            "rec_xyz": [
+              29.895,
+              11.444,
+              26.255
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N33",
+            "dist_A": 3.41,
+            "lig_xyz": [
+              20.4118,
+              9.1415,
+              20.8707
+            ],
+            "rec_xyz": [
+              22.322,
+              6.6,
+              22.109
+            ]
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "O18",
+            "dist_A": 3.45,
+            "lig_xyz": [
+              29.478,
+              10.8228,
+              23.336
+            ],
+            "rec_xyz": [
+              26.258,
+              9.828,
+              24.064
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "resnum": 293,
+            "mature_num": 232,
+            "min_dist_A": 2.86,
+            "type": "H-bond/Polar",
+            "rec_atom": "OG1",
+            "lig_atom": "O18"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 3.41,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N33"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.45,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "O18"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 3.23,
+            "type": "vdW",
+            "rec_atom": "CG",
+            "lig_atom": "O12"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 3.34,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C22"
+          },
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "resnum": 292,
+            "mature_num": 231,
+            "min_dist_A": 3.38,
+            "type": "vdW",
+            "rec_atom": "C",
+            "lig_atom": "O18"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.4,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C22"
+          },
+          {
+            "residue": "ILE179 (Ile118)",
+            "short_label": "Ile118",
+            "resnum": 179,
+            "mature_num": 118,
+            "min_dist_A": 3.41,
+            "type": "vdW",
+            "rec_atom": "CD1",
+            "lig_atom": "N33"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.54,
+            "type": "vdW",
+            "rec_atom": "CE2",
+            "lig_atom": "O12"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 3.54,
+            "type": "Hydrophobic",
+            "rec_atom": "CE1",
+            "lig_atom": "C31"
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "resnum": 96,
+            "mature_num": 35,
+            "min_dist_A": 3.59,
+            "type": "vdW",
+            "rec_atom": "OG",
+            "lig_atom": "N33"
+          },
+          {
+            "residue": "GLN73 (Gln12)",
+            "short_label": "Gln12",
+            "resnum": 73,
+            "mature_num": 12,
+            "min_dist_A": 3.9,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C22"
+          },
+          {
+            "residue": "SER71 (Ser10)",
+            "short_label": "Ser10",
+            "resnum": 71,
+            "mature_num": 10,
+            "min_dist_A": 3.97,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "O18"
+          },
+          {
+            "residue": "TRP176 (Trp115)",
+            "short_label": "Trp115",
+            "resnum": 176,
+            "mature_num": 115,
+            "min_dist_A": 3.97,
+            "type": "Hydrophobic",
+            "rec_atom": "CZ2",
+            "lig_atom": "C23"
+          }
+        ]
+      }
+    },
+    "pose_RMSD_5HU1_vs_4DJV_A": 7.904,
+    "all_warnings_combined": "DILI>=0.5",
+    "figure_png": "C:\\Users\\DS\\deep-learning\\experiment\\final_candidates_optionC\\visualizations\\rep2_CHEMBL4209360_binding.png"
+  },
+  "CHEMBL5925403": {
+    "title": "Rep 3: Closed-Flap Ultra-High-Affinity Flagship (Option B ∩ P1/P2/P3)",
+    "final_tier": "Tier_C1_Core",
+    "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+    "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P1_LLE,P2_hERG,P3_4D) + 5HU1_ClosedFlap_Selective",
+    "canonical_smiles": "N#Cc1cncc2c1OCCN(C(=O)C1(F)CCN(c3ncc(F)cc3F)CC1)C2",
+    "murcko_scaffold": "O=C(C1CCN(c2ccccn2)CC1)N1CCOc2ccncc2C1",
+    "gnn_mean_prob": 0.6855,
+    "BBB_Martins": 0.8926,
+    "AMES": 0.0127,
+    "hERG": 0.4948,
+    "warning_dili_ge_0_5": 1,
+    "5HU1": {
+      "CNNaffinity": 7.9369,
+      "CNNscore": 0.9405,
+      "Vina": -7.919,
+      "LLE_CNN": 5.581,
+      "ASP93_A": 3.44,
+      "ASP289_A": 5.75,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 5,
+        "n_interacting_residues_le_4_0A": 17,
+        "polar_contacts": [
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "rec_atom": "OG1",
+            "lig_atom": "N21",
+            "dist_A": 2.92,
+            "lig_xyz": [
+              30.6458,
+              10.1654,
+              22.6081
+            ],
+            "rec_xyz": [
+              31.989,
+              12.183,
+              24.24
+            ]
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "rec_atom": "OG",
+            "lig_atom": "N28",
+            "dist_A": 3.21,
+            "lig_xyz": [
+              20.1307,
+              8.1285,
+              20.0741
+            ],
+            "rec_xyz": [
+              19.704,
+              5.658,
+              22.08
+            ]
+          },
+          {
+            "residue": "SER71 (Ser10)",
+            "short_label": "Ser10",
+            "rec_atom": "O",
+            "lig_atom": "N21",
+            "dist_A": 3.4,
+            "lig_xyz": [
+              30.6458,
+              10.1654,
+              22.6081
+            ],
+            "rec_xyz": [
+              33.902,
+              10.389,
+              23.575
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N28",
+            "dist_A": 3.44,
+            "lig_xyz": [
+              20.1307,
+              8.1285,
+              20.0741
+            ],
+            "rec_xyz": [
+              22.175,
+              6.552,
+              22.346
+            ]
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "N17",
+            "dist_A": 3.49,
+            "lig_xyz": [
+              28.565,
+              10.5329,
+              21.5911
+            ],
+            "rec_xyz": [
+              26.095,
+              9.884,
+              23.975
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "resnum": 293,
+            "mature_num": 232,
+            "min_dist_A": 2.92,
+            "type": "H-bond/Polar",
+            "rec_atom": "OG1",
+            "lig_atom": "N21"
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "resnum": 96,
+            "mature_num": 35,
+            "min_dist_A": 3.21,
+            "type": "H-bond/Polar",
+            "rec_atom": "OG",
+            "lig_atom": "N28"
+          },
+          {
+            "residue": "SER71 (Ser10)",
+            "short_label": "Ser10",
+            "resnum": 71,
+            "mature_num": 10,
+            "min_dist_A": 3.4,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N21"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 3.44,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N28"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.49,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N17"
+          },
+          {
+            "residue": "SER290 (Ser229)",
+            "short_label": "Ser229",
+            "resnum": 290,
+            "mature_num": 229,
+            "min_dist_A": 2.8,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "ALA396 (Ala335)",
+            "short_label": "Ala335",
+            "resnum": 396,
+            "mature_num": 335,
+            "min_dist_A": 2.87,
+            "type": "Halogen",
+            "rec_atom": "CB",
+            "lig_atom": "F24"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 2.95,
+            "type": "Hydrophobic",
+            "rec_atom": "CB",
+            "lig_atom": "C12"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 3.05,
+            "type": "Halogen",
+            "rec_atom": "CD1",
+            "lig_atom": "F27"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.15,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 3.18,
+            "type": "vdW",
+            "rec_atom": "CE1",
+            "lig_atom": "O6"
+          },
+          {
+            "residue": "ILE179 (Ile118)",
+            "short_label": "Ile118",
+            "resnum": 179,
+            "mature_num": 118,
+            "min_dist_A": 3.18,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C7"
+          },
+          {
+            "residue": "ILE171 (Ile110)",
+            "short_label": "Ile110",
+            "resnum": 171,
+            "mature_num": 110,
+            "min_dist_A": 3.35,
+            "type": "Halogen",
+            "rec_atom": "CD1",
+            "lig_atom": "F14"
+          },
+          {
+            "residue": "TYR75 (Tyr14)",
+            "short_label": "Tyr14",
+            "resnum": 75,
+            "mature_num": 14,
+            "min_dist_A": 3.48,
+            "type": "Halogen",
+            "rec_atom": "CD2",
+            "lig_atom": "F24"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.55,
+            "type": "Hydrophobic",
+            "rec_atom": "CE2",
+            "lig_atom": "C0"
+          }
+        ]
+      }
+    },
+    "4DJV": {
+      "CNNaffinity": 6.6375,
+      "CNNscore": 0.361,
+      "Vina": -7.943,
+      "LLE_CNN": 4.281,
+      "ASP93_A": 4.72,
+      "ASP289_A": 4.29,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 3,
+        "n_interacting_residues_le_4_0A": 15,
+        "polar_contacts": [
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "N21",
+            "dist_A": 3.17,
+            "lig_xyz": [
+              28.2128,
+              11.5019,
+              22.21
+            ],
+            "rec_xyz": [
+              26.258,
+              9.828,
+              24.064
+            ]
+          },
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "rec_atom": "OG1",
+            "lig_atom": "N28",
+            "dist_A": 3.3,
+            "lig_xyz": [
+              23.2035,
+              13.59,
+              27.3353
+            ],
+            "rec_xyz": [
+              25.509,
+              11.236,
+              27.447
+            ]
+          },
+          {
+            "residue": "ARG296 (Arg235)",
+            "short_label": "Arg235",
+            "rec_atom": "NH2",
+            "lig_atom": "N28",
+            "dist_A": 3.31,
+            "lig_xyz": [
+              23.2035,
+              13.59,
+              27.3353
+            ],
+            "rec_xyz": [
+              23.9,
+              16.069,
+              29.415
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.17,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N21"
+          },
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "resnum": 292,
+            "mature_num": 231,
+            "min_dist_A": 3.3,
+            "type": "H-bond/Polar",
+            "rec_atom": "OG1",
+            "lig_atom": "N28"
+          },
+          {
+            "residue": "ARG296 (Arg235)",
+            "short_label": "Arg235",
+            "resnum": 296,
+            "mature_num": 235,
+            "min_dist_A": 3.31,
+            "type": "H-bond/Polar",
+            "rec_atom": "NH2",
+            "lig_atom": "N28"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 2.74,
+            "type": "Halogen",
+            "rec_atom": "OH",
+            "lig_atom": "F14"
+          },
+          {
+            "residue": "SER71 (Ser10)",
+            "short_label": "Ser10",
+            "resnum": 71,
+            "mature_num": 10,
+            "min_dist_A": 2.92,
+            "type": "Halogen",
+            "rec_atom": "O",
+            "lig_atom": "F24"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 3.06,
+            "type": "Halogen",
+            "rec_atom": "CD2",
+            "lig_atom": "F27"
+          },
+          {
+            "residue": "TRP176 (Trp115)",
+            "short_label": "Trp115",
+            "resnum": 176,
+            "mature_num": 115,
+            "min_dist_A": 3.08,
+            "type": "Halogen",
+            "rec_atom": "CZ2",
+            "lig_atom": "F27"
+          },
+          {
+            "residue": "LYS168 (Lys107)",
+            "short_label": "Lys107",
+            "resnum": 168,
+            "mature_num": 107,
+            "min_dist_A": 3.15,
+            "type": "Halogen",
+            "rec_atom": "O",
+            "lig_atom": "F14"
+          },
+          {
+            "residue": "THR293 (Thr232)",
+            "short_label": "Thr232",
+            "resnum": 293,
+            "mature_num": 232,
+            "min_dist_A": 3.26,
+            "type": "vdW",
+            "rec_atom": "OG1",
+            "lig_atom": "C22"
+          },
+          {
+            "residue": "GLY74 (Gly13)",
+            "short_label": "Gly13",
+            "resnum": 74,
+            "mature_num": 13,
+            "min_dist_A": 3.29,
+            "type": "Hydrophobic",
+            "rec_atom": "CA",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 3.52,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "C19"
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "resnum": 289,
+            "mature_num": 228,
+            "min_dist_A": 3.56,
+            "type": "vdW",
+            "rec_atom": "OD2",
+            "lig_atom": "C1"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 3.59,
+            "type": "Hydrophobic",
+            "rec_atom": "CG",
+            "lig_atom": "C7"
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "resnum": 95,
+            "mature_num": 34,
+            "min_dist_A": 3.64,
+            "type": "vdW",
+            "rec_atom": "O",
+            "lig_atom": "N2"
+          },
+          {
+            "residue": "GLN73 (Gln12)",
+            "short_label": "Gln12",
+            "resnum": 73,
+            "mature_num": 12,
+            "min_dist_A": 3.78,
+            "type": "Hydrophobic",
+            "rec_atom": "C",
+            "lig_atom": "C25"
+          }
+        ]
+      }
+    },
+    "pose_RMSD_5HU1_vs_4DJV_A": 3.774,
+    "all_warnings_combined": "DILI>=0.5;CYP_inh=3/5;RegExtrap",
+    "figure_png": "C:\\Users\\DS\\deep-learning\\experiment\\final_candidates_optionC\\visualizations\\rep3_CHEMBL5925403_binding.png"
+  },
+  "CHEMBL3965121": {
+    "title": "Rep 4: Open-Flap 4DJV Rescued Candidate (5HU1 Clash -> 4DJV Dual-Asp)",
+    "final_tier": "Tier_C1_Core",
+    "final_subtier": "C1_4DJV_OpenFlap_Rescued",
+    "selection_rationale": "4DJV_OpenFlap_Rescued(from_5HU1_Clash93+GNN3/3+4DJV_Youden+Asp<=3.5A)",
+    "canonical_smiles": "CN1C(=O)C2(N=C1N)c1cc(C3CC3)ccc1C[C@]21CC[C@@H](OC(F)F)CC1",
+    "murcko_scaffold": "O=C1NC=NC12c1cc(C3CC3)ccc1CC21CCCCC1",
+    "gnn_mean_prob": 0.4199,
+    "BBB_Martins": 0.8413,
+    "AMES": 0.4532,
+    "hERG": 0.721,
+    "warning_dili_ge_0_5": 0,
+    "5HU1": {
+      "CNNaffinity": 6.1798,
+      "CNNscore": 0.4134,
+      "Vina": 4.638,
+      "LLE_CNN": 2.909,
+      "ASP93_A": 2.36,
+      "ASP289_A": 2.49,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 6,
+        "n_interacting_residues_le_4_0A": 10,
+        "polar_contacts": [
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD1",
+            "lig_atom": "N7",
+            "dist_A": 2.36,
+            "lig_xyz": [
+              22.8654,
+              8.2851,
+              25.0709
+            ],
+            "rec_xyz": [
+              23.283,
+              6.128,
+              24.205
+            ]
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD1",
+            "lig_atom": "N7",
+            "dist_A": 2.49,
+            "lig_xyz": [
+              22.8654,
+              8.2851,
+              25.0709
+            ],
+            "rec_xyz": [
+              24.14,
+              7.193,
+              26.915
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N1",
+            "dist_A": 2.81,
+            "lig_xyz": [
+              21.2065,
+              8.9267,
+              23.4986
+            ],
+            "rec_xyz": [
+              22.175,
+              6.552,
+              22.346
+            ]
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD2",
+            "lig_atom": "N7",
+            "dist_A": 2.82,
+            "lig_xyz": [
+              22.8654,
+              8.2851,
+              25.0709
+            ],
+            "rec_xyz": [
+              23.717,
+              9.274,
+              27.57
+            ]
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "rec_atom": "OH",
+            "lig_atom": "O3",
+            "dist_A": 3.21,
+            "lig_xyz": [
+              19.7915,
+              10.2105,
+              22.1453
+            ],
+            "rec_xyz": [
+              16.987,
+              9.777,
+              20.651
+            ]
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "rec_atom": "O",
+            "lig_atom": "N1",
+            "dist_A": 3.43,
+            "lig_xyz": [
+              21.2065,
+              8.9267,
+              23.4986
+            ],
+            "rec_xyz": [
+              19.43,
+              7.524,
+              26.074
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 2.36,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD1",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "resnum": 289,
+            "mature_num": 228,
+            "min_dist_A": 2.49,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD1",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.21,
+            "type": "H-bond/Polar",
+            "rec_atom": "OH",
+            "lig_atom": "O3"
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "resnum": 95,
+            "mature_num": 34,
+            "min_dist_A": 3.43,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N1"
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "resnum": 96,
+            "mature_num": 35,
+            "min_dist_A": 2.15,
+            "type": "Hydrophobic",
+            "rec_atom": "CB",
+            "lig_atom": "C0"
+          },
+          {
+            "residue": "GLN134 (Gln73)",
+            "short_label": "Gln73",
+            "resnum": 134,
+            "mature_num": 73,
+            "min_dist_A": 2.22,
+            "type": "vdW",
+            "rec_atom": "OE1",
+            "lig_atom": "C12"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.54,
+            "type": "vdW",
+            "rec_atom": "CA",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "TYR259 (Tyr198)",
+            "short_label": "Tyr198",
+            "resnum": 259,
+            "mature_num": 198,
+            "min_dist_A": 3.57,
+            "type": "Hydrophobic",
+            "rec_atom": "CE1",
+            "lig_atom": "C26"
+          },
+          {
+            "residue": "THR390 (Thr329)",
+            "short_label": "Thr329",
+            "resnum": 390,
+            "mature_num": 329,
+            "min_dist_A": 3.63,
+            "type": "vdW",
+            "rec_atom": "OG1",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "ILE171 (Ile110)",
+            "short_label": "Ile110",
+            "resnum": 171,
+            "mature_num": 110,
+            "min_dist_A": 3.73,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "F30"
+          }
+        ]
+      }
+    },
+    "4DJV": {
+      "CNNaffinity": 7.267,
+      "CNNscore": 0.9357,
+      "Vina": -9.781,
+      "LLE_CNN": 3.997,
+      "ASP93_A": 2.91,
+      "ASP289_A": 2.85,
+      "interactions": {
+        "n_polar_contacts_le_3_5A": 6,
+        "n_interacting_residues_le_4_0A": 15,
+        "polar_contacts": [
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD2",
+            "lig_atom": "N7",
+            "dist_A": 2.85,
+            "lig_xyz": [
+              23.1594,
+              8.9423,
+              24.6707
+            ],
+            "rec_xyz": [
+              23.803,
+              9.233,
+              27.43
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD1",
+            "lig_atom": "N7",
+            "dist_A": 2.91,
+            "lig_xyz": [
+              23.1594,
+              8.9423,
+              24.6707
+            ],
+            "rec_xyz": [
+              23.335,
+              6.113,
+              24.013
+            ]
+          },
+          {
+            "residue": "TRP137 (Trp76)",
+            "short_label": "Trp76",
+            "rec_atom": "NE1",
+            "lig_atom": "O27",
+            "dist_A": 2.93,
+            "lig_xyz": [
+              16.9598,
+              9.4579,
+              19.7714
+            ],
+            "rec_xyz": [
+              17.138,
+              9.605,
+              16.846
+            ]
+          },
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "rec_atom": "OD1",
+            "lig_atom": "N7",
+            "dist_A": 3.03,
+            "lig_xyz": [
+              23.1594,
+              8.9423,
+              24.6707
+            ],
+            "rec_xyz": [
+              24.282,
+              7.156,
+              26.839
+            ]
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "rec_atom": "OD2",
+            "lig_atom": "N5",
+            "dist_A": 3.1,
+            "lig_xyz": [
+              22.6062,
+              9.6578,
+              22.5016
+            ],
+            "rec_xyz": [
+              22.322,
+              6.6,
+              22.109
+            ]
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "rec_atom": "O",
+            "lig_atom": "N7",
+            "dist_A": 3.28,
+            "lig_xyz": [
+              23.1594,
+              8.9423,
+              24.6707
+            ],
+            "rec_xyz": [
+              26.258,
+              9.828,
+              24.064
+            ]
+          }
+        ],
+        "top_residues": [
+          {
+            "residue": "ASP289 (Asp228)",
+            "short_label": "Asp228",
+            "resnum": 289,
+            "mature_num": 228,
+            "min_dist_A": 2.85,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD2",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "ASP93 (Asp32)",
+            "short_label": "Asp32",
+            "resnum": 93,
+            "mature_num": 32,
+            "min_dist_A": 2.91,
+            "type": "H-bond/Polar",
+            "rec_atom": "OD1",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "TRP137 (Trp76)",
+            "short_label": "Trp76",
+            "resnum": 137,
+            "mature_num": 76,
+            "min_dist_A": 2.93,
+            "type": "H-bond/Polar",
+            "rec_atom": "NE1",
+            "lig_atom": "O27"
+          },
+          {
+            "residue": "GLY291 (Gly230)",
+            "short_label": "Gly230",
+            "resnum": 291,
+            "mature_num": 230,
+            "min_dist_A": 3.28,
+            "type": "H-bond/Polar",
+            "rec_atom": "O",
+            "lig_atom": "N7"
+          },
+          {
+            "residue": "ILE179 (Ile118)",
+            "short_label": "Ile118",
+            "resnum": 179,
+            "mature_num": 118,
+            "min_dist_A": 3.03,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C19"
+          },
+          {
+            "residue": "VAL130 (Val69)",
+            "short_label": "Val69",
+            "resnum": 130,
+            "mature_num": 69,
+            "min_dist_A": 3.11,
+            "type": "vdW",
+            "rec_atom": "CG1",
+            "lig_atom": "O27"
+          },
+          {
+            "residue": "ARG189 (Arg128)",
+            "short_label": "Arg128",
+            "resnum": 189,
+            "mature_num": 128,
+            "min_dist_A": 3.2,
+            "type": "Halogen",
+            "rec_atom": "CG",
+            "lig_atom": "F30"
+          },
+          {
+            "residue": "TYR132 (Tyr71)",
+            "short_label": "Tyr71",
+            "resnum": 132,
+            "mature_num": 71,
+            "min_dist_A": 3.22,
+            "type": "vdW",
+            "rec_atom": "OH",
+            "lig_atom": "C12"
+          },
+          {
+            "residue": "ASN98 (Asn37)",
+            "short_label": "Asn37",
+            "resnum": 98,
+            "mature_num": 37,
+            "min_dist_A": 3.3,
+            "type": "Halogen",
+            "rec_atom": "OD1",
+            "lig_atom": "F30"
+          },
+          {
+            "residue": "PHE169 (Phe108)",
+            "short_label": "Phe108",
+            "resnum": 169,
+            "mature_num": 108,
+            "min_dist_A": 3.33,
+            "type": "Hydrophobic",
+            "rec_atom": "CD1",
+            "lig_atom": "C12"
+          },
+          {
+            "residue": "THR292 (Thr231)",
+            "short_label": "Thr231",
+            "resnum": 292,
+            "mature_num": 231,
+            "min_dist_A": 3.55,
+            "type": "vdW",
+            "rec_atom": "OG1",
+            "lig_atom": "C0"
+          },
+          {
+            "residue": "TRP176 (Trp115)",
+            "short_label": "Trp115",
+            "resnum": 176,
+            "mature_num": 115,
+            "min_dist_A": 3.77,
+            "type": "Hydrophobic",
+            "rec_atom": "CZ2",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "SER96 (Ser35)",
+            "short_label": "Ser35",
+            "resnum": 96,
+            "mature_num": 35,
+            "min_dist_A": 3.78,
+            "type": "Hydrophobic",
+            "rec_atom": "CB",
+            "lig_atom": "F29"
+          },
+          {
+            "residue": "LEU91 (Leu30)",
+            "short_label": "Leu30",
+            "resnum": 91,
+            "mature_num": 30,
+            "min_dist_A": 3.83,
+            "type": "Hydrophobic",
+            "rec_atom": "CD2",
+            "lig_atom": "C25"
+          },
+          {
+            "residue": "GLY95 (Gly34)",
+            "short_label": "Gly34",
+            "resnum": 95,
+            "mature_num": 34,
+            "min_dist_A": 3.92,
+            "type": "vdW",
+            "rec_atom": "CA",
+            "lig_atom": "N7"
+          }
+        ]
+      }
+    },
+    "pose_RMSD_5HU1_vs_4DJV_A": 7.254,
+    "all_warnings_combined": "hERG_high(0.72); 5HU1_closed_flap_clash_rescued_by_4DJV",
+    "figure_png": "C:\\Users\\DS\\deep-learning\\experiment\\final_candidates_optionC\\visualizations\\rep4_CHEMBL3965121_binding.png"
+  }
+}

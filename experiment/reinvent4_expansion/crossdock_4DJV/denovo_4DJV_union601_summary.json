@@ -1,0 +1,41 @@
+{
+  "completed_utc": "2026-12-15T10:13:58",
+  "protocol_matches_chembl_4djv_100pct": true,
+  "integrity": {
+    "union_input_compounds": 601,
+    "compounds_docked_ok": 601,
+    "coverage_pct": 100.0,
+    "total_isomers_docked": 835,
+    "total_instances_docked": 1613,
+    "total_poses_written_sdf_gz": 14517,
+    "best_poses_written_sdf_gz": 601
+  },
+  "runtime_and_gpu": {
+    "n_batches": 5,
+    "total_4djv_gnina_gpu_seconds": 4070.8,
+    "total_4djv_gnina_gpu_minutes": 67.85,
+    "mean_sec_per_instance": 2.524,
+    "peak_vram_mib": 2366,
+    "total_script_wall_seconds": 4093.58
+  },
+  "cross_receptor_comparison": {
+    "spearman_CNNaffinity_rho": 0.2188,
+    "spearman_CNNaffinity_p": 5.966595482559153e-08,
+    "spearman_CNNscore_rho": 0.228,
+    "5HU1_CNNaff_median": 7.268,
+    "4DJV_CNNaff_median": 6.687,
+    "delta_CNNaff_median": -0.529,
+    "pose_RMSD_median_A": 6.139,
+    "pose_RMSD_le_2_0A_pct": 7.2,
+    "clash47_vina_5hu1_median": 4.07,
+    "clash47_vina_4djv_median": -7.91,
+    "clash47_resolved_vina_lt0_pct": 100.0,
+    "4DJV_any_asp35_pct": 27.6,
+    "4DJV_dual_asp35_pct": 4.0,
+    "pass_4djv_youden_count": 205,
+    "pass_4djv_youden_asp35_count": 72,
+    "rescued_4djv_strict_count": 17,
+    "rescued_from_clash_count": 13,
+    "rescued_from_elen_only_count": 4
+  }
+}

@@ -1,0 +1,2353 @@
+{
+  "source_predictions": "C:\\Users\\DS\\deep-learning\\experiment\\bace_admet_full_predictions.tsv.gz",
+  "total_input_compounds": 419865,
+  "total_unique_cyclic_scaffolds": 176778,
+  "final_candidates_locked": false,
+  "existing_data_modified": false,
+  "platt_calibration_mappings": {
+    "BBB_Martins": {
+      "endpoint": "BBB_Martins",
+      "platt_slope_a": 0.8808990524270707,
+      "platt_intercept_b": -0.5126613566435912,
+      "strictly_monotonic_increasing": true,
+      "raw_thresholds_full_precision": {
+        "default_0.5": 0.5,
+        "sens_ge_0.85": 0.7122330665588379,
+        "youden_j": 0.7518613934516907,
+        "spec_ge_0.85": 0.8439202308654785
+      },
+      "equivalent_platt_calibrated_thresholds": {
+        "default_0.5": 0.3745698489329171,
+        "sens_ge_0.85": 0.5709326131748594,
+        "youden_j": 0.6139323341827366,
+        "spec_ge_0.85": 0.7259208064024867
+      }
+    },
+    "AMES": {
+      "endpoint": "AMES",
+      "platt_slope_a": 1.0271473021684425,
+      "platt_intercept_b": -0.9434858250971535,
+      "strictly_monotonic_increasing": true,
+      "raw_thresholds_full_precision": {
+        "sens_ge_0.90": 0.359337717294693,
+        "safety_sens_ge_0.85": 0.48056650161743164,
+        "default_0.5": 0.5,
+        "youden_j": 0.6109269261360168
+      },
+      "equivalent_platt_calibrated_thresholds": {
+        "sens_ge_0.90": 0.17691016766689302,
+        "safety_sens_ge_0.85": 0.26437142146873516,
+        "default_0.5": 0.28019676022611195,
+        "youden_j": 0.3822458658404072
+      }
+    },
+    "hERG": {
+      "endpoint": "hERG",
+      "platt_slope_a": 0.5068721503706279,
+      "platt_intercept_b": -0.21308557695878577,
+      "strictly_monotonic_increasing": true,
+      "raw_thresholds_full_precision": {
+        "default_0.5": 0.5,
+        "sens_ge_0.90": 0.6573692560195923,
+        "safety_sens_ge_0.85": 0.7394779920578003,
+        "youden_j": 0.8782287836074829
+      },
+      "equivalent_platt_calibrated_thresholds": {
+        "default_0.5": 0.44692926241252623,
+        "sens_ge_0.90": 0.5292636556404464,
+        "safety_sens_ge_0.85": 0.5782789853815665,
+        "youden_j": 0.6874820315271816
+      }
+    },
+    "DILI": {
+      "endpoint": "DILI",
+      "platt_slope_a": 0.12646553746740102,
+      "platt_intercept_b": 0.6379423814394193,
+      "strictly_monotonic_increasing": true,
+      "raw_thresholds_full_precision": {
+        "youden_j": 0.05947868898510933,
+        "safety_sens_ge_0.85": 0.11820433288812637,
+        "default_0.5": 0.5
+      },
+      "equivalent_platt_calibrated_thresholds": {
+        "youden_j": 0.5717009254968255,
+        "safety_sens_ge_0.85": 0.5947902811523236,
+        "default_0.5": 0.6542881851285749
+      }
+    }
+  },
+  "raw_vs_platt_equivalence_on_419865": {
+    "BBB_Martins_youden_ge": {
+      "raw_threshold": 0.7518613934516907,
+      "platt_threshold": 0.6139323341827366,
+      "pass_raw": 104627,
+      "pass_platt": 104627,
+      "discrepancy_count": 0
+    },
+    "BBB_Martins_spec85_ge": {
+      "raw_threshold": 0.8439202308654785,
+      "platt_threshold": 0.7259208064024867,
+      "pass_raw": 58597,
+      "pass_platt": 58597,
+      "discrepancy_count": 0
+    },
+    "AMES_sens85_lt": {
+      "raw_threshold": 0.48056650161743164,
+      "platt_threshold": 0.26437142146873516,
+      "pass_raw": 306965,
+      "pass_platt": 306965,
+      "discrepancy_count": 0
+    },
+    "AMES_youden_lt": {
+      "raw_threshold": 0.6109269261360168,
+      "platt_threshold": 0.3822458658404072,
+      "pass_raw": 358294,
+      "pass_platt": 358294,
+      "discrepancy_count": 0
+    },
+    "hERG_sens85_lt": {
+      "raw_threshold": 0.7394779920578003,
+      "platt_threshold": 0.5782789853815665,
+      "pass_raw": 161076,
+      "pass_platt": 161076,
+      "discrepancy_count": 0
+    },
+    "hERG_youden_lt": {
+      "raw_threshold": 0.8782287836074829,
+      "platt_threshold": 0.6874820315271816,
+      "pass_raw": 268985,
+      "pass_platt": 268985,
+      "discrepancy_count": 0
+    }
+  },
+  "drugbank_reference": {
+    "drugbank_all_n": 2845,
+    "drugbank_cns_atc_n": 388,
+    "properties": {
+      "molecular_weight": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "Dalton",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 119.1716,
+          "p10": 152.1622,
+          "p25": 241.251,
+          "p50": 334.032,
+          "p75": 446.559,
+          "p90": 603.978,
+          "p95": 810.6788
+        },
+        "drugbank_cns_q": {
+          "p05": 142.5024,
+          "p10": 173.315,
+          "p25": 231.2895,
+          "p50": 292.404,
+          "p75": 351.663,
+          "p90": 417.1416,
+          "p95": 458.0766
+        }
+      },
+      "logP": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "log-ratio",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": -4.8803,
+          "p10": -1.9766,
+          "p25": 0.2506,
+          "p50": 2.3668,
+          "p75": 3.875,
+          "p90": 5.181,
+          "p95": 6.1551
+        },
+        "drugbank_cns_q": {
+          "p05": 0.2523,
+          "p10": 0.7181,
+          "p25": 1.5102,
+          "p50": 2.695,
+          "p75": 3.8441,
+          "p90": 4.4967,
+          "p95": 4.8897
+        }
+      },
+      "hydrogen_bond_acceptors": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 1.0,
+          "p10": 2.0,
+          "p25": 3.0,
+          "p50": 4.0,
+          "p75": 6.0,
+          "p90": 10.0,
+          "p95": 14.0
+        },
+        "drugbank_cns_q": {
+          "p05": 1.0,
+          "p10": 2.0,
+          "p25": 2.0,
+          "p50": 3.0,
+          "p75": 4.0,
+          "p90": 5.0,
+          "p95": 6.0
+        }
+      },
+      "hydrogen_bond_donors": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 1.0,
+          "p50": 2.0,
+          "p75": 3.0,
+          "p90": 4.0,
+          "p95": 7.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 1.0,
+          "p75": 2.0,
+          "p90": 2.0,
+          "p95": 3.0
+        }
+      },
+      "Lipinski": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "# of 4",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 2.0,
+          "p10": 2.0,
+          "p25": 3.0,
+          "p50": 4.0,
+          "p75": 4.0,
+          "p90": 4.0,
+          "p95": 4.0
+        },
+        "drugbank_cns_q": {
+          "p05": 3.0,
+          "p10": 4.0,
+          "p25": 4.0,
+          "p50": 4.0,
+          "p75": 4.0,
+          "p90": 4.0,
+          "p95": 4.0
+        }
+      },
+      "QED": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "-",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.1012,
+          "p10": 0.1797,
+          "p25": 0.3398,
+          "p50": 0.5276,
+          "p75": 0.6984,
+          "p90": 0.8049,
+          "p95": 0.8484
+        },
+        "drugbank_cns_q": {
+          "p05": 0.4094,
+          "p10": 0.4733,
+          "p25": 0.6096,
+          "p50": 0.7216,
+          "p75": 0.8123,
+          "p90": 0.8606,
+          "p95": 0.8903
+        }
+      },
+      "stereo_centers": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 1.0,
+          "p75": 3.0,
+          "p90": 7.0,
+          "p95": 9.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 1.0,
+          "p75": 1.0,
+          "p90": 3.0,
+          "p95": 4.0
+        }
+      },
+      "tpsa": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "Å^2",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 6.48,
+          "p10": 20.23,
+          "p25": 42.85,
+          "p50": 74.6,
+          "p75": 112.73,
+          "p90": 180.68,
+          "p95": 244.884
+        },
+        "drugbank_cns_q": {
+          "p05": 6.48,
+          "p10": 12.03,
+          "p25": 29.54,
+          "p50": 46.21,
+          "p75": 66.4425,
+          "p90": 86.442,
+          "p95": 104.29
+        }
+      },
+      "PAINS_alert": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0,
+          "p95": 0.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0,
+          "p95": 0.0
+        }
+      },
+      "BRENK_alert": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 1.0,
+          "p90": 2.0,
+          "p95": 3.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 1.0,
+          "p90": 1.0,
+          "p95": 2.0
+        }
+      },
+      "NIH_alert": {
+        "category": "Physicochemical",
+        "task_type": "regression",
+        "units": "#",
+        "tdc_size": null,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 1.0,
+          "p90": 1.0,
+          "p95": 2.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.0,
+          "p95": 1.0
+        }
+      },
+      "HIA_Hou": {
+        "category": "Absorption",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 578,
+        "tdc_auroc": 0.994,
+        "tdc_auprc": 0.9995,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0133,
+          "p10": 0.2019,
+          "p25": 0.8723,
+          "p50": 0.9979,
+          "p75": 0.9999,
+          "p90": 1.0,
+          "p95": 1.0
+        },
+        "drugbank_cns_q": {
+          "p05": 0.9168,
+          "p10": 0.9875,
+          "p25": 0.9986,
+          "p50": 0.9997,
+          "p75": 1.0,
+          "p90": 1.0,
+          "p95": 1.0
+        },
+        "drugbank_all_ge_0_5": 0.8453,
+        "drugbank_cns_ge_0_5": 0.9691
+      },
+      "Bioavailability_Ma": {
+        "category": "Absorption",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 640,
+        "tdc_auroc": 0.7164,
+        "tdc_auprc": 0.87,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.1018,
+          "p10": 0.319,
+          "p25": 0.6279,
+          "p50": 0.797,
+          "p75": 0.8893,
+          "p90": 0.9303,
+          "p95": 0.9471
+        },
+        "drugbank_cns_q": {
+          "p05": 0.5485,
+          "p10": 0.6478,
+          "p25": 0.7789,
+          "p50": 0.8767,
+          "p75": 0.924,
+          "p90": 0.9481,
+          "p95": 0.9563
+        },
+        "drugbank_all_ge_0_5": 0.8302,
+        "drugbank_cns_ge_0_5": 0.9639
+      },
+      "Solubility_AqSolDB": {
+        "category": "Absorption",
+        "task_type": "regression",
+        "units": "log(mol/L)",
+        "tdc_size": 9980,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.8166,
+        "drugbank_all_q": {
+          "p05": -5.8776,
+          "p10": -5.3516,
+          "p25": -4.3671,
+          "p50": -3.1189,
+          "p75": -1.6993,
+          "p90": -0.4837,
+          "p95": 0.1673
+        },
+        "drugbank_cns_q": {
+          "p05": -5.284,
+          "p10": -4.7852,
+          "p25": -3.9605,
+          "p50": -2.933,
+          "p75": -1.854,
+          "p90": -0.9148,
+          "p95": -0.3278
+        }
+      },
+      "Lipophilicity_AstraZeneca": {
+        "category": "Absorption",
+        "task_type": "regression",
+        "units": "log-ratio",
+        "tdc_size": 4200,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.7712,
+        "drugbank_all_q": {
+          "p05": -2.6257,
+          "p10": -1.7762,
+          "p25": -0.3882,
+          "p50": 1.3085,
+          "p75": 2.7377,
+          "p90": 3.6048,
+          "p95": 4.0031
+        },
+        "drugbank_cns_q": {
+          "p05": -0.9172,
+          "p10": -0.2761,
+          "p25": 0.7017,
+          "p50": 1.7626,
+          "p75": 2.6182,
+          "p90": 3.2695,
+          "p95": 3.5675
+        }
+      },
+      "HydrationFreeEnergy_FreeSolv": {
+        "category": "Absorption",
+        "task_type": "regression",
+        "units": "kcal/mol",
+        "tdc_size": 642,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.8877,
+        "drugbank_all_q": {
+          "p05": -32.2126,
+          "p10": -24.2804,
+          "p25": -17.1177,
+          "p50": -12.6681,
+          "p75": -9.3176,
+          "p90": -6.4166,
+          "p95": -4.0314
+        },
+        "drugbank_cns_q": {
+          "p05": -16.6421,
+          "p10": -14.3169,
+          "p25": -12.3251,
+          "p50": -10.3724,
+          "p75": -8.4707,
+          "p90": -7.4562,
+          "p95": -6.458
+        }
+      },
+      "Caco2_Wang": {
+        "category": "Absorption",
+        "task_type": "regression",
+        "units": "log(10^-6 cm/s)",
+        "tdc_size": 906,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.7065,
+        "drugbank_all_q": {
+          "p05": -7.2519,
+          "p10": -6.3428,
+          "p25": -5.4505,
+          "p50": -4.9344,
+          "p75": -4.5875,
+          "p90": -4.3559,
+          "p95": -4.2206
+        },
+        "drugbank_cns_q": {
+          "p05": -5.3685,
+          "p10": -5.0564,
+          "p25": -4.8047,
+          "p50": -4.5797,
+          "p75": -4.4008,
+          "p90": -4.2847,
+          "p95": -4.1301
+        }
+      },
+      "PAMPA_NCATS": {
+        "category": "Absorption",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 2034,
+        "tdc_auroc": 0.7864,
+        "tdc_auprc": 0.9549,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0025,
+          "p10": 0.0195,
+          "p25": 0.2661,
+          "p50": 0.7806,
+          "p75": 0.9394,
+          "p90": 0.9741,
+          "p95": 0.9845
+        },
+        "drugbank_cns_q": {
+          "p05": 0.2209,
+          "p10": 0.5905,
+          "p25": 0.8362,
+          "p50": 0.9279,
+          "p75": 0.9622,
+          "p90": 0.976,
+          "p95": 0.982
+        },
+        "drugbank_all_ge_0_5": 0.658,
+        "drugbank_cns_ge_0_5": 0.9175
+      },
+      "Pgp_Broccatelli": {
+        "category": "Absorption",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 1212,
+        "tdc_auroc": 0.9475,
+        "tdc_auprc": 0.9581,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0002,
+          "p10": 0.0006,
+          "p25": 0.0038,
+          "p50": 0.0765,
+          "p75": 0.4323,
+          "p90": 0.8113,
+          "p95": 0.9257
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0008,
+          "p10": 0.0023,
+          "p25": 0.015,
+          "p50": 0.1357,
+          "p75": 0.5425,
+          "p90": 0.7726,
+          "p95": 0.8798
+        },
+        "drugbank_all_ge_0_5": 0.2211,
+        "drugbank_cns_ge_0_5": 0.2887
+      },
+      "BBB_Martins": {
+        "category": "Distribution",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 1975,
+        "tdc_auroc": 0.9004,
+        "tdc_auprc": 0.959,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0521,
+          "p10": 0.1384,
+          "p25": 0.3924,
+          "p50": 0.718,
+          "p75": 0.9356,
+          "p90": 0.9804,
+          "p95": 0.988
+        },
+        "drugbank_cns_q": {
+          "p05": 0.4321,
+          "p10": 0.6335,
+          "p25": 0.8822,
+          "p50": 0.9569,
+          "p75": 0.9814,
+          "p90": 0.9906,
+          "p95": 0.9934
+        },
+        "drugbank_all_ge_0_5": 0.6707,
+        "drugbank_cns_ge_0_5": 0.9304
+      },
+      "PPBR_AZ": {
+        "category": "Distribution",
+        "task_type": "regression",
+        "units": "%",
+        "tdc_size": 1614,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.5889,
+        "drugbank_all_q": {
+          "p05": 10.5288,
+          "p10": 21.8651,
+          "p25": 45.9025,
+          "p50": 74.0344,
+          "p75": 93.2237,
+          "p90": 100.4738,
+          "p95": 103.8833
+        },
+        "drugbank_cns_q": {
+          "p05": 18.6643,
+          "p10": 28.4777,
+          "p25": 48.9739,
+          "p50": 69.6908,
+          "p75": 88.9207,
+          "p90": 96.2721,
+          "p95": 99.5065
+        }
+      },
+      "VDss_Lombardo": {
+        "category": "Distribution",
+        "task_type": "regression",
+        "units": "L/kg",
+        "tdc_size": 1111,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": -1.2107,
+        "drugbank_all_q": {
+          "p05": -4.2342,
+          "p10": -2.9688,
+          "p25": -1.0712,
+          "p50": 1.3457,
+          "p75": 5.1624,
+          "p90": 10.0212,
+          "p95": 13.7966
+        },
+        "drugbank_cns_q": {
+          "p05": -3.8132,
+          "p10": -2.8296,
+          "p25": -0.8347,
+          "p50": 2.1947,
+          "p75": 5.6211,
+          "p90": 9.8549,
+          "p95": 13.1699
+        }
+      },
+      "Half_Life_Obach": {
+        "category": "Excretion",
+        "task_type": "regression",
+        "units": "hr",
+        "tdc_size": 665,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": -2.3857,
+        "drugbank_all_q": {
+          "p05": -13.2884,
+          "p10": -7.87,
+          "p25": 1.7634,
+          "p50": 15.6039,
+          "p75": 38.4448,
+          "p90": 72.0034,
+          "p95": 104.8862
+        },
+        "drugbank_cns_q": {
+          "p05": -10.8788,
+          "p10": -5.3481,
+          "p25": 3.7326,
+          "p50": 15.121,
+          "p75": 32.0004,
+          "p90": 55.4023,
+          "p95": 67.3985
+        }
+      },
+      "Clearance_Hepatocyte_AZ": {
+        "category": "Excretion",
+        "task_type": "regression",
+        "units": "uL/min/10^6 cells",
+        "tdc_size": 1020,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.264,
+        "drugbank_all_q": {
+          "p05": -21.1111,
+          "p10": -7.9586,
+          "p25": 9.2669,
+          "p50": 31.6168,
+          "p75": 70.5019,
+          "p90": 106.1029,
+          "p95": 130.1947
+        },
+        "drugbank_cns_q": {
+          "p05": 4.104,
+          "p10": 9.7847,
+          "p25": 23.327,
+          "p50": 44.9161,
+          "p75": 65.7238,
+          "p90": 87.0097,
+          "p95": 97.9194
+        }
+      },
+      "Clearance_Microsome_AZ": {
+        "category": "Excretion",
+        "task_type": "regression",
+        "units": "uL/min/mg",
+        "tdc_size": 1102,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.2767,
+        "drugbank_all_q": {
+          "p05": -25.3119,
+          "p10": -17.49,
+          "p25": 0.7347,
+          "p50": 25.3866,
+          "p75": 59.9734,
+          "p90": 100.1977,
+          "p95": 130.7061
+        },
+        "drugbank_cns_q": {
+          "p05": -21.62,
+          "p10": -13.6598,
+          "p25": 2.6129,
+          "p50": 19.5786,
+          "p75": 43.0706,
+          "p90": 63.1143,
+          "p95": 72.9273
+        }
+      },
+      "CYP1A2_Veith": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 12579,
+        "tdc_auroc": 0.9411,
+        "tdc_auprc": 0.9352,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0,
+          "p10": 0.0004,
+          "p25": 0.0053,
+          "p50": 0.066,
+          "p75": 0.352,
+          "p90": 0.7693,
+          "p95": 0.903
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0057,
+          "p10": 0.0127,
+          "p25": 0.0465,
+          "p50": 0.2432,
+          "p75": 0.6401,
+          "p90": 0.8459,
+          "p95": 0.9047
+        },
+        "drugbank_all_ge_0_5": 0.1902,
+        "drugbank_cns_ge_0_5": 0.3325
+      },
+      "CYP2C19_Veith": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 12665,
+        "tdc_auroc": 0.9062,
+        "tdc_auprc": 0.8753,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0028,
+          "p10": 0.0059,
+          "p25": 0.0194,
+          "p50": 0.0898,
+          "p75": 0.3112,
+          "p90": 0.6403,
+          "p95": 0.8159
+        },
+        "drugbank_cns_q": {
+          "p05": 0.008,
+          "p10": 0.0178,
+          "p25": 0.0601,
+          "p50": 0.1564,
+          "p75": 0.3363,
+          "p90": 0.6243,
+          "p95": 0.7851
+        },
+        "drugbank_all_ge_0_5": 0.1466,
+        "drugbank_cns_ge_0_5": 0.1495
+      },
+      "CYP2C9_Veith": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 12092,
+        "tdc_auroc": 0.9077,
+        "tdc_auprc": 0.8224,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0005,
+          "p10": 0.0013,
+          "p25": 0.0062,
+          "p50": 0.0345,
+          "p75": 0.1926,
+          "p90": 0.5039,
+          "p95": 0.7203
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0016,
+          "p10": 0.0032,
+          "p25": 0.0111,
+          "p50": 0.0348,
+          "p75": 0.1139,
+          "p90": 0.4191,
+          "p95": 0.5694
+        },
+        "drugbank_all_ge_0_5": 0.1019,
+        "drugbank_cns_ge_0_5": 0.0773
+      },
+      "CYP2D6_Veith": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 13130,
+        "tdc_auroc": 0.8861,
+        "tdc_auprc": 0.7255,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0016,
+          "p10": 0.0033,
+          "p25": 0.0101,
+          "p50": 0.0527,
+          "p75": 0.2561,
+          "p90": 0.6892,
+          "p95": 0.8491
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0016,
+          "p10": 0.0033,
+          "p25": 0.0335,
+          "p50": 0.2044,
+          "p75": 0.7156,
+          "p90": 0.8939,
+          "p95": 0.934
+        },
+        "drugbank_all_ge_0_5": 0.1476,
+        "drugbank_cns_ge_0_5": 0.3376
+      },
+      "CYP3A4_Veith": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 12328,
+        "tdc_auroc": 0.9116,
+        "tdc_auprc": 0.8734,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0001,
+          "p10": 0.0003,
+          "p25": 0.0029,
+          "p50": 0.0511,
+          "p75": 0.3149,
+          "p90": 0.76,
+          "p95": 0.9101
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0004,
+          "p10": 0.001,
+          "p25": 0.0092,
+          "p50": 0.0691,
+          "p75": 0.2567,
+          "p90": 0.5001,
+          "p95": 0.7791
+        },
+        "drugbank_all_ge_0_5": 0.1736,
+        "drugbank_cns_ge_0_5": 0.1005
+      },
+      "CYP2C9_Substrate_CarbonMangels": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 666,
+        "tdc_auroc": 0.6279,
+        "tdc_auprc": 0.3696,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0008,
+          "p10": 0.0116,
+          "p25": 0.0594,
+          "p50": 0.1314,
+          "p75": 0.2251,
+          "p90": 0.3235,
+          "p95": 0.3908
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0538,
+          "p10": 0.0908,
+          "p25": 0.1373,
+          "p50": 0.1977,
+          "p75": 0.2876,
+          "p90": 0.3568,
+          "p95": 0.4331
+        },
+        "drugbank_all_ge_0_5": 0.0169,
+        "drugbank_cns_ge_0_5": 0.0155
+      },
+      "CYP2D6_Substrate_CarbonMangels": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 664,
+        "tdc_auroc": 0.82,
+        "tdc_auprc": 0.6602,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0012,
+          "p10": 0.0058,
+          "p25": 0.0358,
+          "p50": 0.1092,
+          "p75": 0.2726,
+          "p90": 0.5645,
+          "p95": 0.6735
+        },
+        "drugbank_cns_q": {
+          "p05": 0.041,
+          "p10": 0.064,
+          "p25": 0.1334,
+          "p50": 0.3745,
+          "p75": 0.6165,
+          "p90": 0.7515,
+          "p95": 0.7848
+        },
+        "drugbank_all_ge_0_5": 0.1293,
+        "drugbank_cns_ge_0_5": 0.3789
+      },
+      "CYP3A4_Substrate_CarbonMangels": {
+        "category": "Metabolism",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 667,
+        "tdc_auroc": 0.7048,
+        "tdc_auprc": 0.7272,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0254,
+          "p10": 0.0602,
+          "p25": 0.1833,
+          "p50": 0.4447,
+          "p75": 0.6571,
+          "p90": 0.7737,
+          "p95": 0.8202
+        },
+        "drugbank_cns_q": {
+          "p05": 0.1298,
+          "p10": 0.2276,
+          "p25": 0.3783,
+          "p50": 0.5474,
+          "p75": 0.6561,
+          "p90": 0.7397,
+          "p95": 0.7768
+        },
+        "drugbank_all_ge_0_5": 0.4418,
+        "drugbank_cns_ge_0_5": 0.5799
+      },
+      "hERG": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 648,
+        "tdc_auroc": 0.8388,
+        "tdc_auprc": 0.9062,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0083,
+          "p10": 0.0158,
+          "p25": 0.0535,
+          "p50": 0.2951,
+          "p75": 0.7437,
+          "p90": 0.9319,
+          "p95": 0.964
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0181,
+          "p10": 0.026,
+          "p25": 0.1682,
+          "p50": 0.5732,
+          "p75": 0.915,
+          "p90": 0.9597,
+          "p95": 0.9759
+        },
+        "drugbank_all_ge_0_5": 0.3719,
+        "drugbank_cns_ge_0_5": 0.5387
+      },
+      "ClinTox": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 1459,
+        "tdc_auroc": 0.9275,
+        "tdc_auprc": 0.6069,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0059,
+          "p10": 0.0149,
+          "p25": 0.0375,
+          "p50": 0.0975,
+          "p75": 0.25,
+          "p90": 0.4503,
+          "p95": 0.573
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0136,
+          "p10": 0.024,
+          "p25": 0.0637,
+          "p50": 0.1791,
+          "p75": 0.4171,
+          "p90": 0.555,
+          "p95": 0.6009
+        },
+        "drugbank_all_ge_0_5": 0.0759,
+        "drugbank_cns_ge_0_5": 0.1314
+      },
+      "AMES": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 7255,
+        "tdc_auroc": 0.8816,
+        "tdc_auprc": 0.8958,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0181,
+          "p10": 0.0378,
+          "p25": 0.0891,
+          "p50": 0.2197,
+          "p75": 0.4543,
+          "p90": 0.6674,
+          "p95": 0.8077
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0405,
+          "p10": 0.0623,
+          "p25": 0.1123,
+          "p50": 0.2133,
+          "p75": 0.3943,
+          "p90": 0.5792,
+          "p95": 0.7144
+        },
+        "drugbank_all_ge_0_5": 0.2091,
+        "drugbank_cns_ge_0_5": 0.1495
+      },
+      "DILI": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 475,
+        "tdc_auroc": 0.8815,
+        "tdc_auprc": 0.8777,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0174,
+          "p10": 0.0502,
+          "p25": 0.1362,
+          "p50": 0.4031,
+          "p75": 0.8289,
+          "p90": 0.9468,
+          "p95": 0.9761
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0457,
+          "p10": 0.0705,
+          "p25": 0.1523,
+          "p50": 0.3058,
+          "p75": 0.655,
+          "p90": 0.9012,
+          "p95": 0.9476
+        },
+        "drugbank_all_ge_0_5": 0.4429,
+        "drugbank_cns_ge_0_5": 0.3041
+      },
+      "Carcinogens_Lagunin": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 278,
+        "tdc_auroc": 0.7723,
+        "tdc_auprc": 0.6083,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0064,
+          "p10": 0.0196,
+          "p25": 0.082,
+          "p50": 0.1644,
+          "p75": 0.2855,
+          "p90": 0.4387,
+          "p95": 0.5415
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0302,
+          "p10": 0.0593,
+          "p25": 0.1045,
+          "p50": 0.1566,
+          "p75": 0.2128,
+          "p90": 0.3062,
+          "p95": 0.3739
+        },
+        "drugbank_all_ge_0_5": 0.0622,
+        "drugbank_cns_ge_0_5": 0.0206
+      },
+      "LD50_Zhu": {
+        "category": "Toxicity",
+        "task_type": "regression",
+        "units": "log(1/(mol/kg))",
+        "tdc_size": 7342,
+        "tdc_auroc": null,
+        "tdc_auprc": null,
+        "tdc_r2": 0.5959,
+        "drugbank_all_q": {
+          "p05": 1.4854,
+          "p10": 1.687,
+          "p25": 2.0318,
+          "p50": 2.4427,
+          "p75": 2.8534,
+          "p90": 3.2828,
+          "p95": 3.5425
+        },
+        "drugbank_cns_q": {
+          "p05": 1.7854,
+          "p10": 1.9657,
+          "p25": 2.2933,
+          "p50": 2.6361,
+          "p75": 2.9314,
+          "p90": 3.265,
+          "p95": 3.4098
+        }
+      },
+      "Skin_Reaction": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 404,
+        "tdc_auroc": 0.718,
+        "tdc_auprc": 0.873,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.1225,
+          "p10": 0.1874,
+          "p25": 0.3305,
+          "p50": 0.5207,
+          "p75": 0.7187,
+          "p90": 0.8521,
+          "p95": 0.8983
+        },
+        "drugbank_cns_q": {
+          "p05": 0.2628,
+          "p10": 0.3223,
+          "p25": 0.4948,
+          "p50": 0.6018,
+          "p75": 0.7125,
+          "p90": 0.7959,
+          "p95": 0.8278
+        },
+        "drugbank_all_ge_0_5": 0.5353,
+        "drugbank_cns_ge_0_5": 0.7397
+      },
+      "NR-AR": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 7258,
+        "tdc_auroc": 0.7795,
+        "tdc_auprc": 0.5151,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0046,
+          "p10": 0.0065,
+          "p25": 0.0125,
+          "p50": 0.0256,
+          "p75": 0.0472,
+          "p90": 0.0913,
+          "p95": 0.5626
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0063,
+          "p10": 0.0094,
+          "p25": 0.0127,
+          "p50": 0.0209,
+          "p75": 0.0341,
+          "p90": 0.051,
+          "p95": 0.0619
+        },
+        "drugbank_all_ge_0_5": 0.0513,
+        "drugbank_cns_ge_0_5": 0.0026
+      },
+      "NR-AR-LBD": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6751,
+        "tdc_auroc": 0.8834,
+        "tdc_auprc": 0.6722,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0009,
+          "p10": 0.0017,
+          "p25": 0.0044,
+          "p50": 0.011,
+          "p75": 0.0296,
+          "p90": 0.1015,
+          "p95": 0.4738
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0011,
+          "p10": 0.0015,
+          "p25": 0.0032,
+          "p50": 0.0065,
+          "p75": 0.0135,
+          "p90": 0.0262,
+          "p95": 0.0439
+        },
+        "drugbank_all_ge_0_5": 0.0478,
+        "drugbank_cns_ge_0_5": 0.0026
+      },
+      "NR-AhR": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6542,
+        "tdc_auroc": 0.9044,
+        "tdc_auprc": 0.636,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0003,
+          "p10": 0.0012,
+          "p25": 0.0044,
+          "p50": 0.0213,
+          "p75": 0.1295,
+          "p90": 0.3864,
+          "p95": 0.5924
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0019,
+          "p10": 0.0034,
+          "p25": 0.0115,
+          "p50": 0.0465,
+          "p75": 0.1633,
+          "p90": 0.3449,
+          "p95": 0.4899
+        },
+        "drugbank_all_ge_0_5": 0.0668,
+        "drugbank_cns_ge_0_5": 0.0438
+      },
+      "NR-Aromatase": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 5815,
+        "tdc_auroc": 0.9056,
+        "tdc_auprc": 0.4748,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0004,
+          "p10": 0.0009,
+          "p25": 0.0034,
+          "p50": 0.0197,
+          "p75": 0.0987,
+          "p90": 0.2567,
+          "p95": 0.3644
+        },
+        "drugbank_cns_q": {
+          "p05": 0.001,
+          "p10": 0.0018,
+          "p25": 0.0056,
+          "p50": 0.0163,
+          "p75": 0.0447,
+          "p90": 0.1169,
+          "p95": 0.1873
+        },
+        "drugbank_all_ge_0_5": 0.0221,
+        "drugbank_cns_ge_0_5": 0.0026
+      },
+      "NR-ER": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6186,
+        "tdc_auroc": 0.7488,
+        "tdc_auprc": 0.4583,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0278,
+          "p10": 0.036,
+          "p25": 0.0541,
+          "p50": 0.088,
+          "p75": 0.1513,
+          "p90": 0.2901,
+          "p95": 0.4682
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0335,
+          "p10": 0.0395,
+          "p25": 0.0506,
+          "p50": 0.0687,
+          "p75": 0.1078,
+          "p90": 0.1542,
+          "p95": 0.2137
+        },
+        "drugbank_all_ge_0_5": 0.0464,
+        "drugbank_cns_ge_0_5": 0.0103
+      },
+      "NR-ER-LBD": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6948,
+        "tdc_auroc": 0.8265,
+        "tdc_auprc": 0.4838,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0018,
+          "p10": 0.003,
+          "p25": 0.0068,
+          "p50": 0.017,
+          "p75": 0.0492,
+          "p90": 0.1351,
+          "p95": 0.2677
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0017,
+          "p10": 0.0028,
+          "p25": 0.0047,
+          "p50": 0.0093,
+          "p75": 0.0185,
+          "p90": 0.0433,
+          "p95": 0.0623
+        },
+        "drugbank_all_ge_0_5": 0.0221,
+        "drugbank_cns_ge_0_5": 0.0
+      },
+      "NR-PPAR-gamma": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6443,
+        "tdc_auroc": 0.9164,
+        "tdc_auprc": 0.439,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0001,
+          "p10": 0.0003,
+          "p25": 0.0017,
+          "p50": 0.0065,
+          "p75": 0.034,
+          "p90": 0.1205,
+          "p95": 0.2145
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0005,
+          "p10": 0.0008,
+          "p25": 0.0019,
+          "p50": 0.0048,
+          "p75": 0.0133,
+          "p90": 0.0501,
+          "p95": 0.0748
+        },
+        "drugbank_all_ge_0_5": 0.0084,
+        "drugbank_cns_ge_0_5": 0.0
+      },
+      "SR-ARE": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 5825,
+        "tdc_auroc": 0.8378,
+        "tdc_auprc": 0.5195,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0128,
+          "p10": 0.0202,
+          "p25": 0.0458,
+          "p50": 0.1257,
+          "p75": 0.3589,
+          "p90": 0.6069,
+          "p95": 0.7401
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0127,
+          "p10": 0.0188,
+          "p25": 0.0377,
+          "p50": 0.0836,
+          "p75": 0.159,
+          "p90": 0.2985,
+          "p95": 0.4587
+        },
+        "drugbank_all_ge_0_5": 0.1649,
+        "drugbank_cns_ge_0_5": 0.0387
+      },
+      "SR-ATAD5": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 7065,
+        "tdc_auroc": 0.8791,
+        "tdc_auprc": 0.3116,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0002,
+          "p10": 0.0006,
+          "p25": 0.0022,
+          "p50": 0.0094,
+          "p75": 0.0428,
+          "p90": 0.1375,
+          "p95": 0.2313
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0003,
+          "p10": 0.0006,
+          "p25": 0.0017,
+          "p50": 0.0051,
+          "p75": 0.0173,
+          "p90": 0.0511,
+          "p95": 0.115
+        },
+        "drugbank_all_ge_0_5": 0.0091,
+        "drugbank_cns_ge_0_5": 0.0
+      },
+      "SR-HSE": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6460,
+        "tdc_auroc": 0.8427,
+        "tdc_auprc": 0.4275,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0003,
+          "p10": 0.0011,
+          "p25": 0.0043,
+          "p50": 0.0157,
+          "p75": 0.0569,
+          "p90": 0.1621,
+          "p95": 0.2837
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0017,
+          "p10": 0.0029,
+          "p25": 0.0057,
+          "p50": 0.0123,
+          "p75": 0.0281,
+          "p90": 0.0586,
+          "p95": 0.1098
+        },
+        "drugbank_all_ge_0_5": 0.02,
+        "drugbank_cns_ge_0_5": 0.0026
+      },
+      "SR-MMP": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 5804,
+        "tdc_auroc": 0.9247,
+        "tdc_auprc": 0.6983,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0002,
+          "p10": 0.0007,
+          "p25": 0.0036,
+          "p50": 0.0351,
+          "p75": 0.2192,
+          "p90": 0.5615,
+          "p95": 0.7432
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0007,
+          "p10": 0.0023,
+          "p25": 0.0065,
+          "p50": 0.0344,
+          "p75": 0.0892,
+          "p90": 0.2872,
+          "p95": 0.4127
+        },
+        "drugbank_all_ge_0_5": 0.122,
+        "drugbank_cns_ge_0_5": 0.0335
+      },
+      "SR-p53": {
+        "category": "Toxicity",
+        "task_type": "classification",
+        "units": "-",
+        "tdc_size": 6767,
+        "tdc_auroc": 0.8803,
+        "tdc_auprc": 0.4411,
+        "tdc_r2": null,
+        "drugbank_all_q": {
+          "p05": 0.0009,
+          "p10": 0.002,
+          "p25": 0.007,
+          "p50": 0.0289,
+          "p75": 0.1121,
+          "p90": 0.2887,
+          "p95": 0.4446
+        },
+        "drugbank_cns_q": {
+          "p05": 0.0012,
+          "p10": 0.0024,
+          "p25": 0.0053,
+          "p50": 0.0138,
+          "p75": 0.0326,
+          "p90": 0.0754,
+          "p95": 0.1755
+        },
+        "drugbank_all_ge_0_5": 0.0362,
+        "drugbank_cns_ge_0_5": 0.0026
+      }
+    }
+  },
+  "individual_condition_pass_counts": {
+    "BBB >= 0.751861 (Youden J)": {
+      "count": 104627,
+      "pct_of_419865": 24.919,
+      "unique_cyclic_scaffolds": 54237,
+      "gat_active_count": 81602,
+      "votes_3_of_3_count": 43542
+    },
+    "BBB >= 0.843920 (Spec>=0.85)": {
+      "count": 58597,
+      "pct_of_419865": 13.956,
+      "unique_cyclic_scaffolds": 31772,
+      "gat_active_count": 45034,
+      "votes_3_of_3_count": 22086
+    },
+    "BBB >= 0.500 (default ref)": {
+      "count": 243778,
+      "pct_of_419865": 58.061,
+      "unique_cyclic_scaffolds": 113558,
+      "gat_active_count": 192256,
+      "votes_3_of_3_count": 118865
+    },
+    "AMES < 0.480567 (Safety Sens>=0.85)": {
+      "count": 306965,
+      "pct_of_419865": 73.11,
+      "unique_cyclic_scaffolds": 134804,
+      "gat_active_count": 239628,
+      "votes_3_of_3_count": 162012
+    },
+    "AMES < 0.610927 (Youden J)": {
+      "count": 358294,
+      "pct_of_419865": 85.336,
+      "unique_cyclic_scaffolds": 154752,
+      "gat_active_count": 279269,
+      "votes_3_of_3_count": 191396
+    },
+    "AMES < 0.359338 (Sens>=0.90)": {
+      "count": 242851,
+      "pct_of_419865": 57.84,
+      "unique_cyclic_scaffolds": 108963,
+      "gat_active_count": 189759,
+      "votes_3_of_3_count": 125112
+    },
+    "PAINS_alert == 0": {
+      "count": 402693,
+      "pct_of_419865": 95.91,
+      "unique_cyclic_scaffolds": 169917,
+      "gat_active_count": 313105,
+      "votes_3_of_3_count": 216043
+    },
+    "NIH_alert == 0": {
+      "count": 384037,
+      "pct_of_419865": 91.467,
+      "unique_cyclic_scaffolds": 163491,
+      "gat_active_count": 300546,
+      "votes_3_of_3_count": 205319
+    },
+    "BRENK_alert == 0": {
+      "count": 290340,
+      "pct_of_419865": 69.151,
+      "unique_cyclic_scaffolds": 126782,
+      "gat_active_count": 228960,
+      "votes_3_of_3_count": 156369
+    },
+    "BRENK_alert <= 1": {
+      "count": 376497,
+      "pct_of_419865": 89.671,
+      "unique_cyclic_scaffolds": 160595,
+      "gat_active_count": 294398,
+      "votes_3_of_3_count": 203700
+    },
+    "ClinTox < 0.5": {
+      "count": 288989,
+      "pct_of_419865": 68.829,
+      "unique_cyclic_scaffolds": 123825,
+      "gat_active_count": 217074,
+      "votes_3_of_3_count": 141878
+    },
+    "ClinTox < 0.3": {
+      "count": 183704,
+      "pct_of_419865": 43.753,
+      "unique_cyclic_scaffolds": 81436,
+      "gat_active_count": 133988,
+      "votes_3_of_3_count": 83154
+    },
+    "HIA_Hou >= 0.5": {
+      "count": 412528,
+      "pct_of_419865": 98.253,
+      "unique_cyclic_scaffolds": 174306,
+      "gat_active_count": 321262,
+      "votes_3_of_3_count": 221362
+    },
+    "Solubility_AqSolDB >= -6.0": {
+      "count": 388815,
+      "pct_of_419865": 92.605,
+      "unique_cyclic_scaffolds": 165544,
+      "gat_active_count": 305566,
+      "votes_3_of_3_count": 209989
+    },
+    "Solubility_AqSolDB >= -5.0": {
+      "count": 266076,
+      "pct_of_419865": 63.372,
+      "unique_cyclic_scaffolds": 118825,
+      "gat_active_count": 211078,
+      "votes_3_of_3_count": 142523
+    },
+    "Solubility_AqSolDB >= -4.0": {
+      "count": 102472,
+      "pct_of_419865": 24.406,
+      "unique_cyclic_scaffolds": 50462,
+      "gat_active_count": 79814,
+      "votes_3_of_3_count": 50162
+    },
+    "MW <= 500 Da": {
+      "count": 266138,
+      "pct_of_419865": 63.387,
+      "unique_cyclic_scaffolds": 115969,
+      "gat_active_count": 193883,
+      "votes_3_of_3_count": 124128
+    },
+    "MW <= 450 Da": {
+      "count": 133419,
+      "pct_of_419865": 31.777,
+      "unique_cyclic_scaffolds": 62122,
+      "gat_active_count": 92217,
+      "votes_3_of_3_count": 53969
+    },
+    "TPSA <= 120 A^2": {
+      "count": 297461,
+      "pct_of_419865": 70.847,
+      "unique_cyclic_scaffolds": 131517,
+      "gat_active_count": 224282,
+      "votes_3_of_3_count": 146604
+    },
+    "TPSA <= 90 A^2": {
+      "count": 138109,
+      "pct_of_419865": 32.894,
+      "unique_cyclic_scaffolds": 66484,
+      "gat_active_count": 96613,
+      "votes_3_of_3_count": 56717
+    },
+    "HBD <= 3": {
+      "count": 380561,
+      "pct_of_419865": 90.639,
+      "unique_cyclic_scaffolds": 162432,
+      "gat_active_count": 296720,
+      "votes_3_of_3_count": 202338
+    },
+    "HBD <= 2": {
+      "count": 306955,
+      "pct_of_419865": 73.108,
+      "unique_cyclic_scaffolds": 135977,
+      "gat_active_count": 239359,
+      "votes_3_of_3_count": 157859
+    },
+    "logP <= 5.0": {
+      "count": 378621,
+      "pct_of_419865": 90.177,
+      "unique_cyclic_scaffolds": 161211,
+      "gat_active_count": 301460,
+      "votes_3_of_3_count": 208328
+    },
+    "0 <= logP <= 5.0": {
+      "count": 374321,
+      "pct_of_419865": 89.153,
+      "unique_cyclic_scaffolds": 159871,
+      "gat_active_count": 298389,
+      "votes_3_of_3_count": 206322
+    },
+    "1 <= logP <= 4.5": {
+      "count": 302617,
+      "pct_of_419865": 72.075,
+      "unique_cyclic_scaffolds": 132607,
+      "gat_active_count": 241992,
+      "votes_3_of_3_count": 165807
+    },
+    "Lipinski == 4": {
+      "count": 222767,
+      "pct_of_419865": 53.057,
+      "unique_cyclic_scaffolds": 99063,
+      "gat_active_count": 168047,
+      "votes_3_of_3_count": 106907
+    },
+    "hERG < 0.878229 (Youden J, aux)": {
+      "count": 268985,
+      "pct_of_419865": 64.065,
+      "unique_cyclic_scaffolds": 113445,
+      "gat_active_count": 201309,
+      "votes_3_of_3_count": 136568
+    },
+    "hERG < 0.739478 (Sens>=0.85, aux)": {
+      "count": 161076,
+      "pct_of_419865": 38.364,
+      "unique_cyclic_scaffolds": 70356,
+      "gat_active_count": 115214,
+      "votes_3_of_3_count": 75641
+    },
+    "hERG < 0.500 (default ref, aux)": {
+      "count": 62029,
+      "pct_of_419865": 14.774,
+      "unique_cyclic_scaffolds": 29333,
+      "gat_active_count": 41386,
+      "votes_3_of_3_count": 26003
+    },
+    "Caco2_Wang >= -5.15 (aux)": {
+      "count": 222537,
+      "pct_of_419865": 53.002,
+      "unique_cyclic_scaffolds": 95385,
+      "gat_active_count": 165023,
+      "votes_3_of_3_count": 110155
+    },
+    "QED >= 0.50 (aux)": {
+      "count": 147995,
+      "pct_of_419865": 35.248,
+      "unique_cyclic_scaffolds": 68077,
+      "gat_active_count": 108661,
+      "votes_3_of_3_count": 66647
+    },
+    "CNS_MPO_5 >= 3.0 (aux)": {
+      "count": 111148,
+      "pct_of_419865": 26.472,
+      "unique_cyclic_scaffolds": 56150,
+      "gat_active_count": 82960,
+      "votes_3_of_3_count": 45372
+    },
+    "CNS_MPO_5 >= 3.5 (aux)": {
+      "count": 56483,
+      "pct_of_419865": 13.453,
+      "unique_cyclic_scaffolds": 31272,
+      "gat_active_count": 41262,
+      "votes_3_of_3_count": 20454
+    },
+    "PPBR_AZ <= 95% (aux)": {
+      "count": 218702,
+      "pct_of_419865": 52.089,
+      "unique_cyclic_scaffolds": 98596,
+      "gat_active_count": 176130,
+      "votes_3_of_3_count": 121841
+    },
+    "CYP_inh_ge05 <= 2 (aux)": {
+      "count": 279390,
+      "pct_of_419865": 66.543,
+      "unique_cyclic_scaffolds": 121991,
+      "gat_active_count": 219710,
+      "votes_3_of_3_count": 158717
+    },
+    "DILI < 0.5 (warning only)": {
+      "count": 29109,
+      "pct_of_419865": 6.933,
+      "unique_cyclic_scaffolds": 14738,
+      "gat_active_count": 22725,
+      "votes_3_of_3_count": 12110
+    }
+  },
+  "cumulative_funnel_proposed_balanced": [
+    {
+      "count": 419865,
+      "pct_of_419865": 100.0,
+      "unique_cyclic_scaffolds": 176778,
+      "gat_active_count": 325912,
+      "votes_3_of_3_count": 224762,
+      "step": "0. Starting ADMET-AI pool (2-of-3, non-benchmark)",
+      "step_retention_pct": 100.0,
+      "individual_count": 419865,
+      "individual_pct": 100.0
+    },
+    {
+      "count": 104627,
+      "pct_of_419865": 24.919,
+      "unique_cyclic_scaffolds": 54237,
+      "gat_active_count": 81602,
+      "votes_3_of_3_count": 43542,
+      "step": "1. + BBB_Martins >= 0.751861 (Youden J)",
+      "step_retention_pct": 24.92,
+      "individual_count": 104627,
+      "individual_pct": 24.92
+    },
+    {
+      "count": 69034,
+      "pct_of_419865": 16.442,
+      "unique_cyclic_scaffolds": 37723,
+      "gat_active_count": 54538,
+      "votes_3_of_3_count": 27414,
+      "step": "2. + AMES < 0.480567 (Safety Sens>=0.85)",
+      "step_retention_pct": 65.98,
+      "individual_count": 306965,
+      "individual_pct": 73.11
+    },
+    {
+      "count": 65251,
+      "pct_of_419865": 15.541,
+      "unique_cyclic_scaffolds": 35795,
+      "gat_active_count": 51760,
+      "votes_3_of_3_count": 26019,
+      "step": "3. + PAINS_alert == 0 & NIH_alert == 0",
+      "step_retention_pct": 94.52,
+      "individual_count": 369682,
+      "individual_pct": 88.05
+    },
+    {
+      "count": 41673,
+      "pct_of_419865": 9.925,
+      "unique_cyclic_scaffolds": 23237,
+      "gat_active_count": 32074,
+      "votes_3_of_3_count": 14540,
+      "step": "4. + ClinTox < 0.500",
+      "step_retention_pct": 63.87,
+      "individual_count": 288989,
+      "individual_pct": 68.83
+    },
+    {
+      "count": 41672,
+      "pct_of_419865": 9.925,
+      "unique_cyclic_scaffolds": 23237,
+      "gat_active_count": 32074,
+      "votes_3_of_3_count": 14540,
+      "step": "5. + HIA_Hou >= 0.500",
+      "step_retention_pct": 100.0,
+      "individual_count": 412528,
+      "individual_pct": 98.25
+    },
+    {
+      "count": 24456,
+      "pct_of_419865": 5.825,
+      "unique_cyclic_scaffolds": 14695,
+      "gat_active_count": 19626,
+      "votes_3_of_3_count": 8382,
+      "step": "6. + Solubility_AqSolDB >= -5.0",
+      "step_retention_pct": 58.69,
+      "individual_count": 266076,
+      "individual_pct": 63.37
+    },
+    {
+      "count": 13107,
+      "pct_of_419865": 3.122,
+      "unique_cyclic_scaffolds": 8275,
+      "gat_active_count": 10011,
+      "votes_3_of_3_count": 3855,
+      "step": "7. + CNS Physchem (MW<=500, TPSA<=90, HBD<=3, logP<=5)",
+      "step_retention_pct": 53.59,
+      "individual_count": 84263,
+      "individual_pct": 20.07
+    }
+  ],
+  "sensitivity_analysis": {
+    "BBB_Martins": {
+      "0.500 (default)": {
+        "count": 20509,
+        "pct_of_419865": 4.885,
+        "unique_cyclic_scaffolds": 12175,
+        "gat_active_count": 15215,
+        "votes_3_of_3_count": 6545
+      },
+      "0.712233 (Sens>=0.85)": {
+        "count": 14899,
+        "pct_of_419865": 3.549,
+        "unique_cyclic_scaffolds": 9252,
+        "gat_active_count": 11315,
+        "votes_3_of_3_count": 4477
+      },
+      "0.751861 (Youden J, baseline)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "0.843920 (Spec>=0.85)": {
+        "count": 8188,
+        "pct_of_419865": 1.95,
+        "unique_cyclic_scaffolds": 5403,
+        "gat_active_count": 6282,
+        "votes_3_of_3_count": 2141
+      }
+    },
+    "AMES": {
+      "0.610927 (Youden J)": {
+        "count": 14804,
+        "pct_of_419865": 3.526,
+        "unique_cyclic_scaffolds": 9208,
+        "gat_active_count": 11216,
+        "votes_3_of_3_count": 4456
+      },
+      "0.500 (default)": {
+        "count": 13432,
+        "pct_of_419865": 3.199,
+        "unique_cyclic_scaffolds": 8461,
+        "gat_active_count": 10257,
+        "votes_3_of_3_count": 3983
+      },
+      "0.480567 (Safety Sens>=0.85, baseline)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "0.359338 (Strict Sens>=0.90)": {
+        "count": 10816,
+        "pct_of_419865": 2.576,
+        "unique_cyclic_scaffolds": 6956,
+        "gat_active_count": 8321,
+        "votes_3_of_3_count": 3069
+      }
+    },
+    "MW_max": {
+      "none (Ro5 3/4 only)": {
+        "count": 14827,
+        "pct_of_419865": 3.531,
+        "unique_cyclic_scaffolds": 9215,
+        "gat_active_count": 11563,
+        "votes_3_of_3_count": 4633
+      },
+      "<= 500 Da (baseline)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "<= 450 Da (strict CNS)": {
+        "count": 9437,
+        "pct_of_419865": 2.248,
+        "unique_cyclic_scaffolds": 6168,
+        "gat_active_count": 6953,
+        "votes_3_of_3_count": 2464
+      },
+      "<= 400 Da (very strict CNS)": {
+        "count": 4281,
+        "pct_of_419865": 1.02,
+        "unique_cyclic_scaffolds": 3053,
+        "gat_active_count": 3025,
+        "votes_3_of_3_count": 945
+      }
+    },
+    "TPSA_max": {
+      "none": {
+        "count": 19142,
+        "pct_of_419865": 4.559,
+        "unique_cyclic_scaffolds": 11866,
+        "gat_active_count": 15103,
+        "votes_3_of_3_count": 6096
+      },
+      "<= 120 A^2 (CNS MPO limit)": {
+        "count": 18658,
+        "pct_of_419865": 4.444,
+        "unique_cyclic_scaffolds": 11569,
+        "gat_active_count": 14651,
+        "votes_3_of_3_count": 5951
+      },
+      "<= 90 A^2 (baseline CNS optimal)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "<= 75 A^2 (strict CNS)": {
+        "count": 7027,
+        "pct_of_419865": 1.674,
+        "unique_cyclic_scaffolds": 4595,
+        "gat_active_count": 5124,
+        "votes_3_of_3_count": 1880
+      }
+    },
+    "HBD_max": {
+      "<= 5 (Lipinski)": {
+        "count": 13120,
+        "pct_of_419865": 3.125,
+        "unique_cyclic_scaffolds": 8281,
+        "gat_active_count": 10023,
+        "votes_3_of_3_count": 3857
+      },
+      "<= 3 (baseline CNS)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "<= 2 (strict CNS)": {
+        "count": 12943,
+        "pct_of_419865": 3.083,
+        "unique_cyclic_scaffolds": 8186,
+        "gat_active_count": 9882,
+        "votes_3_of_3_count": 3812
+      }
+    },
+    "Solubility_AqSolDB": {
+      "none": {
+        "count": 20847,
+        "pct_of_419865": 4.965,
+        "unique_cyclic_scaffolds": 12321,
+        "gat_active_count": 15466,
+        "votes_3_of_3_count": 6468
+      },
+      ">= -6.0 (avoid insoluble)": {
+        "count": 19632,
+        "pct_of_419865": 4.676,
+        "unique_cyclic_scaffolds": 11685,
+        "gat_active_count": 14705,
+        "votes_3_of_3_count": 6075
+      },
+      ">= -5.0 (baseline)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      ">= -4.0 (good solubility)": {
+        "count": 5760,
+        "pct_of_419865": 1.372,
+        "unique_cyclic_scaffolds": 3977,
+        "gat_active_count": 4405,
+        "votes_3_of_3_count": 1435
+      }
+    },
+    "ClinTox": {
+      "none": {
+        "count": 21724,
+        "pct_of_419865": 5.174,
+        "unique_cyclic_scaffolds": 13436,
+        "gat_active_count": 16911,
+        "votes_3_of_3_count": 7386
+      },
+      "< 0.70 (ADMETlab high-risk)": {
+        "count": 19139,
+        "pct_of_419865": 4.558,
+        "unique_cyclic_scaffolds": 11882,
+        "gat_active_count": 14766,
+        "votes_3_of_3_count": 6207
+      },
+      "< 0.50 (baseline)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "< 0.30 (ADMETlab low-risk)": {
+        "count": 7939,
+        "pct_of_419865": 1.891,
+        "unique_cyclic_scaffolds": 5081,
+        "gat_active_count": 5989,
+        "votes_3_of_3_count": 2154
+      }
+    },
+    "BRENK_alert": {
+      "none (baseline: secondary)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "<= 1": {
+        "count": 12786,
+        "pct_of_419865": 3.045,
+        "unique_cyclic_scaffolds": 8099,
+        "gat_active_count": 9845,
+        "votes_3_of_3_count": 3760
+      },
+      "== 0": {
+        "count": 11233,
+        "pct_of_419865": 2.675,
+        "unique_cyclic_scaffolds": 7191,
+        "gat_active_count": 8724,
+        "votes_3_of_3_count": 3259
+      }
+    },
+    "hERG_auxiliary_impact": {
+      "none (baseline: auxiliary only)": {
+        "count": 13107,
+        "pct_of_419865": 3.122,
+        "unique_cyclic_scaffolds": 8275,
+        "gat_active_count": 10011,
+        "votes_3_of_3_count": 3855
+      },
+      "< 0.878229 (Youden J)": {
+        "count": 9334,
+        "pct_of_419865": 2.223,
+        "unique_cyclic_scaffolds": 5986,
+        "gat_active_count": 7041,
+        "votes_3_of_3_count": 2623
+      },
+      "< 0.739478 (Safety Sens>=0.85)": {
+        "count": 5776,
+        "pct_of_419865": 1.376,
+        "unique_cyclic_scaffolds": 3787,
+        "gat_active_count": 4284,
+        "votes_3_of_3_count": 1511
+      },
+      "< 0.500 (default - overly strict)": {
+        "count": 2274,
+        "pct_of_419865": 0.542,
+        "unique_cyclic_scaffolds": 1550,
+        "gat_active_count": 1623,
+        "votes_3_of_3_count": 539
+      }
+    },
+    "Additional_auxiliary_axes_on_baseline": {
+      "+ Caco2_Wang >= -5.15": {
+        "count": 11285,
+        "pct_of_419865": 2.688,
+        "unique_cyclic_scaffolds": 7107,
+        "gat_active_count": 8566,
+        "votes_3_of_3_count": 3342
+      },
+      "+ QED >= 0.50": {
+        "count": 11137,
+        "pct_of_419865": 2.653,
+        "unique_cyclic_scaffolds": 7100,
+        "gat_active_count": 8372,
+        "votes_3_of_3_count": 3181
+      },
+      "+ BACE1 3-of-3 consensus": {
+        "count": 3855,
+        "pct_of_419865": 0.918,
+        "unique_cyclic_scaffolds": 2557,
+        "gat_active_count": 3855,
+        "votes_3_of_3_count": 3855
+      },
+      "+ DILI < 0.50 (for reference only - not recommended)": {
+        "count": 2185,
+        "pct_of_419865": 0.52,
+        "unique_cyclic_scaffolds": 1467,
+        "gat_active_count": 1583,
+        "votes_3_of_3_count": 541
+      }
+    }
+  },
+  "filtering_proposals_comparison": {
+    "Proposal_1_Relaxed_Broad": {
+      "count": 26842,
+      "pct_of_419865": 6.393,
+      "unique_cyclic_scaffolds": 15752,
+      "gat_active_count": 20722,
+      "votes_3_of_3_count": 8809,
+      "name": "Proposal 1 (Relaxed Mandatory)",
+      "description": "BBB>=0.751861, AMES<0.480567, PAINS=0 & NIH=0, ClinTox<0.5, HIA>=0.5, Sol>=-6.0, MW<=500, TPSA<=120, HBD<=3, logP<=5",
+      "medians": {
+        "gat_sigmoid_score": 0.396,
+        "BBB_Martins": 0.8513,
+        "AMES": 0.216,
+        "hERG": 0.7552,
+        "ClinTox": 0.2068,
+        "DILI": 0.9019,
+        "MW": 429.5,
+        "TPSA": 78.4,
+        "logP": 3.47,
+        "Solubility_AqSolDB": -4.52,
+        "QED": 0.618,
+        "CNS_MPO_5": 3.41
+      },
+      "warning_flag_rates": {
+        "hERG_ge_0.739": 0.5283,
+        "hERG_ge_0.878": 0.2426,
+        "DILI_ge_0.50": 0.9032,
+        "BRENK_gt_0": 0.151,
+        "CYP_inh_ge3_of_5": 0.5045,
+        "Tox21_ge2_of_12": 0.0766
+      }
+    },
+    "Proposal_2_Balanced_Recommended": {
+      "count": 13107,
+      "pct_of_419865": 3.122,
+      "unique_cyclic_scaffolds": 8275,
+      "gat_active_count": 10011,
+      "votes_3_of_3_count": 3855,
+      "name": "Proposal 2 (Balanced CNS Mandatory - Recommended)",
+      "description": "BBB>=0.751861, AMES<0.480567, PAINS=0 & NIH=0, ClinTox<0.5, HIA>=0.5, Sol>=-5.0, MW<=500, TPSA<=90, HBD<=3, logP<=5",
+      "medians": {
+        "gat_sigmoid_score": 0.3869,
+        "BBB_Martins": 0.87,
+        "AMES": 0.2039,
+        "hERG": 0.7755,
+        "ClinTox": 0.2463,
+        "DILI": 0.8504,
+        "MW": 422.5,
+        "TPSA": 73.4,
+        "logP": 3.44,
+        "Solubility_AqSolDB": -4.13,
+        "QED": 0.646,
+        "CNS_MPO_5": 3.74
+      },
+      "warning_flag_rates": {
+        "hERG_ge_0.739": 0.5593,
+        "hERG_ge_0.878": 0.2879,
+        "DILI_ge_0.50": 0.8333,
+        "BRENK_gt_0": 0.143,
+        "CYP_inh_ge3_of_5": 0.4286,
+        "Tox21_ge2_of_12": 0.0402
+      }
+    },
+    "Proposal_2b_Balanced_Plus_Secondary_HighConfidence": {
+      "count": 3431,
+      "pct_of_419865": 0.817,
+      "unique_cyclic_scaffolds": 2371,
+      "gat_active_count": 2563,
+      "votes_3_of_3_count": 842,
+      "name": "Proposal 2b (Balanced Mandatory + High-Priority Secondary Tier)",
+      "description": "Proposal 2 + Secondary Tier (BRENK=0, hERG<0.739478, QED>=0.5, Caco2>=-5.15, CNS_MPO_5>=3.5)",
+      "medians": {
+        "gat_sigmoid_score": 0.3703,
+        "BBB_Martins": 0.8806,
+        "AMES": 0.202,
+        "hERG": 0.5277,
+        "ClinTox": 0.1274,
+        "DILI": 0.9146,
+        "MW": 390.4,
+        "TPSA": 76.3,
+        "logP": 2.84,
+        "Solubility_AqSolDB": -3.91,
+        "QED": 0.714,
+        "CNS_MPO_5": 4.29
+      },
+      "warning_flag_rates": {
+        "hERG_ge_0.739": 0.0,
+        "hERG_ge_0.878": 0.0,
+        "DILI_ge_0.50": 0.9472,
+        "BRENK_gt_0": 0.0,
+        "CYP_inh_ge3_of_5": 0.2746,
+        "Tox21_ge2_of_12": 0.0152
+      }
+    },
+    "Proposal_3_Strict_CNS": {
+      "count": 1565,
+      "pct_of_419865": 0.373,
+      "unique_cyclic_scaffolds": 1170,
+      "gat_active_count": 1197,
+      "votes_3_of_3_count": 277,
+      "name": "Proposal 3 (Strict CNS Mandatory)",
+      "description": "BBB>=0.843920 (Spec>=0.85), AMES<0.480567, PAINS/NIH/BRENK=0, ClinTox<0.3, HIA>=0.5, Sol>=-4.0, MW<=450, TPSA<=90, HBD<=2, logP<=4.5",
+      "medians": {
+        "gat_sigmoid_score": 0.3726,
+        "BBB_Martins": 0.9069,
+        "AMES": 0.1834,
+        "hERG": 0.533,
+        "ClinTox": 0.1469,
+        "DILI": 0.857,
+        "MW": 385.5,
+        "TPSA": 74.0,
+        "logP": 2.74,
+        "Solubility_AqSolDB": -3.33,
+        "QED": 0.72,
+        "CNS_MPO_5": 4.5
+      },
+      "warning_flag_rates": {
+        "hERG_ge_0.739": 0.1904,
+        "hERG_ge_0.878": 0.0581,
+        "DILI_ge_0.50": 0.8786,
+        "BRENK_gt_0": 0.0,
+        "CYP_inh_ge3_of_5": 0.2383,
+        "Tox21_ge2_of_12": 0.0006
+      }
+    }
+  }
+}

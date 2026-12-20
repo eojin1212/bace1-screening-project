@@ -1,0 +1,64 @@
+{
+  "report_status": "USER_APPROVED_FINAL_22_PAGES_DO_NOT_MODIFY",
+  "approved_report_hashes": {
+    "report/revisions/submission_final/final.docx": {
+      "sha256": "3a6cc4ad315ea5603e7bffda6e74c1ed1b947011baee115d32434adef6f56f27",
+      "bytes": 5198541
+    },
+    "report/revisions/submission_final/final.md": {
+      "sha256": "e01fef0bd4e5a57517b40a8d2e30fb1067dfa3cb3b7f26fe7eab1bfccc597f95",
+      "bytes": 61535
+    },
+    "report/revisions/submission_final/final.pdf": {
+      "sha256": "bed0790ae52e64565ba57fd6de43affae38e8ab953496ecfb8bf2aeac397cca2",
+      "bytes": 2453085
+    }
+  },
+  "authorship_scope": "Original Solar authoring and later user-authorized Codex eight-item corrections are distinct. Prior all-file authorship chain remains partially unverified; no retroactive Solar attribution.",
+  "local_evidence_files": {
+    "report/revisions/submission_final/prompt.md": {
+      "sha256": "0de6ab724b8f079440ca7e46d729a98179a899055f75bb5b6a8a37ed701c6092",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/solar_execution_log.jsonl": {
+      "sha256": "33edb6e13c045ad1cf2996cdc310238f9318601a56889aa819d9ab48a6594b97",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/solar_stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/execution_timing.json": {
+      "sha256": "bffa9bd6f11ccde4d7c55f6294c431cfef0a60755c4d20e9500cd4512a8b92b5",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/change_record.md": {
+      "sha256": "1c86e855a8e9a6e00942aec8e93f42bd830d1dbcffe9668916abbb8b18a43182",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/codex_correction/correction_record.json": {
+      "sha256": "5ab8ca8a70a7769dd4248585a5614622b7ed68f1e359c34ab00dc87dee6c364b",
+      "included_in_submission": false
+    },
+    "report/revisions/submission_final/codex_correction/edits.json": {
+      "sha256": "222157e1fa6420a6397598cc9d08a9048a6fc83e8ffbffcf98fa2d012ea8aa1c",
+      "included_in_submission": true
+    }
+  },
+  "last_correction_status": "SCOPED_CORRECTION_COMPLETE",
+  "last_correction_scope": "eight requested corrections only, not all 96 or blanket scientific clearance",
+  "last_correction_completed_utc": "2026-12-20T05:01:21.348649+00:00",
+  "verified_pages": 22,
+  "body_pt": 11,
+  "figures": 8,
+  "representatives": 8,
+  "references": 23,
+  "plate_pages": [
+    17,
+    18
+  ],
+  "codex_changed_report_lines": 20,
+  "solar_api_calls_during_correction": 0,
+  "new_model_calls_this_submission_task": 0,
+  "github_uploaded": false
+}

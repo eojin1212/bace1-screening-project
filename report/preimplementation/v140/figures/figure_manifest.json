@@ -1,0 +1,209 @@
+{
+  "version": "1.4.0",
+  "figures": [
+    {
+      "num": 1,
+      "path": "report/preimplementation/v140/figures/fig_01_pipeline_overview_funnel.png",
+      "pixels": [
+        1950,
+        1530
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "7a9490f35a3ef6411cae93df62b78358d9df083845bda5ad9a9ee05a830e8be0",
+      "page_mode": "inline"
+    },
+    {
+      "num": 2,
+      "path": "report/preimplementation/v140/figures/fig_02_admet_core6_distributions.png",
+      "pixels": [
+        1950,
+        1470
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "9a3beef2937ae0a6cf730d3f6d48c97d0a5309f450cb61c614254200211971ec",
+      "page_mode": "inline"
+    },
+    {
+      "num": 3,
+      "path": "report/preimplementation/v140/figures/fig_03_admet_cns_alignment_balanced.png",
+      "pixels": [
+        1950,
+        1350
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "fe867144edaa5e8a2ee47c7a4858d99588f83a7f1c9d199669ad9f6f3ce163c7",
+      "page_mode": "inline"
+    },
+    {
+      "num": 4,
+      "path": "report/preimplementation/v140/figures/fig_04_chembl185_docking_landscape.png",
+      "pixels": [
+        1950,
+        1095
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "48e69a07d6dd81ed77c5dd0eb9b77353b0702c763d425ff8718f5b27cc004053",
+      "page_mode": "inline"
+    },
+    {
+      "num": 5,
+      "path": "report/preimplementation/v140/figures/fig_05_reinvent4_chemspace_and_scaffolds.png",
+      "pixels": [
+        1950,
+        1170
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "7c1f125b573dc110cfb4f9c972ac4182065aede9e9cfd5b8b770c15590dcc5f1",
+      "page_mode": "inline"
+    },
+    {
+      "num": 6,
+      "path": "report/preimplementation/v140/figures/fig_06_stage_comparison_and_effect_sizes.png",
+      "pixels": [
+        1950,
+        1410
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "17110bbbd40a5b09cae4940b65be5fe4f76f30be02a23f0d73c1229758cd8cd1",
+      "page_mode": "inline"
+    },
+    {
+      "num": 7,
+      "path": "report/preimplementation/v140/figures/fig_07_chembl_rep4_structures_and_poses.png",
+      "pixels": [
+        1950,
+        2850
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "dbff4d5c7cde5ca207ff8ead0f36e6e9af26d452a09bae420e841a61138652a4",
+      "page_mode": "full"
+    },
+    {
+      "num": 8,
+      "path": "report/preimplementation/v140/figures/fig_08_denovo_rep4_structures_and_poses.png",
+      "pixels": [
+        1950,
+        2850
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "01b805383aceeb4cc68092c161cd9109003c31aa4f025d2d52ba1403b99aa73c",
+      "page_mode": "full"
+    }
+  ],
+  "pose_distances_N_O_to_Asp_OD": {
+    "CHEMBL6193479": {
+      "5HU1": [
+        3.2948570925003717,
+        4.582222698647458
+      ],
+      "4DJV": [
+        3.304133319041471,
+        2.8708199873903615
+      ]
+    },
+    "CHEMBL4209360": {
+      "5HU1": [
+        3.218300248578432,
+        3.818455989009169
+      ],
+      "4DJV": [
+        3.4119603133682563,
+        6.133475603603555
+      ]
+    },
+    "CHEMBL5925403": {
+      "5HU1": [
+        3.4389016197035933,
+        5.745756622934877
+      ],
+      "4DJV": [
+        4.7215628408398835,
+        4.293443636523019
+      ]
+    },
+    "CHEMBL3965121": {
+      "5HU1": [
+        2.3616208374758227,
+        2.493590259044174
+      ],
+      "4DJV": [
+        2.9100417763324278,
+        2.848238743504483
+      ]
+    },
+    "DENOVO_21483": {
+      "5HU1": [
+        3.4431884090185965,
+        4.128805547613014
+      ],
+      "4DJV": [
+        5.4835532513143335,
+        7.258674580803303
+      ]
+    },
+    "DENOVO_19966": {
+      "5HU1": [
+        3.4713188343913335,
+        2.9224666037441733
+      ],
+      "4DJV": [
+        2.852392753461557,
+        6.901352796372607
+      ]
+    },
+    "DENOVO_18642": {
+      "5HU1": [
+        4.296844030215665,
+        4.459592741495572
+      ],
+      "4DJV": [
+        3.750058746206519,
+        7.067982342932102
+      ]
+    },
+    "DENOVO_21341": {
+      "5HU1": [
+        3.8853026252790133,
+        5.749488854672213
+      ],
+      "4DJV": [
+        3.0080437097888058,
+        3.469569506437361
+      ]
+    }
+  },
+  "source_sha256": {
+    "experiment/final_audit_remediation/tables/final_unified_647_candidates_audited.tsv": "a1129318d7926e6c3637a9bdb67c72b29352d0a82bab23a8c88ec80dbeb5af4e",
+    "experiment/final_candidates_optionC/poses/final_tierC1_43_5HU1_best_poses.sdf": "fa2b6464153614aa51c4f98448c0a51f813504ed37cdaf18c40ba1d4ec242ccb",
+    "experiment/reinvent4_expansion/final_denovo_optionC/poses/final_denovo_tierC1_5HU1_best_poses.sdf": "52be309fdb4fb0a3f7c9ff0413f94c301667cd80cc44a15586cd9465c42c6376",
+    "experiment/final_candidates_optionC/poses/final_tierC1_43_4DJV_best_poses.sdf": "bcc64e80211c51e61e087f24eaaa4fa60918eb2dba0e611027216060b61de5e3",
+    "experiment/reinvent4_expansion/final_denovo_optionC/poses/final_denovo_tierC1_4DJV_best_poses.sdf": "d1c0158ea112113052a4aecf69acc5f1bebedfa3f5b44e173be8302b237dd43b",
+    "experiment/docking_prep/receptors/5HU1_ASP93m_ASP289H.pdb": "b9b8ad283de1969ee22cb64446e40c78250f516fbe69aa6c244861e3d2204383",
+    "experiment/docking_prep/receptors/4DJV_aligned_ASP93H_ASP289m.pdb": "762e3b0eaa1540205fda4783cda4118948d29ba125d165568ff59a541a283df2"
+  },
+  "structure_runtime": "2022.09.5"
+}

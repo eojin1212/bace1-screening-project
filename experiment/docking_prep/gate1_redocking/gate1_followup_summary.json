@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "crystal_pucker_5HU1_ASP93H_ASP289m",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 0.948,
+      "CNNscore": 0.8853,
+      "CNNaffinity": 7.2348,
+      "CNN_VS": 6.4052,
+      "minimizedAffinity": -10.059,
+      "min_polar_dist_ASP93_A": 2.7,
+      "min_polar_dist_ASP289_A": 3.04
+    },
+    "best_rmsd_top3_A": 0.948,
+    "best_rmsd_any_A": 0.948
+  },
+  {
+    "tag": "crystal_pucker_5HU1_ASP93m_ASP289H",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 0.949,
+      "CNNscore": 0.8734,
+      "CNNaffinity": 7.2187,
+      "CNN_VS": 6.3049,
+      "minimizedAffinity": -10.056,
+      "min_polar_dist_ASP93_A": 2.7,
+      "min_polar_dist_ASP289_A": 3.05
+    },
+    "best_rmsd_top3_A": 0.949,
+    "best_rmsd_any_A": 0.949
+  },
+  {
+    "tag": "crystal_pucker_5HU1_ASP93m_ASP289m",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 0.949,
+      "CNNscore": 0.8203,
+      "CNNaffinity": 7.1378,
+      "CNN_VS": 5.855,
+      "minimizedAffinity": -10.056,
+      "min_polar_dist_ASP93_A": 2.7,
+      "min_polar_dist_ASP289_A": 3.04
+    },
+    "best_rmsd_top3_A": 0.949,
+    "best_rmsd_any_A": 0.949
+  },
+  {
+    "tag": "fresh_protfirst_5HU1_ASP93H_pucker1",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 3.588,
+      "CNNscore": 0.301,
+      "CNNaffinity": 6.1274,
+      "CNN_VS": 1.8443,
+      "minimizedAffinity": -7.919,
+      "min_polar_dist_ASP93_A": 2.84,
+      "min_polar_dist_ASP289_A": 2.79
+    },
+    "best_rmsd_top3_A": 3.588,
+    "best_rmsd_any_A": 3.588
+  },
+  {
+    "tag": "fresh_protfirst_5HU1_ASP93H_pucker2",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 0.308,
+      "CNNscore": 0.9408,
+      "CNNaffinity": 7.2597,
+      "CNN_VS": 6.8303,
+      "minimizedAffinity": -9.695,
+      "min_polar_dist_ASP93_A": 2.8,
+      "min_polar_dist_ASP289_A": 2.95
+    },
+    "best_rmsd_top3_A": 0.308,
+    "best_rmsd_any_A": 0.308
+  },
+  {
+    "tag": "fresh_protfirst_5HU1_ASP93H_pucker3",
+    "top1": {
+      "rank": 1,
+      "rmsd_A": 3.254,
+      "CNNscore": 0.3309,
+      "CNNaffinity": 6.2926,
+      "CNN_VS": 2.0819,
+      "minimizedAffinity": -8.073,
+      "min_polar_dist_ASP93_A": 2.98,
+      "min_polar_dist_ASP289_A": 2.8
+    },
+    "best_rmsd_top3_A": 3.254,
+    "best_rmsd_any_A": 3.254
+  }
+]

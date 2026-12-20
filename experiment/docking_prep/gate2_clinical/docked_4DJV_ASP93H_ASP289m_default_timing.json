@@ -1,0 +1,38 @@
+{
+  "receptor": "/work/receptors/4DJV_aligned_ASP93H_ASP289m.pdb",
+  "autobox_ligand": "/work/native_ligands/4DJV_0KM_aligned_native.sdf",
+  "ligand_sdf": "/work/gate2_clinical/clinical_controls_pH5.sdf",
+  "out_sdf": "/work/gate2_clinical/docked_4DJV_ASP93H_ASP289m_default.sdf",
+  "cnn": "default",
+  "autobox_add": 4.0,
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "cnn_scoring": "rescore",
+  "seed": 20261213,
+  "n_instances": 10,
+  "workers": 2,
+  "cpu_per_worker": 8,
+  "wall_seconds": 24.52,
+  "sec_per_instance": 2.452,
+  "instances_per_min": 24.47,
+  "gpu_stats": {
+    "vram_samples_count": 46,
+    "peak_vram_mib": 1192,
+    "mean_vram_mib": 1142.8,
+    "peak_gpu_util_pct": 100,
+    "mean_gpu_util_pct": 15.7
+  },
+  "shards": [
+    {
+      "worker": 0,
+      "n_instances": 5,
+      "seconds": 23.25
+    },
+    {
+      "worker": 1,
+      "n_instances": 5,
+      "seconds": 24.52
+    }
+  ],
+  "wall_seconds_incl_docker": 25.21
+}

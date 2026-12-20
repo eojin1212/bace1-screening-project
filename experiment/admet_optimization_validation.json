@@ -1,0 +1,47 @@
+{
+  "pilot_n": 1024,
+  "rdkit_workers": 12,
+  "infer_batch": 512,
+  "column_order_exact_match": true,
+  "n_admet_columns": 104,
+  "model_load_s": 2.794,
+  "peak_vram_mb": 404.39,
+  "steady_state_1024_timings": {
+    "feat_and_collate_s": 0.7,
+    "gpu_forward_s": 0.457,
+    "physchem_extra_wait_s": 0.292,
+    "physchem_wall_s": 1.45,
+    "drugbank_vec_s": 0.006,
+    "shard_compute_total_s": 1.458
+  },
+  "steady_state_throughput_mol_per_sec": 702.3,
+  "extrapolated_419865_minutes_compute_only": 9.96,
+  "vectorized_drugbank_exact_max_diff_on_identical_inputs": 0.0,
+  "vs_standard_gpu_1024": {
+    "nan_count_optimized": 0,
+    "max_abs_diff_physchem_11": 0.0,
+    "max_abs_diff_physchem_col": null,
+    "max_abs_diff_admet_41": 3.546875001347871e-05,
+    "max_abs_diff_admet_col": "Half_Life_Obach",
+    "max_abs_diff_drugbank_pct_52": 0.03514938488577002,
+    "max_abs_diff_drugbank_pct_col": "PAMPA_NCATS_drugbank_approved_percentile",
+    "min_pearson_r_all_104": 0.9999999978444268,
+    "min_pearson_r_col": "DILI_drugbank_approved_percentile",
+    "classification_0_5_flips_total": 0,
+    "classification_0_5_flips_by_col": {}
+  },
+  "vs_standard_cpu_1024": {
+    "nan_count_optimized": 0,
+    "max_abs_diff_physchem_11": 0.0,
+    "max_abs_diff_physchem_col": null,
+    "max_abs_diff_admet_41": 3.546875001347871e-05,
+    "max_abs_diff_admet_col": "Half_Life_Obach",
+    "max_abs_diff_drugbank_pct_52": 0.03514938488577002,
+    "max_abs_diff_drugbank_pct_col": "AMES_drugbank_approved_percentile",
+    "min_pearson_r_all_104": 0.9999999978444268,
+    "min_pearson_r_col": "DILI_drugbank_approved_percentile",
+    "classification_0_5_flips_total": 0,
+    "classification_0_5_flips_by_col": {}
+  },
+  "validation_passed": true
+}

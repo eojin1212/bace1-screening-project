@@ -1,0 +1,161 @@
+{
+  "sample_input": "C:\\Users\\DS\\deep-learning\\experiment\\admet_pilot_1024_input.tsv",
+  "sample_n": 1024,
+  "compared_runs": {
+    "cpu": "cpu",
+    "gpu": "gpu"
+  },
+  "total_output_columns": 104,
+  "base_property_columns": 52,
+  "drugbank_percentile_columns": 52,
+  "numerical_comparison": {
+    "max_abs_diff_base_properties": 3.9999999984274837e-05,
+    "max_abs_diff_base_column": "Clearance_Microsome_AZ",
+    "max_abs_diff_percentiles": 0.03514938488577002,
+    "max_abs_diff_percentile_column": "AMES_drugbank_approved_percentile",
+    "min_pearson_r_across_all_columns": 0.9999999979716229,
+    "min_pearson_r_column": "NR-AhR_drugbank_approved_percentile",
+    "classification_threshold_0.5_flips_total": 0,
+    "classification_flips_by_column": {},
+    "top_10_base_property_max_abs_diffs": [
+      {
+        "column": "Clearance_Microsome_AZ",
+        "max_abs_diff": 3.9999999984274837e-05,
+        "mean_abs_diff": 3.0905957031355006e-06,
+        "pearson_r": 0.9999999999999869
+      },
+      {
+        "column": "Half_Life_Obach",
+        "max_abs_diff": 3.000000000952241e-05,
+        "mean_abs_diff": 4.38424999991624e-06,
+        "pearson_r": 0.9999999999999831
+      },
+      {
+        "column": "Clearance_Hepatocyte_AZ",
+        "max_abs_diff": 2.6000000005410584e-05,
+        "mean_abs_diff": 3.152632324207434e-06,
+        "pearson_r": 0.9999999999999883
+      },
+      {
+        "column": "PPBR_AZ",
+        "max_abs_diff": 2.599999999119973e-05,
+        "mean_abs_diff": 1.9111328124349347e-06,
+        "pearson_r": 0.999999999999941
+      },
+      {
+        "column": "HydrationFreeEnergy_FreeSolv",
+        "max_abs_diff": 5.999999999062311e-06,
+        "mean_abs_diff": 7.981445312270352e-07,
+        "pearson_r": 0.9999999999999408
+      },
+      {
+        "column": "VDss_Lombardo",
+        "max_abs_diff": 4.999999999810711e-06,
+        "mean_abs_diff": 8.271150390578491e-07,
+        "pearson_r": 0.9999999999999842
+      },
+      {
+        "column": "Solubility_AqSolDB",
+        "max_abs_diff": 1.600000000046009e-06,
+        "mean_abs_diff": 1.9096679686691174e-07,
+        "pearson_r": 0.9999999999999456
+      },
+      {
+        "column": "Caco2_Wang",
+        "max_abs_diff": 1.000000000139778e-06,
+        "mean_abs_diff": 7.236328124736457e-08,
+        "pearson_r": 0.9999999999998802
+      },
+      {
+        "column": "LD50_Zhu",
+        "max_abs_diff": 1.000000000139778e-06,
+        "mean_abs_diff": 9.912109374824243e-08,
+        "pearson_r": 0.9999999999999076
+      },
+      {
+        "column": "Lipophilicity_AstraZeneca",
+        "max_abs_diff": 1.000000000139778e-06,
+        "mean_abs_diff": 1.20423056637813e-07,
+        "pearson_r": 0.9999999999999837
+      }
+    ]
+  },
+  "timings": {
+    "cpu": {
+      "tag": "cpu",
+      "python": "3.12.10",
+      "torch": "2.15.0+cpu",
+      "cuda_available": false,
+      "gpu_name": null,
+      "device_used": "cpu",
+      "admet_ai": "2.0.1",
+      "chemprop": "2.3.1",
+      "rdkit": "2026.09.2",
+      "num_workers": 0,
+      "batch_size": 64,
+      "include_drugbank": true,
+      "n_valid": 1024,
+      "n_columns": 104,
+      "peak_vram_mb": null,
+      "timing_seconds": {
+        "model_load": 0.127,
+        "smiles_to_mol": 0.245,
+        "physchem_rdkit": 5.612,
+        "dataloader_build": 0.001,
+        "ensemble_inference": 11.186,
+        "drugbank_percentiles": 1.579,
+        "core_without_drugbank": 17.043,
+        "total_predict": 18.622
+      },
+      "throughput_mol_per_sec": {
+        "total_predict": 54.99,
+        "core_without_drugbank": 60.08,
+        "ensemble_inference_only": 91.55
+      },
+      "extrapolated_419865_hours": {
+        "total_predict": 2.12,
+        "core_without_drugbank": 1.94,
+        "ensemble_inference_only": 1.27
+      },
+      "output_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_pilot_1024_cpu.tsv"
+    },
+    "gpu": {
+      "tag": "gpu",
+      "python": "3.12.10",
+      "torch": "2.14.1+cu130",
+      "cuda_available": true,
+      "gpu_name": "NVIDIA GeForce RTX 4060",
+      "device_used": "cuda",
+      "admet_ai": "2.0.1",
+      "chemprop": "2.3.1",
+      "rdkit": "2026.09.2",
+      "num_workers": 0,
+      "batch_size": 64,
+      "include_drugbank": true,
+      "n_valid": 1024,
+      "n_columns": 104,
+      "peak_vram_mb": 57.83,
+      "timing_seconds": {
+        "model_load": 0.094,
+        "smiles_to_mol": 0.235,
+        "physchem_rdkit": 5.284,
+        "dataloader_build": 0.001,
+        "ensemble_inference": 9.948,
+        "drugbank_percentiles": 1.609,
+        "core_without_drugbank": 15.468,
+        "total_predict": 17.077
+      },
+      "throughput_mol_per_sec": {
+        "total_predict": 59.96,
+        "core_without_drugbank": 66.2,
+        "ensemble_inference_only": 102.93
+      },
+      "extrapolated_419865_hours": {
+        "total_predict": 1.95,
+        "core_without_drugbank": 1.76,
+        "ensemble_inference_only": 1.13
+      },
+      "output_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_pilot_1024_gpu.tsv"
+    }
+  }
+}

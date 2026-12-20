@@ -1,0 +1,92 @@
+{
+  "verified_utc": "2026-12-14T11:20:21.408555+00:00",
+  "all_checks_passed": true,
+  "bace_daemon_health": {
+    "status": "ok",
+    "service": "bace_gnn_daemon",
+    "load_seconds": 0.036,
+    "thresholds": {
+      "gcn": 0.24384154454834556,
+      "gat": 0.3246713823524972,
+      "attentivefp": 0.3489111322869449
+    }
+  },
+  "admet_daemon_health": {
+    "status": "ok",
+    "service": "admet_gpu_daemon",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4060",
+    "load_seconds": 0.806
+  },
+  "latency_seconds": {
+    "warmup_16": 1.458,
+    "batch_64": 1.206,
+    "batch_128": 1.473,
+    "batch_185": 2.795,
+    "mixed_invalid_5": 0.98
+  },
+  "gpu_vram_mib": {
+    "before_daemons": 915,
+    "after_daemons_loaded": 1012,
+    "after_inference": 1208
+  },
+  "parity_vs_offline_185": {
+    "gcn_sigmoid_score": {
+      "max_abs_diff": 1.0383549530201819e-06,
+      "mean_abs_diff": 4.094576976103063e-08,
+      "pass_tol_1e4": true
+    },
+    "gat_sigmoid_score": {
+      "max_abs_diff": 1.7834758164747555e-07,
+      "mean_abs_diff": 1.8769543669305833e-08,
+      "pass_tol_1e4": true
+    },
+    "attentivefp_sigmoid_score": {
+      "max_abs_diff": 1.0923684345964801e-07,
+      "mean_abs_diff": 7.163397577816735e-09,
+      "pass_tol_1e4": true
+    },
+    "BBB_Martins": {
+      "max_abs_diff": 1.8318817140983157e-07,
+      "mean_abs_diff": 3.383190918166607e-08,
+      "pass_tol_1e4": true
+    },
+    "AMES": {
+      "max_abs_diff": 1.0768814084904932e-07,
+      "mean_abs_diff": 2.2936728969561195e-08,
+      "pass_tol_1e4": true
+    },
+    "hERG": {
+      "max_abs_diff": 1.242553711033878e-07,
+      "mean_abs_diff": 3.013572199959245e-08,
+      "pass_tol_1e4": true
+    },
+    "Solubility_AqSolDB": {
+      "max_abs_diff": 9.936645506414266e-07,
+      "mean_abs_diff": 1.6226742470845133e-07,
+      "pass_tol_1e4": true
+    },
+    "Caco2_Wang": {
+      "max_abs_diff": 1.1394653318674841e-06,
+      "mean_abs_diff": 1.2565809094757076e-07,
+      "pass_tol_1e4": true
+    },
+    "PAINS_alert": {
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "pass_tol_1e4": true
+    },
+    "BRENK_alert": {
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "pass_tol_1e4": true
+    },
+    "NIH_alert": {
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "pass_tol_1e4": true
+    }
+  },
+  "positive_model_votes_exact_match": "185/185",
+  "invalid_smiles_fault_tolerance_ok": true
+}

@@ -1,0 +1,110 @@
+{
+  "created_utc": "2026-12-14T11:38:52.075687+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "reinvent4_gpu_env": {
+    "python": "3.12.10",
+    "torch": "2.12.0+cu126",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "rdkit": "2026.09.3",
+    "reinvent": "4.8.24"
+  },
+  "pilot_seeds": {
+    "trackA1_m2m_scaffold": 20261214,
+    "trackA2_m2m_scafgen": 20261215,
+    "trackB1_m2m_mmp": 20261216,
+    "trackB2_m2m_medsim": 20261217,
+    "trackC_tl": 20261218,
+    "trackC_rl": 20261219
+  },
+  "exact_original_thresholds": {
+    "bace_youden_exact": {
+      "gcn": 0.24384154454834556,
+      "gat": 0.3246713823524972,
+      "attentivefp": 0.3489111322869449
+    },
+    "admet_mandatory": {
+      "BBB_Martins_min_exact": 0.7518613934516907,
+      "AMES_max_exclusive_exact": 0.48056650161743164,
+      "PAINS_alert_eq": 0,
+      "NIH_alert_eq": 0,
+      "Solubility_AqSolDB_min": -5.0,
+      "molecular_weight_max": 500.0,
+      "tpsa_max": 90.0,
+      "hydrogen_bond_donors_max": 3,
+      "logP_max": 5.0
+    },
+    "admet_tier1": {
+      "hERG_max_exclusive_exact": 0.7394779920578003,
+      "BRENK_alert_eq": 0,
+      "QED_min": 0.5,
+      "Caco2_Wang_min_log10_cm_per_s": -5.15
+    }
+  },
+  "bace_checkpoint_sha256": {
+    "gcn": "90ce114874d85f4690c2e318850e485e857643669b3785c351375a545acbbb92",
+    "gat": "a670ef119a9d3e2b8e7c41ef18db9e59d7afba80135f0a7d24db22c6a3ea454c",
+    "attentivefp": "c057244fc8061ef0931072416e996f6b56e6ccca727ea938189d15c89a27f200"
+  },
+  "priors_manifest": {
+    "downloaded_utc": "2026-12-14T11:30:37.002106+00:00",
+    "zenodo_concept_doi": "10.5281/zenodo.15641296",
+    "zenodo_version_doi": "10.5281/zenodo.15641297",
+    "zenodo_record_id": "15641297",
+    "total_runtime_seconds": 802.83,
+    "priors": [
+      {
+        "filename": "reinvent.prior",
+        "role": "Track C: De Novo RNN prior (ChEMBL)",
+        "url": "https://zenodo.org/api/records/15641297/files/reinvent.prior/content",
+        "bytes": 23226277,
+        "md5": "f268eb072f4fca69ca9434768d3cd461",
+        "expected_md5": "f268eb072f4fca69ca9434768d3cd461",
+        "md5_verified": true,
+        "sha256": "b6513ec6dbc54c87ea45cdbf9b4aaefadd7652548b74175366b27f12ec5732fe"
+      },
+      {
+        "filename": "mol2mol_scaffold.prior",
+        "role": "Track A1: Mol2Mol scaffold hopping",
+        "url": "https://zenodo.org/api/records/15641297/files/mol2mol_scaffold.prior/content",
+        "bytes": 80189693,
+        "md5": "601d09cba7f57b1c717be3afbc550b8f",
+        "expected_md5": "601d09cba7f57b1c717be3afbc550b8f",
+        "md5_verified": true,
+        "sha256": "1040732985249cfb011ce2b775a350439f66dd734f131390e9c71d10f3df3f63"
+      },
+      {
+        "filename": "mol2mol_scaffold_generic.prior",
+        "role": "Track A2: Mol2Mol generic scaffold hopping",
+        "url": "https://zenodo.org/api/records/15641297/files/mol2mol_scaffold_generic.prior/content",
+        "bytes": 80198077,
+        "md5": "d256fc90224e60bd84238697ada4a660",
+        "expected_md5": "d256fc90224e60bd84238697ada4a660",
+        "md5_verified": true,
+        "sha256": "3f9228117d58535398a4e0cba47fa99f415109310658f2f2c661ddce1a9f380c"
+      },
+      {
+        "filename": "mol2mol_mmp.prior",
+        "role": "Track B1: Mol2Mol matched molecular pairs",
+        "url": "https://zenodo.org/api/records/15641297/files/mol2mol_mmp.prior/content",
+        "bytes": 80191445,
+        "md5": "d9051a0309e6a58a0e5262b1ccb39bdf",
+        "expected_md5": "d9051a0309e6a58a0e5262b1ccb39bdf",
+        "md5_verified": true,
+        "sha256": "840dcd7c3ecf2dff999a93315524831e38ef0d0c802857a069d0d961f872f0b1"
+      },
+      {
+        "filename": "mol2mol_medium_similarity.prior",
+        "role": "Track B2: Mol2Mol medium similarity",
+        "url": "https://zenodo.org/api/records/15641297/files/mol2mol_medium_similarity.prior/content",
+        "bytes": 80198341,
+        "md5": "78b75e478bfd7dcccee8ece010bc0b07",
+        "expected_md5": "78b75e478bfd7dcccee8ece010bc0b07",
+        "md5_verified": true,
+        "sha256": "a0f40a2fb4baedaf51ae199bb38a61a8c8d26f03062977eaf06e34079e9f22ca"
+      }
+    ]
+  },
+  "original_data_modified": false,
+  "full_rl_executed": false
+}

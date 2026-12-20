@@ -1,0 +1,59 @@
+{
+  "downloaded_utc": "2026-12-14T11:30:37.002106+00:00",
+  "zenodo_concept_doi": "10.5281/zenodo.15641296",
+  "zenodo_version_doi": "10.5281/zenodo.15641297",
+  "zenodo_record_id": "15641297",
+  "total_runtime_seconds": 802.83,
+  "priors": [
+    {
+      "filename": "reinvent.prior",
+      "role": "Track C: De Novo RNN prior (ChEMBL)",
+      "url": "https://zenodo.org/api/records/15641297/files/reinvent.prior/content",
+      "bytes": 23226277,
+      "md5": "f268eb072f4fca69ca9434768d3cd461",
+      "expected_md5": "f268eb072f4fca69ca9434768d3cd461",
+      "md5_verified": true,
+      "sha256": "b6513ec6dbc54c87ea45cdbf9b4aaefadd7652548b74175366b27f12ec5732fe"
+    },
+    {
+      "filename": "mol2mol_scaffold.prior",
+      "role": "Track A1: Mol2Mol scaffold hopping",
+      "url": "https://zenodo.org/api/records/15641297/files/mol2mol_scaffold.prior/content",
+      "bytes": 80189693,
+      "md5": "601d09cba7f57b1c717be3afbc550b8f",
+      "expected_md5": "601d09cba7f57b1c717be3afbc550b8f",
+      "md5_verified": true,
+      "sha256": "1040732985249cfb011ce2b775a350439f66dd734f131390e9c71d10f3df3f63"
+    },
+    {
+      "filename": "mol2mol_scaffold_generic.prior",
+      "role": "Track A2: Mol2Mol generic scaffold hopping",
+      "url": "https://zenodo.org/api/records/15641297/files/mol2mol_scaffold_generic.prior/content",
+      "bytes": 80198077,
+      "md5": "d256fc90224e60bd84238697ada4a660",
+      "expected_md5": "d256fc90224e60bd84238697ada4a660",
+      "md5_verified": true,
+      "sha256": "3f9228117d58535398a4e0cba47fa99f415109310658f2f2c661ddce1a9f380c"
+    },
+    {
+      "filename": "mol2mol_mmp.prior",
+      "role": "Track B1: Mol2Mol matched molecular pairs",
+      "url": "https://zenodo.org/api/records/15641297/files/mol2mol_mmp.prior/content",
+      "bytes": 80191445,
+      "md5": "d9051a0309e6a58a0e5262b1ccb39bdf",
+      "expected_md5": "d9051a0309e6a58a0e5262b1ccb39bdf",
+      "md5_verified": true,
+      "sha256": "840dcd7c3ecf2dff999a93315524831e38ef0d0c802857a069d0d961f872f0b1"
+    },
+    {
+      "filename": "mol2mol_medium_similarity.prior",
+      "role": "Track B2: Mol2Mol medium similarity",
+      "url": "https://zenodo.org/api/records/15641297/files/mol2mol_medium_similarity.prior/content",
+      "bytes": 80198341,
+      "md5": "78b75e478bfd7dcccee8ece010bc0b07",
+      "expected_md5": "78b75e478bfd7dcccee8ece010bc0b07",
+      "md5_verified": true,
+      "sha256": "a0f40a2fb4baedaf51ae199bb38a61a8c8d26f03062977eaf06e34079e9f22ca"
+    }
+  ]
+}

@@ -1,0 +1,2120 @@
+{
+  "gate2_clinical": {
+    "5HU1_ASP93H_ASP289m_default": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate2_clinical/clinical_controls_pH5.sdf",
+        "out_sdf": "/work/gate2_clinical/docked_5HU1_ASP93H_ASP289m_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 10,
+        "workers": 2,
+        "cpu_per_worker": 8,
+        "wall_seconds": 25.94,
+        "sec_per_instance": 2.594,
+        "instances_per_min": 23.13,
+        "gpu_stats": {
+          "vram_samples_count": 49,
+          "peak_vram_mib": 1192,
+          "mean_vram_mib": 1140.1,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 15.3
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 5,
+            "seconds": 24.72
+          },
+          {
+            "worker": 1,
+            "n_instances": 5,
+            "seconds": 25.93
+          }
+        ],
+        "wall_seconds_incl_docker": 26.73
+      },
+      "drugs": [
+        {
+          "drug_name": "Verubecestat",
+          "chembl_id": "CHEMBL3301601",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 5.5995,
+          "CNNaffinity": 6.9427,
+          "CNNscore": 0.8065,
+          "minimizedAffinity": -9.613,
+          "ASP93_dist_A": 2.8,
+          "ASP289_dist_A": 5.57
+        },
+        {
+          "drug_name": "Lanabecestat",
+          "chembl_id": "CHEMBL3989948",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 5.2016,
+          "CNNaffinity": 7.1042,
+          "CNNscore": 0.7322,
+          "minimizedAffinity": -10.009,
+          "ASP93_dist_A": 2.8,
+          "ASP289_dist_A": 4.5
+        },
+        {
+          "drug_name": "Atabecestat",
+          "chembl_id": "CHEMBL3916243",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 6.8147,
+          "CNNaffinity": 7.3287,
+          "CNNscore": 0.9299,
+          "minimizedAffinity": -8.502,
+          "ASP93_dist_A": 2.94,
+          "ASP289_dist_A": 3.12
+        },
+        {
+          "drug_name": "Elenbecestat",
+          "chembl_id": "CHEMBL4204869",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 2.2612,
+          "CNNaffinity": 6.4688,
+          "CNNscore": 0.3495,
+          "minimizedAffinity": -9.157,
+          "ASP93_dist_A": 3.26,
+          "ASP289_dist_A": 2.83
+        },
+        {
+          "drug_name": "Umibecestat",
+          "chembl_id": "CHEMBL3670375",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 5.625,
+          "CNNaffinity": 7.7152,
+          "CNNscore": 0.7291,
+          "minimizedAffinity": -9.339,
+          "ASP93_dist_A": 3.63,
+          "ASP289_dist_A": 2.79
+        },
+        {
+          "drug_name": "LY2811376",
+          "chembl_id": "CHEMBL2333941",
+          "clinical_phase": "Phase 1",
+          "CNN_VS": 7.0453,
+          "CNNaffinity": 7.1995,
+          "CNNscore": 0.9786,
+          "minimizedAffinity": -9.315,
+          "ASP93_dist_A": 2.84,
+          "ASP289_dist_A": 3.09
+        }
+      ],
+      "n_asp_contact_le_3_5A": 6,
+      "n_dual_asp_contact_le_3_5A": 3
+    },
+    "5HU1_ASP93m_ASP289H_default": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93m_ASP289H.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate2_clinical/clinical_controls_pH5.sdf",
+        "out_sdf": "/work/gate2_clinical/docked_5HU1_ASP93m_ASP289H_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 10,
+        "workers": 2,
+        "cpu_per_worker": 8,
+        "wall_seconds": 25.5,
+        "sec_per_instance": 2.55,
+        "instances_per_min": 23.53,
+        "gpu_stats": {
+          "vram_samples_count": 48,
+          "peak_vram_mib": 1258,
+          "mean_vram_mib": 1208.0,
+          "peak_gpu_util_pct": 93,
+          "mean_gpu_util_pct": 12.2
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 5,
+            "seconds": 24.51
+          },
+          {
+            "worker": 1,
+            "n_instances": 5,
+            "seconds": 25.49
+          }
+        ]
+      },
+      "drugs": [
+        {
+          "drug_name": "Verubecestat",
+          "chembl_id": "CHEMBL3301601",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 5.4302,
+          "CNNaffinity": 7.1708,
+          "CNNscore": 0.7573,
+          "minimizedAffinity": -9.622,
+          "ASP93_dist_A": 2.83,
+          "ASP289_dist_A": 3.1
+        },
+        {
+          "drug_name": "Lanabecestat",
+          "chembl_id": "CHEMBL3989948",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 4.5743,
+          "CNNaffinity": 7.2188,
+          "CNNscore": 0.6337,
+          "minimizedAffinity": -10.008,
+          "ASP93_dist_A": 3.05,
+          "ASP289_dist_A": 2.64
+        },
+        {
+          "drug_name": "Atabecestat",
+          "chembl_id": "CHEMBL3916243",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 6.6206,
+          "CNNaffinity": 7.2268,
+          "CNNscore": 0.9161,
+          "minimizedAffinity": -8.384,
+          "ASP93_dist_A": 2.83,
+          "ASP289_dist_A": 3.11
+        },
+        {
+          "drug_name": "Elenbecestat",
+          "chembl_id": "CHEMBL4204869",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 2.4466,
+          "CNNaffinity": 6.3912,
+          "CNNscore": 0.3828,
+          "minimizedAffinity": -9.327,
+          "ASP93_dist_A": 6.16,
+          "ASP289_dist_A": 6.18
+        },
+        {
+          "drug_name": "Umibecestat",
+          "chembl_id": "CHEMBL3670375",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 7.078,
+          "CNNaffinity": 7.9226,
+          "CNNscore": 0.8934,
+          "minimizedAffinity": -9.404,
+          "ASP93_dist_A": 3.84,
+          "ASP289_dist_A": 2.92
+        },
+        {
+          "drug_name": "LY2811376",
+          "chembl_id": "CHEMBL2333941",
+          "clinical_phase": "Phase 1",
+          "CNN_VS": 6.9394,
+          "CNNaffinity": 7.145,
+          "CNNscore": 0.9712,
+          "minimizedAffinity": -9.313,
+          "ASP93_dist_A": 2.84,
+          "ASP289_dist_A": 3.11
+        }
+      ],
+      "n_asp_contact_le_3_5A": 5,
+      "n_dual_asp_contact_le_3_5A": 4
+    },
+    "4DJV_ASP93H_ASP289m_default": {
+      "timing": {
+        "receptor": "/work/receptors/4DJV_aligned_ASP93H_ASP289m.pdb",
+        "autobox_ligand": "/work/native_ligands/4DJV_0KM_aligned_native.sdf",
+        "ligand_sdf": "/work/gate2_clinical/clinical_controls_pH5.sdf",
+        "out_sdf": "/work/gate2_clinical/docked_4DJV_ASP93H_ASP289m_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 10,
+        "workers": 2,
+        "cpu_per_worker": 8,
+        "wall_seconds": 24.52,
+        "sec_per_instance": 2.452,
+        "instances_per_min": 24.47,
+        "gpu_stats": {
+          "vram_samples_count": 46,
+          "peak_vram_mib": 1192,
+          "mean_vram_mib": 1142.8,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 15.7
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 5,
+            "seconds": 23.25
+          },
+          {
+            "worker": 1,
+            "n_instances": 5,
+            "seconds": 24.52
+          }
+        ],
+        "wall_seconds_incl_docker": 25.21
+      },
+      "drugs": [
+        {
+          "drug_name": "Verubecestat",
+          "chembl_id": "CHEMBL3301601",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 4.0404,
+          "CNNaffinity": 6.5935,
+          "CNNscore": 0.6128,
+          "minimizedAffinity": -9.23,
+          "ASP93_dist_A": 4.67,
+          "ASP289_dist_A": 3.23
+        },
+        {
+          "drug_name": "Lanabecestat",
+          "chembl_id": "CHEMBL3989948",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 6.2066,
+          "CNNaffinity": 7.287,
+          "CNNscore": 0.8517,
+          "minimizedAffinity": -10.033,
+          "ASP93_dist_A": 2.88,
+          "ASP289_dist_A": 2.82
+        },
+        {
+          "drug_name": "Atabecestat",
+          "chembl_id": "CHEMBL3916243",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 4.6717,
+          "CNNaffinity": 6.6442,
+          "CNNscore": 0.7031,
+          "minimizedAffinity": -8.09,
+          "ASP93_dist_A": 4.99,
+          "ASP289_dist_A": 6.49
+        },
+        {
+          "drug_name": "Elenbecestat",
+          "chembl_id": "CHEMBL4204869",
+          "clinical_phase": "Phase 3",
+          "CNN_VS": 6.2245,
+          "CNNaffinity": 7.0407,
+          "CNNscore": 0.8841,
+          "minimizedAffinity": -9.151,
+          "ASP93_dist_A": 2.81,
+          "ASP289_dist_A": 3.13
+        },
+        {
+          "drug_name": "Umibecestat",
+          "chembl_id": "CHEMBL3670375",
+          "clinical_phase": "Phase 2/3",
+          "CNN_VS": 3.9692,
+          "CNNaffinity": 7.24,
+          "CNNscore": 0.5482,
+          "minimizedAffinity": -9.23,
+          "ASP93_dist_A": 4.63,
+          "ASP289_dist_A": 2.94
+        },
+        {
+          "drug_name": "LY2811376",
+          "chembl_id": "CHEMBL2333941",
+          "clinical_phase": "Phase 1",
+          "CNN_VS": 6.6836,
+          "CNNaffinity": 6.9793,
+          "CNNscore": 0.9576,
+          "minimizedAffinity": -8.113,
+          "ASP93_dist_A": 2.88,
+          "ASP289_dist_A": 3.12
+        }
+      ],
+      "n_asp_contact_le_3_5A": 5,
+      "n_dual_asp_contact_le_3_5A": 3
+    }
+  },
+  "gpu_scaling_benchmark_40_instances": [
+    {
+      "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+      "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+      "ligand_sdf": "/work/gate3_results/gpu_scaling_bench/bench_40_instances.sdf",
+      "out_sdf": "/work/gate3_results/gpu_scaling_bench/docked_w1.sdf",
+      "cnn": "default",
+      "autobox_add": 4.0,
+      "exhaustiveness": 8,
+      "num_modes": 9,
+      "cnn_scoring": "rescore",
+      "seed": 20261213,
+      "n_instances": 40,
+      "workers": 1,
+      "cpu_per_worker": 8,
+      "wall_seconds": 139.33,
+      "sec_per_instance": 3.483,
+      "instances_per_min": 17.23,
+      "gpu_stats": {
+        "vram_samples_count": 262,
+        "peak_vram_mib": 1003,
+        "mean_vram_mib": 1000.1,
+        "peak_gpu_util_pct": 92,
+        "mean_gpu_util_pct": 12.2
+      },
+      "shards": [
+        {
+          "worker": 0,
+          "n_instances": 40,
+          "seconds": 139.32
+        }
+      ],
+      "wall_seconds_incl_docker": 139.98
+    },
+    {
+      "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+      "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+      "ligand_sdf": "/work/gate3_results/gpu_scaling_bench/bench_40_instances.sdf",
+      "out_sdf": "/work/gate3_results/gpu_scaling_bench/docked_w2.sdf",
+      "cnn": "default",
+      "autobox_add": 4.0,
+      "exhaustiveness": 8,
+      "num_modes": 9,
+      "cnn_scoring": "rescore",
+      "seed": 20261213,
+      "n_instances": 40,
+      "workers": 2,
+      "cpu_per_worker": 8,
+      "wall_seconds": 105.07,
+      "sec_per_instance": 2.627,
+      "instances_per_min": 22.84,
+      "gpu_stats": {
+        "vram_samples_count": 196,
+        "peak_vram_mib": 1192,
+        "mean_vram_mib": 1174.9,
+        "peak_gpu_util_pct": 100,
+        "mean_gpu_util_pct": 13.2
+      },
+      "shards": [
+        {
+          "worker": 0,
+          "n_instances": 20,
+          "seconds": 102.14
+        },
+        {
+          "worker": 1,
+          "n_instances": 20,
+          "seconds": 105.07
+        }
+      ],
+      "wall_seconds_incl_docker": 105.73
+    },
+    {
+      "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+      "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+      "ligand_sdf": "/work/gate3_results/gpu_scaling_bench/bench_40_instances.sdf",
+      "out_sdf": "/work/gate3_results/gpu_scaling_bench/docked_w4.sdf",
+      "cnn": "default",
+      "autobox_add": 4.0,
+      "exhaustiveness": 8,
+      "num_modes": 9,
+      "cnn_scoring": "rescore",
+      "seed": 20261213,
+      "n_instances": 40,
+      "workers": 4,
+      "cpu_per_worker": 6,
+      "wall_seconds": 93.36,
+      "sec_per_instance": 2.334,
+      "instances_per_min": 25.71,
+      "gpu_stats": {
+        "vram_samples_count": 173,
+        "peak_vram_mib": 1569,
+        "mean_vram_mib": 1525.7,
+        "peak_gpu_util_pct": 100,
+        "mean_gpu_util_pct": 14.5
+      },
+      "shards": [
+        {
+          "worker": 0,
+          "n_instances": 10,
+          "seconds": 93.18
+        },
+        {
+          "worker": 1,
+          "n_instances": 10,
+          "seconds": 93.18
+        },
+        {
+          "worker": 2,
+          "n_instances": 10,
+          "seconds": 93.36
+        },
+        {
+          "worker": 3,
+          "n_instances": 10,
+          "seconds": 93.36
+        }
+      ],
+      "wall_seconds_incl_docker": 93.98
+    },
+    {
+      "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+      "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+      "ligand_sdf": "/work/gate3_results/gpu_scaling_bench/bench_40_instances.sdf",
+      "out_sdf": "/work/gate3_results/gpu_scaling_bench/docked_w6.sdf",
+      "cnn": "default",
+      "autobox_add": 4.0,
+      "exhaustiveness": 8,
+      "num_modes": 9,
+      "cnn_scoring": "rescore",
+      "seed": 20261213,
+      "n_instances": 40,
+      "workers": 6,
+      "cpu_per_worker": 4,
+      "wall_seconds": 84.0,
+      "sec_per_instance": 2.1,
+      "instances_per_min": 28.57,
+      "gpu_stats": {
+        "vram_samples_count": 155,
+        "peak_vram_mib": 1946,
+        "mean_vram_mib": 1807.1,
+        "peak_gpu_util_pct": 99,
+        "mean_gpu_util_pct": 14.5
+      },
+      "shards": [
+        {
+          "worker": 0,
+          "n_instances": 7,
+          "seconds": 80.14
+        },
+        {
+          "worker": 1,
+          "n_instances": 7,
+          "seconds": 81.86
+        },
+        {
+          "worker": 2,
+          "n_instances": 7,
+          "seconds": 83.46
+        },
+        {
+          "worker": 3,
+          "n_instances": 7,
+          "seconds": 83.99
+        },
+        {
+          "worker": 4,
+          "n_instances": 6,
+          "seconds": 83.99
+        },
+        {
+          "worker": 5,
+          "n_instances": 6,
+          "seconds": 83.99
+        }
+      ],
+      "wall_seconds_incl_docker": 84.65
+    }
+  ],
+  "gate3A_selection_set": {
+    "5HU1_ASP93H_default": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate3_controls/selection_set_120_pH5.sdf",
+        "out_sdf": "/work/gate3_results/sel_5HU1_ASP93H_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 368,
+        "workers": 6,
+        "cpu_per_worker": 4,
+        "wall_seconds": 851.1,
+        "sec_per_instance": 2.313,
+        "instances_per_min": 25.94,
+        "gpu_stats": {
+          "vram_samples_count": 1534,
+          "peak_vram_mib": 2097,
+          "mean_vram_mib": 1977.6,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 14.2
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 62,
+            "seconds": 834.39
+          },
+          {
+            "worker": 1,
+            "n_instances": 62,
+            "seconds": 851.06
+          },
+          {
+            "worker": 2,
+            "n_instances": 61,
+            "seconds": 851.06
+          },
+          {
+            "worker": 3,
+            "n_instances": 61,
+            "seconds": 851.06
+          },
+          {
+            "worker": 4,
+            "n_instances": 61,
+            "seconds": 851.06
+          },
+          {
+            "worker": 5,
+            "n_instances": 61,
+            "seconds": 851.06
+          }
+        ],
+        "wall_seconds_incl_docker": 851.76
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.4525,
+          "roc_auc_ci95": [
+            0.3438,
+            0.5561
+          ],
+          "pr_auc": 0.471,
+          "pr_auc_ci95": [
+            0.3774,
+            0.5969
+          ],
+          "ef10_ci95": [
+            0.3333,
+            1.4445
+          ],
+          "ef20_ci95": [
+            0.3512,
+            1.0763
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 0.833,
+              "hit_rate": 0.417,
+              "hits": 5,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 8,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.1486,
+          "spearman_p": 0.1053,
+          "active_median": 4.4436,
+          "inactive_median": 4.763
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5481,
+          "roc_auc_ci95": [
+            0.449,
+            0.6398
+          ],
+          "pr_auc": 0.5196,
+          "pr_auc_ci95": [
+            0.4201,
+            0.6439
+          ],
+          "ef10_ci95": [
+            0.2984,
+            1.4646
+          ],
+          "ef20_ci95": [
+            0.7143,
+            1.4185
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 4,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.083,
+              "hit_rate": 0.542,
+              "hits": 13,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.1215,
+          "spearman_p": 0.1863,
+          "active_median": 6.8815,
+          "inactive_median": 6.7518
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.4464,
+          "roc_auc_ci95": [
+            0.3413,
+            0.5462
+          ],
+          "pr_auc": 0.4568,
+          "pr_auc_ci95": [
+            0.3673,
+            0.58
+          ],
+          "ef10_ci95": [
+            0.3121,
+            1.4445
+          ],
+          "ef20_ci95": [
+            0.3333,
+            1.0445
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.75,
+              "hit_rate": 0.375,
+              "hits": 9,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.1847,
+          "spearman_p": 0.0434,
+          "active_median": 0.6622,
+          "inactive_median": 0.7107
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5601,
+          "roc_auc_ci95": [
+            0.4549,
+            0.6569
+          ],
+          "pr_auc": 0.6029,
+          "pr_auc_ci95": [
+            0.4842,
+            0.7381
+          ],
+          "ef10_ci95": [
+            1.1569,
+            2.0978
+          ],
+          "ef20_ci95": [
+            0.9417,
+            1.674
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 10,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 16,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.1195,
+          "spearman_p": 0.1935,
+          "active_median": 9.001,
+          "inactive_median": 8.9055
+        }
+      }
+    },
+    "5HU1_ASP93H_fast": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate3_controls/selection_set_120_pH5.sdf",
+        "out_sdf": "/work/gate3_results/sel_5HU1_ASP93H_fast.sdf",
+        "cnn": "fast",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 368,
+        "workers": 6,
+        "cpu_per_worker": 4,
+        "wall_seconds": 835.46,
+        "sec_per_instance": 2.27,
+        "instances_per_min": 26.43,
+        "gpu_stats": {
+          "vram_samples_count": 1503,
+          "peak_vram_mib": 1808,
+          "mean_vram_mib": 1785.1,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 9.0
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 62,
+            "seconds": 816.26
+          },
+          {
+            "worker": 1,
+            "n_instances": 62,
+            "seconds": 835.42
+          },
+          {
+            "worker": 2,
+            "n_instances": 61,
+            "seconds": 835.42
+          },
+          {
+            "worker": 3,
+            "n_instances": 61,
+            "seconds": 835.42
+          },
+          {
+            "worker": 4,
+            "n_instances": 61,
+            "seconds": 835.42
+          },
+          {
+            "worker": 5,
+            "n_instances": 61,
+            "seconds": 835.42
+          }
+        ],
+        "wall_seconds_incl_docker": 836.11
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.4564,
+          "roc_auc_ci95": [
+            0.3486,
+            0.555
+          ],
+          "pr_auc": 0.4985,
+          "pr_auc_ci95": [
+            0.3938,
+            0.6235
+          ],
+          "ef10_ci95": [
+            0.5311,
+            1.7611
+          ],
+          "ef20_ci95": [
+            0.4874,
+            1.2396
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.167,
+              "hit_rate": 0.583,
+              "hits": 7,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.833,
+              "hit_rate": 0.417,
+              "hits": 10,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.1724,
+          "spearman_p": 0.05976,
+          "active_median": 4.3908,
+          "inactive_median": 4.6555
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.515,
+          "roc_auc_ci95": [
+            0.4088,
+            0.6089
+          ],
+          "pr_auc": 0.5091,
+          "pr_auc_ci95": [
+            0.4072,
+            0.6379
+          ],
+          "ef10_ci95": [
+            0.3541,
+            1.5735
+          ],
+          "ef20_ci95": [
+            0.8194,
+            1.5517
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.0107,
+          "spearman_p": 0.9074,
+          "active_median": 6.9735,
+          "inactive_median": 7.0009
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.4436,
+          "roc_auc_ci95": [
+            0.3419,
+            0.5461
+          ],
+          "pr_auc": 0.4824,
+          "pr_auc_ci95": [
+            0.3812,
+            0.6104
+          ],
+          "ef10_ci95": [
+            0.5127,
+            1.5789
+          ],
+          "ef20_ci95": [
+            0.5312,
+            1.3158
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 3,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.167,
+              "hit_rate": 0.583,
+              "hits": 7,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.917,
+              "hit_rate": 0.458,
+              "hits": 11,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.2133,
+          "spearman_p": 0.01935,
+          "active_median": 0.6344,
+          "inactive_median": 0.7013
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.566,
+          "roc_auc_ci95": [
+            0.4597,
+            0.6727
+          ],
+          "pr_auc": 0.5964,
+          "pr_auc_ci95": [
+            0.4775,
+            0.7324
+          ],
+          "ef10_ci95": [
+            1.0726,
+            2.0476
+          ],
+          "ef20_ci95": [
+            0.8625,
+            1.6438
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 10,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.1638,
+          "spearman_p": 0.07382,
+          "active_median": 9.1815,
+          "inactive_median": 8.9325
+        }
+      }
+    },
+    "5HU1_ASP289H_default": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93m_ASP289H.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate3_controls/selection_set_120_pH5.sdf",
+        "out_sdf": "/work/gate3_results/sel_5HU1_ASP289H_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 368,
+        "workers": 6,
+        "cpu_per_worker": 4,
+        "wall_seconds": 850.54,
+        "sec_per_instance": 2.311,
+        "instances_per_min": 25.96,
+        "gpu_stats": {
+          "vram_samples_count": 1528,
+          "peak_vram_mib": 2012,
+          "mean_vram_mib": 1982.0,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 13.4
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 62,
+            "seconds": 829.74
+          },
+          {
+            "worker": 1,
+            "n_instances": 62,
+            "seconds": 850.5
+          },
+          {
+            "worker": 2,
+            "n_instances": 61,
+            "seconds": 850.5
+          },
+          {
+            "worker": 3,
+            "n_instances": 61,
+            "seconds": 850.5
+          },
+          {
+            "worker": 4,
+            "n_instances": 61,
+            "seconds": 850.5
+          },
+          {
+            "worker": 5,
+            "n_instances": 61,
+            "seconds": 850.5
+          }
+        ],
+        "wall_seconds_incl_docker": 851.2
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5336,
+          "roc_auc_ci95": [
+            0.4187,
+            0.6355
+          ],
+          "pr_auc": 0.5161,
+          "pr_auc_ci95": [
+            0.4122,
+            0.644
+          ],
+          "ef10_ci95": [
+            0.344,
+            1.4698
+          ],
+          "ef20_ci95": [
+            0.5454,
+            1.3111
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.917,
+              "hit_rate": 0.458,
+              "hits": 11,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.0475,
+          "spearman_p": 0.6067,
+          "active_median": 4.5296,
+          "inactive_median": 4.4682
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.6322,
+          "roc_auc_ci95": [
+            0.5327,
+            0.7344
+          ],
+          "pr_auc": 0.5855,
+          "pr_auc_ci95": [
+            0.4799,
+            0.7204
+          ],
+          "ef10_ci95": [
+            0.4654,
+            1.5734
+          ],
+          "ef20_ci95": [
+            0.8698,
+            1.6394
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 3,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 0.833,
+              "hit_rate": 0.417,
+              "hits": 5,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2256,
+          "spearman_p": 0.01323,
+          "active_median": 7.0717,
+          "inactive_median": 6.7361
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5076,
+          "roc_auc_ci95": [
+            0.3898,
+            0.6111
+          ],
+          "pr_auc": 0.4893,
+          "pr_auc_ci95": [
+            0.3936,
+            0.6155
+          ],
+          "ef10_ci95": [
+            0.3251,
+            1.4445
+          ],
+          "ef20_ci95": [
+            0.4097,
+            1.154
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 3,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.75,
+              "hit_rate": 0.375,
+              "hits": 9,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.1077,
+          "spearman_p": 0.2416,
+          "active_median": 0.6736,
+          "inactive_median": 0.6719
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5167,
+          "roc_auc_ci95": [
+            0.408,
+            0.6188
+          ],
+          "pr_auc": 0.5752,
+          "pr_auc_ci95": [
+            0.4641,
+            0.7076
+          ],
+          "ef10_ci95": [
+            1.0054,
+            2.0476
+          ],
+          "ef20_ci95": [
+            0.8625,
+            1.5905
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 10,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.0744,
+          "spearman_p": 0.4192,
+          "active_median": 8.9325,
+          "inactive_median": 8.985
+        }
+      }
+    },
+    "4DJV_ASP93H_default": {
+      "timing": {
+        "receptor": "/work/receptors/4DJV_aligned_ASP93H_ASP289m.pdb",
+        "autobox_ligand": "/work/native_ligands/4DJV_0KM_aligned_native.sdf",
+        "ligand_sdf": "/work/gate3_controls/selection_set_120_pH5.sdf",
+        "out_sdf": "/work/gate3_results/sel_4DJV_ASP93H_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 368,
+        "workers": 6,
+        "cpu_per_worker": 4,
+        "wall_seconds": 790.33,
+        "sec_per_instance": 2.148,
+        "instances_per_min": 27.94,
+        "gpu_stats": {
+          "vram_samples_count": 1423,
+          "peak_vram_mib": 2012,
+          "mean_vram_mib": 1979.7,
+          "peak_gpu_util_pct": 100,
+          "mean_gpu_util_pct": 15.4
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 62,
+            "seconds": 767.48
+          },
+          {
+            "worker": 1,
+            "n_instances": 62,
+            "seconds": 790.3
+          },
+          {
+            "worker": 2,
+            "n_instances": 61,
+            "seconds": 790.3
+          },
+          {
+            "worker": 3,
+            "n_instances": 61,
+            "seconds": 790.3
+          },
+          {
+            "worker": 4,
+            "n_instances": 61,
+            "seconds": 790.3
+          },
+          {
+            "worker": 5,
+            "n_instances": 61,
+            "seconds": 790.3
+          }
+        ],
+        "wall_seconds_incl_docker": 790.96
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5553,
+          "roc_auc_ci95": [
+            0.4423,
+            0.6523
+          ],
+          "pr_auc": 0.5735,
+          "pr_auc_ci95": [
+            0.4546,
+            0.7105
+          ],
+          "ef10_ci95": [
+            0.7506,
+            1.831
+          ],
+          "ef20_ci95": [
+            0.7934,
+            1.5655
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 8,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.1068,
+          "spearman_p": 0.2458,
+          "active_median": 5.7702,
+          "inactive_median": 5.437
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5983,
+          "roc_auc_ci95": [
+            0.4967,
+            0.6876
+          ],
+          "pr_auc": 0.6055,
+          "pr_auc_ci95": [
+            0.4939,
+            0.74
+          ],
+          "ef10_ci95": [
+            0.9197,
+            1.9089
+          ],
+          "ef20_ci95": [
+            0.9253,
+            1.6394
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.5,
+              "hit_rate": 0.75,
+              "hits": 9,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2397,
+          "spearman_p": 0.008355,
+          "active_median": 7.013,
+          "inactive_median": 6.7501
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5176,
+          "roc_auc_ci95": [
+            0.4069,
+            0.6159
+          ],
+          "pr_auc": 0.5074,
+          "pr_auc_ci95": [
+            0.4044,
+            0.6432
+          ],
+          "ef10_ci95": [
+            0.3609,
+            1.4675
+          ],
+          "ef20_ci95": [
+            0.574,
+            1.3353
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 0.833,
+              "hit_rate": 0.417,
+              "hits": 5,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.917,
+              "hit_rate": 0.458,
+              "hits": 11,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.0035,
+          "spearman_p": 0.9697,
+          "active_median": 0.8506,
+          "inactive_median": 0.7997
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5994,
+          "roc_auc_ci95": [
+            0.5005,
+            0.6937
+          ],
+          "pr_auc": 0.6173,
+          "pr_auc_ci95": [
+            0.4951,
+            0.7454
+          ],
+          "ef10_ci95": [
+            0.7568,
+            1.8184
+          ],
+          "ef20_ci95": [
+            0.934,
+            1.6841
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 2.0,
+              "hit_rate": 1.0,
+              "hits": 2,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 8,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 16,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2633,
+          "spearman_p": 0.003666,
+          "active_median": 9.411,
+          "inactive_median": 9.022
+        }
+      }
+    },
+    "ENSEMBLE_5HU1_4DJV_default": {
+      "timing": {
+        "wall_seconds": 1641.43,
+        "note": "Sum of 5HU1_ASP93H_default + 4DJV_ASP93H_default"
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5592,
+          "roc_auc_ci95": [
+            0.4461,
+            0.6603
+          ],
+          "pr_auc": 0.5622,
+          "pr_auc_ci95": [
+            0.4503,
+            0.7023
+          ],
+          "ef10_ci95": [
+            0.7691,
+            1.8334
+          ],
+          "ef20_ci95": [
+            0.8338,
+            1.5444
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 8,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.1034,
+          "spearman_p": 0.2611,
+          "active_median": 5.8697,
+          "inactive_median": 5.6172
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.6256,
+          "roc_auc_ci95": [
+            0.5265,
+            0.716
+          ],
+          "pr_auc": 0.6022,
+          "pr_auc_ci95": [
+            0.4918,
+            0.7395
+          ],
+          "ef10_ci95": [
+            0.7151,
+            1.8017
+          ],
+          "ef20_ci95": [
+            0.9454,
+            1.669
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.167,
+              "hit_rate": 0.583,
+              "hits": 7,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2808,
+          "spearman_p": 0.00189,
+          "active_median": 7.1368,
+          "inactive_median": 6.8789
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5285,
+          "roc_auc_ci95": [
+            0.4151,
+            0.628
+          ],
+          "pr_auc": 0.516,
+          "pr_auc_ci95": [
+            0.4134,
+            0.6571
+          ],
+          "ef10_ci95": [
+            0.5218,
+            1.639
+          ],
+          "ef20_ci95": [
+            0.6882,
+            1.4048
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 0.0,
+              "hit_rate": 0.0,
+              "hits": 0,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.167,
+              "hit_rate": 0.583,
+              "hits": 7,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.083,
+              "hit_rate": 0.542,
+              "hits": 13,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.0025,
+          "spearman_p": 0.9787,
+          "active_median": 0.8649,
+          "inactive_median": 0.8484
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.6279,
+          "roc_auc_ci95": [
+            0.5269,
+            0.7212
+          ],
+          "pr_auc": 0.6303,
+          "pr_auc_ci95": [
+            0.5106,
+            0.7593
+          ],
+          "ef10_ci95": [
+            0.8461,
+            1.9233
+          ],
+          "ef20_ci95": [
+            0.9658,
+            1.6985
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 2.0,
+              "hit_rate": 1.0,
+              "hits": 2,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 4,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 8,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 16,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2827,
+          "spearman_p": 0.001758,
+          "active_median": 9.5775,
+          "inactive_median": 9.296
+        }
+      }
+    }
+  },
+  "gate3A_selection_decision": {
+    "best_single_config": "5HU1_ASP289H_default",
+    "best_single_score": "CNNaffinity",
+    "best_single_selection_roc_auc": 0.6322,
+    "best_single_selection_pr_auc": 0.5855,
+    "ensemble_best_score": "Vina_neg",
+    "ensemble_selection_roc_auc": 0.6279,
+    "ensemble_gain_roc_auc": -0.0043,
+    "primary_frozen_protocol": "5HU1_ASP289H_default",
+    "primary_frozen_score": "CNNaffinity",
+    "decision_rule": "Freeze best single-receptor config & metric on Selection Set; promote 2-state Ensemble (5HU1+4DJV) to primary only if Selection ROC-AUC improves by >= 0.015."
+  },
+  "gate3B_validation_lockbox": {
+    "5HU1_ASP289H_default": {
+      "timing": {
+        "receptor": "/work/receptors/5HU1_ASP93m_ASP289H.pdb",
+        "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+        "ligand_sdf": "/work/gate3_controls/validation_lockbox_120_pH5.sdf",
+        "out_sdf": "/work/gate3_results/val_lockbox_5HU1_ASP289H_default.sdf",
+        "cnn": "default",
+        "autobox_add": 4.0,
+        "exhaustiveness": 8,
+        "num_modes": 9,
+        "cnn_scoring": "rescore",
+        "seed": 20261213,
+        "n_instances": 337,
+        "workers": 6,
+        "cpu_per_worker": 4,
+        "wall_seconds": 845.07,
+        "sec_per_instance": 2.508,
+        "instances_per_min": 23.93,
+        "gpu_stats": {
+          "vram_samples_count": 1524,
+          "peak_vram_mib": 2012,
+          "mean_vram_mib": 1954.8,
+          "peak_gpu_util_pct": 99,
+          "mean_gpu_util_pct": 12.9
+        },
+        "shards": [
+          {
+            "worker": 0,
+            "n_instances": 57,
+            "seconds": 821.43
+          },
+          {
+            "worker": 1,
+            "n_instances": 56,
+            "seconds": 821.43
+          },
+          {
+            "worker": 2,
+            "n_instances": 56,
+            "seconds": 821.43
+          },
+          {
+            "worker": 3,
+            "n_instances": 56,
+            "seconds": 845.04
+          },
+          {
+            "worker": 4,
+            "n_instances": 56,
+            "seconds": 845.04
+          },
+          {
+            "worker": 5,
+            "n_instances": 56,
+            "seconds": 845.04
+          }
+        ],
+        "wall_seconds_incl_docker": 845.7
+      },
+      "metrics": {
+        "CNN_VS": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5406,
+          "roc_auc_ci95": [
+            0.4364,
+            0.6434
+          ],
+          "pr_auc": 0.5188,
+          "pr_auc_ci95": [
+            0.4166,
+            0.6536
+          ],
+          "ef10_ci95": [
+            0.367,
+            1.5385
+          ],
+          "ef20_ci95": [
+            0.5832,
+            1.3276
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.333,
+              "hit_rate": 0.167,
+              "hits": 1,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.917,
+              "hit_rate": 0.458,
+              "hits": 11,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.0203,
+          "spearman_p": 0.8256,
+          "active_median": 4.1957,
+          "inactive_median": 4.1924
+        },
+        "CNNaffinity": {
+          "n_evaluated": 120,
+          "roc_auc": 0.6267,
+          "roc_auc_ci95": [
+            0.5274,
+            0.7249
+          ],
+          "pr_auc": 0.6212,
+          "pr_auc_ci95": [
+            0.5001,
+            0.7447
+          ],
+          "ef10_ci95": [
+            0.7435,
+            1.877
+          ],
+          "ef20_ci95": [
+            0.8479,
+            1.5909
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 2.0,
+              "hit_rate": 1.0,
+              "hits": 2,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.167,
+              "hit_rate": 0.583,
+              "hits": 7,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.25,
+              "hit_rate": 0.625,
+              "hits": 15,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.2277,
+          "spearman_p": 0.01238,
+          "active_median": 6.9084,
+          "inactive_median": 6.6819
+        },
+        "CNNscore": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5306,
+          "roc_auc_ci95": [
+            0.4255,
+            0.6339
+          ],
+          "pr_auc": 0.5026,
+          "pr_auc_ci95": [
+            0.4113,
+            0.6422
+          ],
+          "ef10_ci95": [
+            0.3225,
+            1.4562
+          ],
+          "ef20_ci95": [
+            0.5462,
+            1.2689
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 1,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 0.667,
+              "hit_rate": 0.333,
+              "hits": 2,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.0,
+              "hit_rate": 0.5,
+              "hits": 6,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 0.917,
+              "hit_rate": 0.458,
+              "hits": 11,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": -0.0021,
+          "spearman_p": 0.9818,
+          "active_median": 0.6095,
+          "inactive_median": 0.6249
+        },
+        "Vina_neg": {
+          "n_evaluated": 120,
+          "roc_auc": 0.5281,
+          "roc_auc_ci95": [
+            0.4337,
+            0.6282
+          ],
+          "pr_auc": 0.5777,
+          "pr_auc_ci95": [
+            0.4698,
+            0.6967
+          ],
+          "ef10_ci95": [
+            0.8093,
+            1.8966
+          ],
+          "ef20_ci95": [
+            0.8067,
+            1.497
+          ],
+          "theoretical_max_ef": 2.0,
+          "enrichment": {
+            "EF1pct": {
+              "ef": 2.0,
+              "hit_rate": 1.0,
+              "hits": 2,
+              "top_k": 2
+            },
+            "EF5pct": {
+              "ef": 1.667,
+              "hit_rate": 0.833,
+              "hits": 5,
+              "top_k": 6
+            },
+            "EF10pct": {
+              "ef": 1.333,
+              "hit_rate": 0.667,
+              "hits": 8,
+              "top_k": 12
+            },
+            "EF20pct": {
+              "ef": 1.083,
+              "hit_rate": 0.542,
+              "hits": 13,
+              "top_k": 24
+            }
+          },
+          "spearman_pic50": 0.0506,
+          "spearman_p": 0.5834,
+          "active_median": 8.9655,
+          "inactive_median": 8.9155
+        }
+      }
+    }
+  },
+  "tier1_runtime_projection_no_docking_run": {
+    "tier1_compounds": 4367,
+    "tier1_stereoisomers_max4": 5579,
+    "tier1_multi_isomer_compounds": 919,
+    "tier1_stereoisomers_with_saturated_ring": 5023,
+    "tier1_mean_isomers_per_compound": 1.278,
+    "gate3_observed_pucker_factor_per_isomer": 1.732,
+    "estimated_tier1_instances_from_gate3_factor": 9664,
+    "upper_bound_tier1_instances_if_every_sat_ring_has_2_puckers": 10602,
+    "measured_sec_per_instance_default_gpu": 2.313,
+    "measured_sec_per_instance_fast_gpu": 2.27,
+    "projected_hours_single_receptor_default": {
+      "expected_obs_pucker": 6.21,
+      "upper_bound_2_puckers": 6.81
+    },
+    "projected_hours_single_receptor_fast": {
+      "expected_obs_pucker": 6.09,
+      "upper_bound_2_puckers": 6.69
+    },
+    "projected_hours_dual_receptor_5HU1_4DJV_default": {
+      "expected_obs_pucker": 12.42,
+      "upper_bound_2_puckers": 13.62
+    },
+    "optimal_gpu_workers": 6,
+    "optimal_cpu_per_worker": 4
+  }
+}

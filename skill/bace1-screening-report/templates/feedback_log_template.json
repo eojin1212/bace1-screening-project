@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "skill_name": "bace1-screening-report",
+  "current_skill_version": "1.0.0",
+  "rounds": [],
+  "item_schema_example": {
+    "round": 1,
+    "comment_id": "0",
+    "author": "Professor",
+    "date": "2026-12-16T00:00:00Z",
+    "nearest_heading": "6. REINVENT4 화학 공간 확장 및 단계별 통계 비교",
+    "anchored_text": "예시 본문 앵커",
+    "paragraph_context": "예시 문단 전문",
+    "comment_text": "예시 메모 내용",
+    "status": "pending | resolved | deferred",
+    "applied_in_skill_version": "1.1.0",
+    "modified_skill_files": [
+      "skill/bace1-screening-report/SKILL.md"
+    ],
+    "change_summary": "어느 규칙을 어떻게 수정했는지 요약",
+    "verified_in_report_version": "v2"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "counts_and_exclusivity": {
+    "final_optionC_total": 185,
+    "tier_C1_core": 43,
+    "tier_C2_expansion": 142,
+    "tier_C1_and_C2_overlap": 0,
+    "subtier_counts": {
+      "C2_OptionB_ClosedFlap": 87,
+      "C2_Pareto_ClosedFlap": 55,
+      "C1_OptionB_DualConfirmed": 18,
+      "C1_Flagship_OptionB_AND_Pareto": 12,
+      "C1_Pareto_DualConfirmed": 9,
+      "C1_4DJV_OpenFlap_Rescued": 4
+    },
+    "cohort_group_counts": {
+      "OptionB_only": 105,
+      "Pareto_only": 64,
+      "OptionB_AND_Pareto": 12,
+      "Rescue_Clash93": 4
+    },
+    "venn_membership": {
+      "OptionB_117": 117,
+      "Pareto_P3_76": 76,
+      "Pareto_P1_18": 18,
+      "Pareto_P2_49": 49,
+      "OptionB_AND_ParetoP3": 12,
+      "4DJV_Strict_Rescued": 4,
+      "Dual_State_Confirmed": 31
+    }
+  },
+  "scaffold_diversity": {
+    "optionC_185_unique_scaffolds": 146,
+    "optionC_185_ratio": 0.789,
+    "tier_C1_43_unique_scaffolds": 40,
+    "tier_C1_43_ratio": 0.93,
+    "tier_C2_142_unique_scaffolds": 114,
+    "tier_C2_142_ratio": 0.803,
+    "scaffolds_shared_C1_C2": 8
+  },
+  "data_integrity": {
+    "original_tier1_shape_untouched": [
+      4367,
+      135
+    ],
+    "tier1_5hu1_master_shape_untouched": [
+      4367,
+      160
+    ],
+    "final_optionC_columns": 230,
+    "per_isomer_rows_5HU1_4DJV": 236,
+    "duplicate_chembl_id": 0,
+    "key_column_nulls": {},
+    "per_compound_5HU1_sdf_files": 185,
+    "per_compound_4DJV_sdf_files": 185,
+    "per_compound_2d_png_files": 185
+  },
+  "warnings_and_stereoisomer_profile": {
+    "optionC_defined_stereo": 146,
+    "optionC_unassigned_stereo": 39,
+    "optionC_chiral_resolution_flag": 18,
+    "tierC1_chiral_resolution_flag": 10,
+    "tierC2_chiral_resolution_flag": 8,
+    "optionC_hERG_lt_0_5": 87,
+    "optionC_hERG_0_5_to_0_7": 71,
+    "optionC_hERG_ge_0_7": 27,
+    "optionC_DILI_warn_ge_0_5": 175
+  },
+  "representative_4_ids": [
+    "CHEMBL6193479",
+    "CHEMBL4209360",
+    "CHEMBL5925403",
+    "CHEMBL3965121"
+  ]
+}

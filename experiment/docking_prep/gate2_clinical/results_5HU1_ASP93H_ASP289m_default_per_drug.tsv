@@ -1,0 +1,7 @@
+drug_name	chembl_id	clinical_phase	reported_potency	smiles	compound_id	n_isomers	winning_isomer_id	winning_instance_id	CNN_VS	CNNaffinity	CNNscore	Vina_neg	minimizedAffinity	ASP93_dist_A	ASP289_dist_A	isomer_CNN_VS_spread
+Verubecestat	CHEMBL3301601	Phase 3	Ki 2.2 nM (Scott et al., 2016)	CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O	Verubecestat	1	Verubecestat__iso1	Verubecestat__iso1__c2	5.5995	6.9427	0.8065	9.613	-9.613	2.8	5.57	0.0
+Lanabecestat	CHEMBL3989948	Phase 3	Ki 0.4 nM	CC#Cc1cncc(-c2ccc3c(c2)[C@@]2(N=C(C)C(N)=N2)[C@]2(CC[C@H](OC)CC2)C3)c1	Lanabecestat	1	Lanabecestat__iso1	Lanabecestat__iso1__c1	5.2016	7.1042	0.7322	10.009	-10.009	2.8	4.5	0.0
+Atabecestat	CHEMBL3916243	Phase 2/3	IC50 ~10 nM	O=C(C1=NC=C(C#N)C=C1)NC2=CC=C(F)C([C@@]3(C)N=C(N)SC=C3)=C2	Atabecestat	1	Atabecestat__iso1	Atabecestat__iso1__c2	6.8147	7.3287	0.9299	8.502	-8.502	2.94	3.12	0.0
+Elenbecestat	CHEMBL4204869	Phase 3	IC50 ~7 nM	C[C@H]1OC[C@@]2(N=C(N)SC[C@H]12)C1=CC(NC(=O)C2=NC=C(N=C2)C(F)F)=CC=C1F	Elenbecestat	1	Elenbecestat__iso1	Elenbecestat__iso1__c1	2.2612	6.4688	0.3495	9.157	-9.157	3.26	2.83	0.0
+Umibecestat	CHEMBL3670375	Phase 2/3	IC50 ~11 nM	C[C@]1(CO[C@](C)(C(=N1)N)C(F)(F)F)c2nc(NC(=O)c3ncc(cc3Cl)C(F)(F)F)ccc2F	Umibecestat	1	Umibecestat__iso1	Umibecestat__iso1__c1	5.625	7.7152	0.7291	9.339	-9.339	3.63	2.79	0.0
+LY2811376	CHEMBL2333941	Phase 1	IC50 ~240 nM (4YBI)	C[C@]1(CCSC(=N1)N)c2cc(c(F)cc2F)c3cncnc3	LY2811376	1	LY2811376__iso1	LY2811376__iso1__c2	7.0453	7.1995	0.9786	9.315	-9.315	2.84	3.09	0.0

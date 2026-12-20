@@ -1,0 +1,58 @@
+{
+  "receptor": "/exp/docking_prep/receptors/4DJV_aligned_ASP93H_ASP289m.pdb",
+  "autobox_ligand": "/exp/docking_prep/native_ligands/4DJV_0KM_aligned_native.sdf",
+  "ligand_sdf": "/exp/docking_prep/gate3_controls/validation_lockbox_120_pH5.sdf",
+  "out_sdf": "/exp/docking_prep/gate3_results/val_lockbox_4DJV_ASP93H_default.sdf",
+  "cnn": "default",
+  "autobox_add": 4.0,
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "cnn_scoring": "rescore",
+  "seed": 20261213,
+  "n_instances": 337,
+  "workers": 6,
+  "cpu_per_worker": 4,
+  "wall_seconds": 771.1,
+  "sec_per_instance": 2.288,
+  "instances_per_min": 26.22,
+  "gpu_stats": {
+    "vram_samples_count": 1375,
+    "peak_vram_mib": 2110,
+    "mean_vram_mib": 1873.6,
+    "peak_gpu_util_pct": 99,
+    "mean_gpu_util_pct": 15.1
+  },
+  "shards": [
+    {
+      "worker": 0,
+      "n_instances": 57,
+      "seconds": 747.02
+    },
+    {
+      "worker": 1,
+      "n_instances": 56,
+      "seconds": 747.02
+    },
+    {
+      "worker": 2,
+      "n_instances": 56,
+      "seconds": 747.02
+    },
+    {
+      "worker": 3,
+      "n_instances": 56,
+      "seconds": 771.07
+    },
+    {
+      "worker": 4,
+      "n_instances": 56,
+      "seconds": 771.07
+    },
+    {
+      "worker": 5,
+      "n_instances": 56,
+      "seconds": 771.07
+    }
+  ],
+  "wall_seconds_incl_docker": 780.58
+}

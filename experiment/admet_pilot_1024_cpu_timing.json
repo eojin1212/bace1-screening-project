@@ -1,0 +1,38 @@
+{
+  "tag": "cpu",
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "gpu_name": null,
+  "device_used": "cpu",
+  "admet_ai": "2.0.1",
+  "chemprop": "2.3.1",
+  "rdkit": "2026.09.2",
+  "num_workers": 0,
+  "batch_size": 64,
+  "include_drugbank": true,
+  "n_valid": 1024,
+  "n_columns": 104,
+  "peak_vram_mb": null,
+  "timing_seconds": {
+    "model_load": 0.127,
+    "smiles_to_mol": 0.245,
+    "physchem_rdkit": 5.612,
+    "dataloader_build": 0.001,
+    "ensemble_inference": 11.186,
+    "drugbank_percentiles": 1.579,
+    "core_without_drugbank": 17.043,
+    "total_predict": 18.622
+  },
+  "throughput_mol_per_sec": {
+    "total_predict": 54.99,
+    "core_without_drugbank": 60.08,
+    "ensemble_inference_only": 91.55
+  },
+  "extrapolated_419865_hours": {
+    "total_predict": 2.12,
+    "core_without_drugbank": 1.94,
+    "ensemble_inference_only": 1.27
+  },
+  "output_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_pilot_1024_cpu.tsv"
+}

@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-12-14T12:12:27.553062+00:00",
+  "option": "Option 1 (Balanced Production + Pilot Integration, Track D excluded)",
+  "adjustments_from_pilot": {
+    "mol2mol_learning_rate": "0.0001 -> 0.00005",
+    "diversity_filter_bucket_size": "10/15 -> 20",
+    "trackB_batch_size": "1 (180 mols/step, VRAM safe <=6.1 GB)",
+    "trackC_tl_epochs": "6 -> 15",
+    "trackC_rl_curriculum": "2-Stage Manual CL: Stage 1 (100 steps, arithmetic_mean) -> Stage 2 (150 steps, geometric_mean, use_checkpoint=true)"
+  },
+  "seeds": {
+    "prod_trackA1_m2m_scaffold": 20261221,
+    "prod_trackA2_m2m_scafgen": 20261222,
+    "prod_trackB1_m2m_mmp": 20261223,
+    "prod_trackB2_m2m_medsim": 20261224,
+    "prod_trackC_tl": 20261225,
+    "prod_trackC_rl_stage1": 20261226,
+    "prod_trackC_rl_stage2": 20261227
+  },
+  "exact_original_thresholds": {
+    "bace_youden_exact": {
+      "gcn": 0.24384154454834556,
+      "gat": 0.3246713823524972,
+      "attentivefp": 0.3489111322869449
+    },
+    "admet_mandatory": {
+      "BBB_Martins_min_exact": 0.7518613934516907,
+      "AMES_max_exclusive_exact": 0.48056650161743164,
+      "PAINS_alert_eq": 0,
+      "NIH_alert_eq": 0,
+      "Solubility_AqSolDB_min": -5.0,
+      "molecular_weight_max": 500.0,
+      "tpsa_max": 90.0,
+      "hydrogen_bond_donors_max": 3,
+      "logP_max": 5.0
+    },
+    "admet_tier1": {
+      "hERG_max_exclusive_exact": 0.7394779920578003,
+      "BRENK_alert_eq": 0,
+      "QED_min": 0.5,
+      "Caco2_Wang_min_log10_cm_per_s": -5.15
+    }
+  },
+  "gnina_docking_executed": false,
+  "original_data_modified": false
+}

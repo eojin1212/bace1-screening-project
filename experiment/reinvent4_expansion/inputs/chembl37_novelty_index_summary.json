@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-14T11:31:32.093394+00:00",
+  "runtime_seconds": 863.29,
+  "chembl37_index_seconds": 815.49,
+  "chembl37_rows_valid": 2897804,
+  "chembl37_rows_invalid": 15,
+  "chembl37_unique_can_digests": 2897639,
+  "chembl37_unique_parent_digests": 2778258,
+  "chembl37_unique_ik14": 2641372,
+  "chembl_ro5_unique_scaffolds": 781759,
+  "bace_bench_unique_parent": 1512,
+  "bace_extval_unique_parent": 5880,
+  "drugbank_unique_parent": 2682,
+  "optionC185_unique_parent": 185,
+  "optionC185_unique_scaffolds": 146,
+  "seed_counts": {
+    "seeds_tierC1_43": 43,
+    "seeds_optionC_185": 180,
+    "trackC_tl_train": 153,
+    "trackC_tl_val": 27
+  },
+  "index_file_mb": 139.29
+}

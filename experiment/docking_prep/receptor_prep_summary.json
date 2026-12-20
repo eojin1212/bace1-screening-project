@@ -1,0 +1,178 @@
+{
+  "structural_alignment_4DJV_onto_5HU1": {
+    "common_ca_residues": 387,
+    "core_ca_residues_excl_flap_128_138": 376,
+    "flap_ca_residues_128_138_mature_67_77": 11,
+    "pre_alignment_ca_rmsd_A": 0.41,
+    "post_alignment_overall_ca_rmsd_A": 0.243,
+    "post_alignment_core_ca_rmsd_A": 0.154,
+    "post_alignment_flap_ca_rmsd_A": 1.129,
+    "tyr132_mature_tyr71_ca_shift_A": 1.424,
+    "tyr132_mature_tyr71_oh_shift_A": 7.642,
+    "asp93_mature_asp32_cg_shift_A": 0.19,
+    "asp289_mature_asp228_cg_shift_A": 0.131
+  },
+  "native_ligands": {
+    "5HU1_66F": {
+      "sdf": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\native_ligands\\5HU1_66F_native.sdf",
+      "n_heavy_atoms": 28,
+      "canonical_smiles": "CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O",
+      "center": [
+        24.886,
+        10.422,
+        21.858
+      ],
+      "span": [
+        11.129,
+        4.37,
+        6.46
+      ]
+    },
+    "4DJV_0KM_aligned": {
+      "sdf": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\native_ligands\\4DJV_0KM_aligned_native.sdf",
+      "n_heavy_atoms": 28,
+      "canonical_smiles": "COc1cccc(-c2cccc([C@@]3(c4ccccc4)N=C(N)N(C)C3=O)c2)c1",
+      "center": [
+        24.553,
+        10.391,
+        21.358
+      ],
+      "span": [
+        11.932,
+        4.303,
+        6.799
+      ]
+    }
+  },
+  "obabel_pH5_default_asp_check": {
+    "5HU1_obabel_pH5_raw": {
+      "ASP93_mature_32": {
+        "total_atoms": 12,
+        "carboxyl_protonated": false,
+        "carboxyl_hydrogens": []
+      },
+      "ASP289_mature_228": {
+        "total_atoms": 12,
+        "carboxyl_protonated": false,
+        "carboxyl_hydrogens": []
+      }
+    },
+    "4DJV_obabel_pH5_raw": {
+      "ASP93_mature_32": {
+        "total_atoms": 12,
+        "carboxyl_protonated": false,
+        "carboxyl_hydrogens": []
+      },
+      "ASP289_mature_228": {
+        "total_atoms": 12,
+        "carboxyl_protonated": false,
+        "carboxyl_hydrogens": []
+      }
+    }
+  },
+  "explicit_asp_protonation_receptors": {
+    "5HU1_ASP93H_ASP289m": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\receptors\\5HU1_ASP93H_ASP289m.pdb",
+      "verification": {
+        "ASP93_mature_32": {
+          "total_atoms": 13,
+          "carboxyl_protonated": true,
+          "carboxyl_hydrogens": [
+            {
+              "h_atom": "HD2",
+              "bonded_to": "OD1",
+              "dist_A": 0.936,
+              "cg_od_h_deg": 120.0
+            }
+          ]
+        },
+        "ASP289_mature_228": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        }
+      }
+    },
+    "5HU1_ASP93m_ASP289H": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\receptors\\5HU1_ASP93m_ASP289H.pdb",
+      "verification": {
+        "ASP93_mature_32": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        },
+        "ASP289_mature_228": {
+          "total_atoms": 13,
+          "carboxyl_protonated": true,
+          "carboxyl_hydrogens": [
+            {
+              "h_atom": "HD2",
+              "bonded_to": "OD2",
+              "dist_A": 0.937,
+              "cg_od_h_deg": 120.0
+            }
+          ]
+        }
+      }
+    },
+    "5HU1_ASP93m_ASP289m": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\receptors\\5HU1_ASP93m_ASP289m.pdb",
+      "verification": {
+        "ASP93_mature_32": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        },
+        "ASP289_mature_228": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        }
+      }
+    },
+    "4DJV_aligned_ASP93H_ASP289m": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\receptors\\4DJV_aligned_ASP93H_ASP289m.pdb",
+      "verification": {
+        "ASP93_mature_32": {
+          "total_atoms": 13,
+          "carboxyl_protonated": true,
+          "carboxyl_hydrogens": [
+            {
+              "h_atom": "HD2",
+              "bonded_to": "OD1",
+              "dist_A": 0.937,
+              "cg_od_h_deg": 120.0
+            }
+          ]
+        },
+        "ASP289_mature_228": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        }
+      }
+    },
+    "4DJV_aligned_ASP93m_ASP289H": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\receptors\\4DJV_aligned_ASP93m_ASP289H.pdb",
+      "verification": {
+        "ASP93_mature_32": {
+          "total_atoms": 12,
+          "carboxyl_protonated": false,
+          "carboxyl_hydrogens": []
+        },
+        "ASP289_mature_228": {
+          "total_atoms": 13,
+          "carboxyl_protonated": true,
+          "carboxyl_hydrogens": [
+            {
+              "h_atom": "HD2",
+              "bonded_to": "OD2",
+              "dist_A": 0.937,
+              "cg_od_h_deg": 120.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

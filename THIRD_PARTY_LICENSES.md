@@ -1,0 +1,19 @@
+# Third-Party Data, Models, and Software Licenses
+
+All original scripts in this repository are licensed under the MIT License (`LICENSE`).
+External databases, pre-trained models, and third-party tools used in this study are governed by their original licenses below.
+
+| Asset / Tool | Version / Release | Source (DOI / URL) | License | Redistribution Policy in This Repository |
+|---|---|---|---|---|
+| **ChEMBL 37** | Release 37 (`CHEMBL4822`, `CHEMBL240`) | EMBL-EBI (`https://www.ebi.ac.uk/chembl/`) | **CC BY-SA 3.0** | Raw ChEMBL 37 dump is NOT committed; derived candidate IDs/SMILES/statistics are attributed to ChEMBL 37 under CC BY-SA 3.0. Optional large derived tables are staged for GitHub Release. |
+| **MoleculeNet BACE** | `moleculenet_bace.csv` (`1,513` cpds) | Wu et al., *Chem. Sci.* 2018; Subramanian et al., *J. Chem. Inf. Model.* 2016 | **MIT / Public Academic** | Included under `models/bace/moleculenet_bace.csv` (`3.90 MB`) with attribution. |
+| **DGL-LifeSci & BACE1 GNN** | `dgllife 0.3.2`, `dgl 2.2.1` | `https://github.com/awslabs/dgl-lifesci` + course pre-trained checkpoints (`GCN/GAT/AttentiveFP`) | **Apache-2.0** (library) | Checkpoints (`models/bace/*.pth`, `0.40 MB`) included for reproducibility; original training split provenance limitation explicitly noted. |
+| **ADMET-AI & Chemprop** | `admet_ai 2.0.1`, `chemprop 2.3.1` | Swanson et al., *Bioinformatics* 2024 (`https://github.com/swansonk14/admet_ai`) | **MIT License** | Installed via lockfile (`requirements_admet_gpu_env.txt`); not vendored. |
+| **DrugBank Approved Reference** | `2,845` approved / `388` CNS drugs (bundled inside `admet_ai`) | DrugBank (`https://go.drugbank.com/`) | **CC BY-NC 4.0 (Non-Commercial Academic)** | **Raw `drugbank_approved.csv` is STRICTLY NOT redistributed.** Only aggregate cohort descriptive statistics, empirical percentiles, and summary distribution figures are included. `chembl37_novelty_index.pkl.gz` (which contains DrugBank-derived hashes) is also excluded from both Git and public Release; rebuild locally via `build_novelty_index.py`. |
+| **B3DB (BBB External Validation)** | `b3db_classification.tsv` (`7,807` raw / `5,991` curated) | Meng et al., *Sci. Data* 2021, 8:289 (`10.1038/s41597-021-01069-5`) | **CC BY 4.0** | Raw file excluded; curated summary JSON & scripts included (`scripts/fetch_external_assets.py` provides official URL). |
+| **FDA DILIst (DILI External Validation)** | `739` curated parents | Thakkar et al., *Drug Discov. Today* 2020 | **Public Domain (U.S. FDA)** | Raw file excluded; curated summary JSON & scripts included. |
+| **OECD QSAR Toolbox Ames** | `2,335` curated parents (ISSSTY, MHLW, EFSAP, OASIS) | Lui et al., *Chem. Res. Toxicol.* 2023 | **Public Regulatory / Academic** | Raw CSVs (`>55 MB`) excluded; curated summary JSON & scripts included. |
+| **RCSB PDB Receptors (`5HU1`, `4DJV`)** | `5HU1` (1.50 Å), `4DJV` (1.80 Å) | RCSB PDB (`https://www.rcsb.org/structure/5HU1`, `4DJV`) | **CC0 1.0 Public Domain** | Prepared protonated receptors included in `experiment/docking_prep/receptors/`. |
+| **GNINA Molecular Docking** | `gnina/gnina:v1.3.3` | McNutt et al., *J. Cheminform.* 2021 (`sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2`) | **Apache-2.0 / GPLv2** | Pulled via pinned Docker digest (`scripts/fetch_external_assets.py`). |
+| **REINVENT4 & Official Priors** | `reinvent 4.8.24`; Zenodo `10.5281/zenodo.15641297` | Loeffler et al., *J. Cheminform.* 2024 (`https://github.com/MolecularAI/REINVENT4`) | **Apache-2.0** (code) / **CC BY 4.0** (Zenodo priors) | 5 prior files (`344 MB`) are NOT committed; download directly from official Zenodo DOI with automated MD5/SHA-256 check via `scripts/fetch_external_assets.py`. |
+| **RDKit & Ertl SA Score** | `2026.09.2` / `2026.09.3` | `https://www.rdkit.org/` | **BSD-3-Clause** | Installed via lockfiles. |

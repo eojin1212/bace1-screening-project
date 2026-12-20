@@ -1,0 +1,79 @@
+{
+  "cns_like_external_pool_counts": {
+    "total": 2056,
+    "active_pic50_ge_7": 1073,
+    "inactive_pic50_le_6": 983,
+    "selection_pool_half": {
+      "n": 1028,
+      "pos": 537,
+      "neg": 491
+    },
+    "validation_pool_half": {
+      "n": 1028,
+      "pos": 536,
+      "neg": 492
+    }
+  },
+  "scaffold_overlap_selection_vs_validation": 0,
+  "tier1_overlap": 0,
+  "gate2_clinical": {
+    "n_compounds": 6,
+    "n_stereoisomers": 6,
+    "n_docking_instances": 10,
+    "embed_failed": 0,
+    "sdf": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate2_clinical\\clinical_controls_pH5.sdf",
+    "manifest_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate2_clinical\\clinical_controls_instances.tsv"
+  },
+  "gate3_selection_set": {
+    "n_compounds": 120,
+    "n_stereoisomers": 206,
+    "n_docking_instances": 368,
+    "embed_failed": 2,
+    "sdf": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate3_controls\\selection_set_120_pH5.sdf",
+    "manifest_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate3_controls\\selection_set_120_instances.tsv",
+    "property_balance": {
+      "active": {
+        "n": 60,
+        "unique_scaffolds": 60,
+        "mw_mean": 412.5,
+        "logp_mean": 3.76,
+        "tpsa_mean": 73.3,
+        "pic50_median": 7.72
+      },
+      "inactive": {
+        "n": 60,
+        "unique_scaffolds": 60,
+        "mw_mean": 412.2,
+        "logp_mean": 3.78,
+        "tpsa_mean": 73.3,
+        "pic50_median": 5.44
+      }
+    }
+  },
+  "gate3_validation_lockbox": {
+    "n_compounds": 120,
+    "n_stereoisomers": 201,
+    "n_docking_instances": 337,
+    "embed_failed": 3,
+    "sdf": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate3_controls\\validation_lockbox_120_pH5.sdf",
+    "manifest_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\docking_prep\\gate3_controls\\validation_lockbox_120_instances.tsv",
+    "property_balance": {
+      "active": {
+        "n": 60,
+        "unique_scaffolds": 60,
+        "mw_mean": 422.9,
+        "logp_mean": 3.88,
+        "tpsa_mean": 75.0,
+        "pic50_median": 7.73
+      },
+      "inactive": {
+        "n": 60,
+        "unique_scaffolds": 60,
+        "mw_mean": 420.1,
+        "logp_mean": 3.87,
+        "tpsa_mean": 74.4,
+        "pic50_median": 5.55
+      }
+    }
+  }
+}

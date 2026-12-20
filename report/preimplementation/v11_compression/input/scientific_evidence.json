@@ -1,0 +1,2551 @@
+{
+  "scope": "original raw rows only; do not copy long values/internal keys into narrative",
+  "hERG_molecule": [
+    {
+      "stage": "OptionC_Total",
+      "metric_type": "continuous",
+      "metric": "hERG",
+      "label": "hERG",
+      "denovo_n": "462",
+      "chembl_n": "185",
+      "denovo_val": "0.5709",
+      "chembl_val": "0.5379",
+      "diff": "0.033",
+      "effect_metric": "Cliffs_delta",
+      "effect_size": "0.105",
+      "magnitude": "negligible",
+      "p_value": "0.03676599096154701",
+      "odds_ratio": "",
+      "q_fdr_global_69": "0.10147413505386974",
+      "q_fdr_within_stage_23": "0.06504752247042932",
+      "p_bonf_within_23": "0.8456177921155812",
+      "survives_fdr_within_005": "0",
+      "survives_fdr_global_005": "0",
+      "rl_evaluation_axis": "In-Loop_2D_RL_Reward_Circular",
+      "audit_interpretation_note": "RAW_ONLY_LOST_UNDER_BH_FDR (report as non-significant trend only)"
+    },
+    {
+      "stage": "Tier_C1_Core",
+      "metric_type": "continuous",
+      "metric": "hERG",
+      "label": "hERG",
+      "denovo_n": "103",
+      "chembl_n": "43",
+      "denovo_val": "0.4994",
+      "chembl_val": "0.5937",
+      "diff": "-0.0943",
+      "effect_metric": "Cliffs_delta",
+      "effect_size": "-0.0969",
+      "magnitude": "negligible",
+      "p_value": "0.3582312903420305",
+      "odds_ratio": "",
+      "q_fdr_global_69": "0.5885228341333357",
+      "q_fdr_within_stage_23": "0.9154799642074113",
+      "p_bonf_within_23": "1.0",
+      "survives_fdr_within_005": "0",
+      "survives_fdr_global_005": "0",
+      "rl_evaluation_axis": "In-Loop_2D_RL_Reward_Circular",
+      "audit_interpretation_note": "NOT_SIGNIFICANT"
+    },
+    {
+      "stage": "Tier_C2_Expansion",
+      "metric_type": "continuous",
+      "metric": "hERG",
+      "label": "hERG",
+      "denovo_n": "359",
+      "chembl_n": "142",
+      "denovo_val": "0.582",
+      "chembl_val": "0.5296",
+      "diff": "0.0523",
+      "effect_metric": "Cliffs_delta",
+      "effect_size": "0.1618",
+      "magnitude": "small",
+      "p_value": "0.004747779189925368",
+      "odds_ratio": "",
+      "q_fdr_global_69": "0.02047479775655315",
+      "q_fdr_within_stage_23": "0.010919892136828346",
+      "p_bonf_within_23": "0.10919892136828346",
+      "survives_fdr_within_005": "1",
+      "survives_fdr_global_005": "1",
+      "rl_evaluation_axis": "In-Loop_2D_RL_Reward_Circular",
+      "audit_interpretation_note": "SURVIVES_FDR_BUT_2D_INLOOP_RL_REWARD (do not cite as independent validation)"
+    }
+  ],
+  "hERG_scaffold": [
+    {
+      "stage": "OptionC_Total",
+      "cluster_agg": "scaffold_median",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "240",
+      "n2": "146",
+      "med1": "0.5695",
+      "med2": "0.5276",
+      "diff": "0.0419",
+      "cliffs_delta": "0.0703",
+      "magnitude": "negligible",
+      "p_value": "0.24666933221392284",
+      "q_fdr_within_11": "0.38762323633616447",
+      "survives_fdr_005": "0"
+    },
+    {
+      "stage": "OptionC_Total",
+      "cluster_agg": "scaffold_max",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "240",
+      "n2": "146",
+      "med1": "0.6052",
+      "med2": "0.5444",
+      "diff": "0.0608",
+      "cliffs_delta": "0.1365",
+      "magnitude": "negligible",
+      "p_value": "0.024468367803958117",
+      "q_fdr_within_11": "0.0420128719034698",
+      "survives_fdr_005": "1"
+    },
+    {
+      "stage": "Tier_C1_Core",
+      "cluster_agg": "scaffold_median",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "63",
+      "n2": "40",
+      "med1": "0.4928",
+      "med2": "0.5809",
+      "diff": "-0.0881",
+      "cliffs_delta": "-0.1127",
+      "magnitude": "negligible",
+      "p_value": "0.33832457847728425",
+      "q_fdr_within_11": "0.6915525207557468",
+      "survives_fdr_005": "0"
+    },
+    {
+      "stage": "Tier_C1_Core",
+      "cluster_agg": "scaffold_max",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "63",
+      "n2": "40",
+      "med1": "0.5022",
+      "med2": "0.5809",
+      "diff": "-0.0787",
+      "cliffs_delta": "-0.0254",
+      "magnitude": "negligible",
+      "p_value": "0.8312103874109283",
+      "q_fdr_within_11": "0.9111006636872698",
+      "survives_fdr_005": "0"
+    },
+    {
+      "stage": "Tier_C2_Expansion",
+      "cluster_agg": "scaffold_median",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "199",
+      "n2": "114",
+      "med1": "0.5843",
+      "med2": "0.5274",
+      "diff": "0.0568",
+      "cliffs_delta": "0.125",
+      "magnitude": "negligible",
+      "p_value": "0.06579804833815153",
+      "q_fdr_within_11": "0.14475570634393337",
+      "survives_fdr_005": "0"
+    },
+    {
+      "stage": "Tier_C2_Expansion",
+      "cluster_agg": "scaffold_max",
+      "metric": "hERG",
+      "rl_axis": "In-Loop_2D_RL_Reward_Circular",
+      "n1": "199",
+      "n2": "114",
+      "med1": "0.6215",
+      "med2": "0.5296",
+      "diff": "0.0919",
+      "cliffs_delta": "0.1731",
+      "magnitude": "small",
+      "p_value": "0.010860312497838425",
+      "q_fdr_within_11": "0.023892687495244536",
+      "survives_fdr_005": "1"
+    }
+  ],
+  "known_actives_excluded_all14_rows": [
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "max_2state_CNNaffinity",
+      "n1": "462",
+      "n2": "183",
+      "med1": "7.4187",
+      "med2": "7.1692",
+      "diff": "0.2495",
+      "cliffs_delta": "0.3524",
+      "magnitude": "medium",
+      "p_value": "2.9090156111204994e-12",
+      "q_fdr_within_7": "2.0363109277843495e-11"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "docking_CNNaffinity",
+      "n1": "462",
+      "n2": "183",
+      "med1": "7.4081",
+      "med2": "7.1692",
+      "diff": "0.2389",
+      "cliffs_delta": "0.3317",
+      "magnitude": "medium",
+      "p_value": "4.928533577737992e-11",
+      "q_fdr_within_7": "1.724986752208297e-10"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "dock4djv_CNNaffinity",
+      "n1": "462",
+      "n2": "183",
+      "med1": "6.6989",
+      "med2": "6.6375",
+      "diff": "0.0614",
+      "cliffs_delta": "0.136",
+      "magnitude": "negligible",
+      "p_value": "0.007048872092785969",
+      "q_fdr_within_7": "0.009868420929900357"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "LLE_CNN_5HU1",
+      "n1": "462",
+      "n2": "183",
+      "med1": "4.4897",
+      "med2": "4.2632",
+      "diff": "0.2265",
+      "cliffs_delta": "0.1173",
+      "magnitude": "negligible",
+      "p_value": "0.020075796587004927",
+      "q_fdr_within_7": "0.023159751053358494"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "gnn_mean_prob",
+      "n1": "462",
+      "n2": "183",
+      "med1": "0.5551",
+      "med2": "0.5254",
+      "diff": "0.0297",
+      "cliffs_delta": "0.1976",
+      "magnitude": "small",
+      "p_value": "9.018640287584904e-05",
+      "q_fdr_within_7": "0.00021043494004364775"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "hERG",
+      "n1": "462",
+      "n2": "183",
+      "med1": "0.5709",
+      "med2": "0.5317",
+      "diff": "0.0392",
+      "cliffs_delta": "0.1146",
+      "magnitude": "negligible",
+      "p_value": "0.023159751053358494",
+      "q_fdr_within_7": "0.023159751053358494"
+    },
+    {
+      "stage": "OptionC_Untested_462_vs_183",
+      "metric": "QED",
+      "n1": "462",
+      "n2": "183",
+      "med1": "0.7281",
+      "med2": "0.7002",
+      "diff": "0.0278",
+      "cliffs_delta": "0.1554",
+      "magnitude": "small",
+      "p_value": "0.0020809746691570993",
+      "q_fdr_within_7": "0.003641705671024924"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "max_2state_CNNaffinity",
+      "n1": "103",
+      "n2": "41",
+      "med1": "7.4281",
+      "med2": "7.2781",
+      "diff": "0.15",
+      "cliffs_delta": "0.2164",
+      "magnitude": "small",
+      "p_value": "0.043293533032334144",
+      "q_fdr_within_7": "0.303054731226339"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "docking_CNNaffinity",
+      "n1": "103",
+      "n2": "41",
+      "med1": "7.3516",
+      "med2": "7.2629",
+      "diff": "0.0887",
+      "cliffs_delta": "0.1345",
+      "magnitude": "negligible",
+      "p_value": "0.20947261797152528",
+      "q_fdr_within_7": "0.3665770814501692"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "dock4djv_CNNaffinity",
+      "n1": "103",
+      "n2": "41",
+      "med1": "7.0255",
+      "med2": "6.9916",
+      "diff": "0.0339",
+      "cliffs_delta": "0.0942",
+      "magnitude": "negligible",
+      "p_value": "0.3795450023897873",
+      "q_fdr_within_7": "0.5313630033457022"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "LLE_CNN_5HU1",
+      "n1": "103",
+      "n2": "41",
+      "med1": "4.6394",
+      "med2": "4.4404",
+      "diff": "0.199",
+      "cliffs_delta": "0.1575",
+      "magnitude": "small",
+      "p_value": "0.1416380064324524",
+      "q_fdr_within_7": "0.3665770814501692"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "gnn_mean_prob",
+      "n1": "103",
+      "n2": "41",
+      "med1": "0.5489",
+      "med2": "0.5534",
+      "diff": "-0.0046",
+      "cliffs_delta": "0.0571",
+      "magnitude": "negligible",
+      "p_value": "0.5952638690871261",
+      "q_fdr_within_7": "0.5952638690871261"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "hERG",
+      "n1": "103",
+      "n2": "41",
+      "med1": "0.4994",
+      "med2": "0.568",
+      "diff": "-0.0687",
+      "cliffs_delta": "-0.0609",
+      "magnitude": "negligible",
+      "p_value": "0.57095983726697",
+      "q_fdr_within_7": "0.5952638690871261"
+    },
+    {
+      "stage": "TierC1_Untested_103_vs_41",
+      "metric": "QED",
+      "n1": "103",
+      "n2": "41",
+      "med1": "0.7302",
+      "med2": "0.7103",
+      "diff": "0.02",
+      "cliffs_delta": "0.1423",
+      "magnitude": "negligible",
+      "p_value": "0.18415027549474017",
+      "q_fdr_within_7": "0.3665770814501692"
+    }
+  ],
+  "external_validation": {
+    "BBB_Martins": {
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.7518613934516907,
+        "safety_focused": 0.8439202308654785,
+        "safety_focused_rule": "CNS-conservative high-specificity threshold (Calibration Specificity >= 0.85, max Sensitivity)",
+        "spec_ge_0.80": 0.7471876740455627,
+        "sens_ge_0.85": 0.7122330665588379
+      },
+      "calibration": {
+        "roc_auc": 0.8830846046058215,
+        "pr_auc_ap": 0.8945961414407826,
+        "prevalence_baseline": 0.5897863818424566,
+        "brier_raw": 0.13416488233517432,
+        "ece_10bin_raw": 0.07140859783813139,
+        "mean_pred_prob": 0.661194979680588,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8124165554072096,
+            "balanced_accuracy": 0.7859754112439292,
+            "sensitivity": 0.9332201471420487,
+            "specificity": 0.6387306753458096,
+            "youden_j": 0.5719508224878584,
+            "ppv_precision": 0.78786430960344,
+            "npv": 0.8693244739756367,
+            "f1": 0.8544041450777202,
+            "mcc": 0.6130902586877792,
+            "predicted_positive_rate": 0.6985981308411215,
+            "tn_fp_fn_tp": [
+              785,
+              444,
+              118,
+              1649
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.7518613934516907,
+            "accuracy": 0.8154205607476636,
+            "balanced_accuracy": 0.8137914473051049,
+            "sensitivity": 0.822863610639502,
+            "specificity": 0.8047192839707079,
+            "youden_j": 0.6275828946102098,
+            "ppv_precision": 0.8583234946871311,
+            "npv": 0.7596006144393241,
+            "f1": 0.8402195897139555,
+            "mcc": 0.6227347758516589,
+            "predicted_positive_rate": 0.5654205607476636,
+            "tn_fp_fn_tp": [
+              989,
+              240,
+              313,
+              1454
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.8439202308654785,
+            "accuracy": 0.7750333778371161,
+            "balanced_accuracy": 0.7864893078650589,
+            "sensitivity": 0.722693831352575,
+            "specificity": 0.8502847843775427,
+            "youden_j": 0.5729786157301178,
+            "ppv_precision": 0.8740588637919233,
+            "npv": 0.6807817589576547,
+            "f1": 0.7912019826517968,
+            "mcc": 0.5638366890987936,
+            "predicted_positive_rate": 0.4876502002670227,
+            "tn_fp_fn_tp": [
+              1045,
+              184,
+              490,
+              1277
+            ]
+          },
+          "spec_ge_0.80": {
+            "threshold": 0.7471876740455627,
+            "accuracy": 0.815086782376502,
+            "balanced_accuracy": 0.8128891350926464,
+            "sensitivity": 0.8251273344651953,
+            "specificity": 0.8006509357200976,
+            "youden_j": 0.6257782701852928,
+            "ppv_precision": 0.8561362301820317,
+            "npv": 0.7610208816705336,
+            "f1": 0.8403458213256484,
+            "mcc": 0.6214527414756891,
+            "predicted_positive_rate": 0.5684245660881175,
+            "tn_fp_fn_tp": [
+              984,
+              245,
+              309,
+              1458
+            ]
+          },
+          "sens_ge_0.85": {
+            "threshold": 0.7122330665588379,
+            "accuracy": 0.8177570093457944,
+            "balanced_accuracy": 0.8106935624317625,
+            "sensitivity": 0.8500282965478212,
+            "specificity": 0.7713588283157038,
+            "youden_j": 0.621387124863525,
+            "ppv_precision": 0.8424004486819966,
+            "npv": 0.7815333882934872,
+            "f1": 0.8461971830985916,
+            "mcc": 0.6226591788958573,
+            "predicted_positive_rate": 0.5951268357810414,
+            "tn_fp_fn_tp": [
+              948,
+              281,
+              265,
+              1502
+            ]
+          }
+        }
+      },
+      "lockbox": {
+        "roc_auc": 0.8839539368986746,
+        "pr_auc_ap": 0.8870356149682801,
+        "prevalence_baseline": 0.5896494156928214,
+        "brier_raw": 0.1277337292765251,
+        "log_loss_raw": 0.42874658883443173,
+        "ece_10bin_raw": 0.06009585065209383,
+        "mean_pred_prob": 0.6486706973177704,
+        "brier_platt_calibrated": 0.12438178265726839,
+        "ece_10bin_platt_calibrated": 0.028717747967030968,
+        "strict_no_other_tdc_lockbox_n": 2788,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.899742487699117,
+        "subgroup_diagnostics": {
+          "B3DB_groups_AB_explicit_logBB": {
+            "n": 2995,
+            "pos": 1766,
+            "neg": 1229,
+            "roc_auc": 0.8839539368986746,
+            "pr_auc_ap": 0.8870356152228775
+          },
+          "B3DB_group_C_categorical": {
+            "n": 1474,
+            "pos": 738,
+            "neg": 736,
+            "roc_auc": 0.872521945328149,
+            "pr_auc_ap": 0.8225563887845195
+          }
+        },
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8313856427378965,
+            "balanced_accuracy": 0.8095172165310398,
+            "sensitivity": 0.9314835787089468,
+            "specificity": 0.6875508543531327,
+            "youden_j": 0.6190344330620796,
+            "ppv_precision": 0.8107442089699359,
+            "npv": 0.8747412008281573,
+            "f1": 0.8669301712779973,
+            "mcc": 0.6514131346746778,
+            "predicted_positive_rate": 0.6774624373956595,
+            "tn_fp_fn_tp": [
+              845,
+              384,
+              121,
+              1645
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.7518613934516907,
+            "accuracy": 0.8250417362270451,
+            "balanced_accuracy": 0.8225704865523351,
+            "sensitivity": 0.8363533408833522,
+            "specificity": 0.8087876322213181,
+            "youden_j": 0.6451409731046702,
+            "ppv_precision": 0.8627336448598131,
+            "npv": 0.774746687451286,
+            "f1": 0.8493387004025302,
+            "mcc": 0.6412992140352824,
+            "predicted_positive_rate": 0.5716193656093489,
+            "tn_fp_fn_tp": [
+              994,
+              235,
+              289,
+              1477
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.8439202308654785,
+            "accuracy": 0.7959933222036728,
+            "balanced_accuracy": 0.8054848061245459,
+            "sensitivity": 0.7525481313703284,
+            "specificity": 0.8584214808787632,
+            "youden_j": 0.6109696122490917,
+            "ppv_precision": 0.8842315369261478,
+            "npv": 0.7071045576407506,
+            "f1": 0.8130926888956868,
+            "mcc": 0.6010726947769547,
+            "predicted_positive_rate": 0.5018363939899833,
+            "tn_fp_fn_tp": [
+              1055,
+              174,
+              437,
+              1329
+            ]
+          },
+          "spec_ge_0.80": {
+            "threshold": 0.7471876740455627,
+            "accuracy": 0.8257095158597663,
+            "balanced_accuracy": 0.8228893197334701,
+            "sensitivity": 0.8386183465458663,
+            "specificity": 0.807160292921074,
+            "youden_j": 0.6457786394669403,
+            "ppv_precision": 0.8620488940628638,
+            "npv": 0.7768206734534064,
+            "f1": 0.8501722158438576,
+            "mcc": 0.6423148138627114,
+            "predicted_positive_rate": 0.5736227045075125,
+            "tn_fp_fn_tp": [
+              992,
+              237,
+              285,
+              1481
+            ]
+          },
+          "sens_ge_0.85": {
+            "threshold": 0.7122330665588379,
+            "accuracy": 0.8317195325542571,
+            "balanced_accuracy": 0.8251402727774517,
+            "sensitivity": 0.8618346545866364,
+            "specificity": 0.7884458909682669,
+            "youden_j": 0.6502805455549034,
+            "ppv_precision": 0.8540965207631874,
+            "npv": 0.798845836768343,
+            "f1": 0.8579481397970687,
+            "mcc": 0.6516100923646811,
+            "predicted_positive_rate": 0.594991652754591,
+            "tn_fp_fn_tp": [
+              969,
+              260,
+              244,
+              1522
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 1628,
+          "roc_auc_ci95": [
+            0.8634,
+            0.9027
+          ],
+          "pr_auc_ci95": [
+            0.8603,
+            0.9126
+          ],
+          "brier_ci95": [
+            0.1132,
+            0.1439
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.7873,
+                0.8307
+              ],
+              "sensitivity": [
+                0.9119,
+                0.9474
+              ],
+              "specificity": [
+                0.6422,
+                0.7285
+              ],
+              "youden_j": [
+                0.5747,
+                0.6615
+              ],
+              "mcc": [
+                0.609,
+                0.6893
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.7986,
+                0.843
+              ],
+              "sensitivity": [
+                0.8062,
+                0.8648
+              ],
+              "specificity": [
+                0.7741,
+                0.8387
+              ],
+              "youden_j": [
+                0.5972,
+                0.6861
+              ],
+              "mcc": [
+                0.5935,
+                0.6815
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.783,
+                0.8265
+              ],
+              "sensitivity": [
+                0.7165,
+                0.786
+              ],
+              "specificity": [
+                0.8264,
+                0.8853
+              ],
+              "youden_j": [
+                0.5661,
+                0.653
+              ],
+              "mcc": [
+                0.5582,
+                0.6401
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hERG": {
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.8782287836074829,
+        "safety_focused": 0.7394779920578003,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.788927435874939,
+        "sens_ge_0.90": 0.6573692560195923
+      },
+      "calibration": {
+        "roc_auc": 0.6790469637670543,
+        "pr_auc_ap": 0.8163667347698227,
+        "prevalence_baseline": 0.6856070087609512,
+        "brier_raw": 0.22602463563502498,
+        "ece_10bin_raw": 0.15847455261832333,
+        "mean_pred_prob": 0.8353529793729024,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.6936170212765957,
+            "balanced_accuracy": 0.5358017187452764,
+            "sensitivity": 0.9609346476816356,
+            "specificity": 0.1106687898089172,
+            "youden_j": 0.07160343749055276,
+            "ppv_precision": 0.7020538810349427,
+            "npv": 0.5650406504065041,
+            "f1": 0.8113440197287299,
+            "mcc": 0.13829275681009517,
+            "predicted_positive_rate": 0.9384230287859825,
+            "tn_fp_fn_tp": [
+              139,
+              1117,
+              107,
+              2632
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.8782287836074829,
+            "accuracy": 0.6367959949937422,
+            "balanced_accuracy": 0.6333870513902744,
+            "sensitivity": 0.642570281124498,
+            "specificity": 0.6242038216560509,
+            "youden_j": 0.2667741027805488,
+            "ppv_precision": 0.7885304659498208,
+            "npv": 0.4446965399886557,
+            "f1": 0.7081070207201771,
+            "mcc": 0.2494372170575811,
+            "predicted_positive_rate": 0.5586983729662077,
+            "tn_fp_fn_tp": [
+              784,
+              472,
+              979,
+              1760
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.7394779920578003,
+            "accuracy": 0.6878598247809762,
+            "balanced_accuracy": 0.5919545291763464,
+            "sensitivity": 0.8503103322380431,
+            "specificity": 0.3335987261146497,
+            "youden_j": 0.18390905835269278,
+            "ppv_precision": 0.7356285533796588,
+            "npv": 0.5054282267792521,
+            "f1": 0.7888230313293819,
+            "mcc": 0.21055290415607522,
+            "predicted_positive_rate": 0.7924906132665832,
+            "tn_fp_fn_tp": [
+              419,
+              837,
+              410,
+              2329
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.788927435874939,
+            "accuracy": 0.6755944931163955,
+            "balanced_accuracy": 0.6019772488913384,
+            "sensitivity": 0.8002920774005111,
+            "specificity": 0.4036624203821656,
+            "youden_j": 0.20395449778267682,
+            "ppv_precision": 0.745324719483169,
+            "npv": 0.4810246679316888,
+            "f1": 0.7718309859154929,
+            "mcc": 0.21486036310500328,
+            "predicted_positive_rate": 0.7361702127659574,
+            "tn_fp_fn_tp": [
+              507,
+              749,
+              547,
+              2192
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.6573692560195923,
+            "accuracy": 0.6916145181476846,
+            "balanced_accuracy": 0.5683967776142207,
+            "sensitivity": 0.9003285870755751,
+            "specificity": 0.23646496815286625,
+            "youden_j": 0.1367935552284414,
+            "ppv_precision": 0.72,
+            "npv": 0.5210526315789473,
+            "f1": 0.8001297858533419,
+            "mcc": 0.18158867385069985,
+            "predicted_positive_rate": 0.8573216520650814,
+            "tn_fp_fn_tp": [
+              297,
+              959,
+              273,
+              2466
+            ]
+          }
+        }
+      },
+      "lockbox": {
+        "roc_auc": 0.6451380312994099,
+        "pr_auc_ap": 0.790430193098738,
+        "prevalence_baseline": 0.685778668002003,
+        "brier_raw": 0.2350396096612082,
+        "log_loss_raw": 0.7393846529520973,
+        "ece_10bin_raw": 0.1738035619831571,
+        "mean_pred_prob": 0.8261391325831846,
+        "brier_platt_calibrated": 0.20623288484374638,
+        "ece_10bin_platt_calibrated": 0.034202760975322676,
+        "strict_no_other_tdc_lockbox_n": 3972,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.6441515062454077,
+        "subgroup_diagnostics": {
+          "clean_margin_le1uM_vs_gt10uM": {
+            "n": 2063,
+            "pos": 808,
+            "neg": 1255,
+            "roc_auc": 0.6681363654293717,
+            "pr_auc_ap": 0.59061808086011
+          }
+        },
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.6825237856785178,
+            "balanced_accuracy": 0.5330275829867823,
+            "sensitivity": 0.9353778751369113,
+            "specificity": 0.1306772908366534,
+            "youden_j": 0.06605516597356464,
+            "ppv_precision": 0.7013413632630714,
+            "npv": 0.4809384164222874,
+            "f1": 0.8016270337922403,
+            "mcc": 0.10972930830339349,
+            "predicted_positive_rate": 0.914621932899349,
+            "tn_fp_fn_tp": [
+              164,
+              1091,
+              177,
+              2562
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.8782287836074829,
+            "accuracy": 0.6176765147721582,
+            "balanced_accuracy": 0.6051170273269827,
+            "sensitivity": 0.6389193136181088,
+            "specificity": 0.5713147410358566,
+            "youden_j": 0.21023405465396539,
+            "ppv_precision": 0.7648601398601399,
+            "npv": 0.42028135990621335,
+            "f1": 0.696240302367217,
+            "mcc": 0.19728925003810172,
+            "predicted_positive_rate": 0.5728592889334001,
+            "tn_fp_fn_tp": [
+              717,
+              538,
+              989,
+              1750
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.7394779920578003,
+            "accuracy": 0.6652478718077116,
+            "balanced_accuracy": 0.572885238891095,
+            "sensitivity": 0.8214676889375685,
+            "specificity": 0.3243027888446215,
+            "youden_j": 0.14577047778219,
+            "ppv_precision": 0.7262750161394448,
+            "npv": 0.45424107142857145,
+            "f1": 0.7709439780709268,
+            "mcc": 0.1622156476181055,
+            "predicted_positive_rate": 0.7756634952428643,
+            "tn_fp_fn_tp": [
+              407,
+              848,
+              489,
+              2250
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.788927435874939,
+            "accuracy": 0.6622433650475713,
+            "balanced_accuracy": 0.5914170263087846,
+            "sensitivity": 0.7820372398685652,
+            "specificity": 0.400796812749004,
+            "youden_j": 0.18283405261756913,
+            "ppv_precision": 0.7401520387007602,
+            "npv": 0.4572727272727273,
+            "f1": 0.7605183738682763,
+            "mcc": 0.1899893945724547,
+            "predicted_positive_rate": 0.7245868803204807,
+            "tn_fp_fn_tp": [
+              503,
+              752,
+              597,
+              2142
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.6573692560195923,
+            "accuracy": 0.671256885327992,
+            "balanced_accuracy": 0.5558964579796913,
+            "sensitivity": 0.8663745892661555,
+            "specificity": 0.24541832669322708,
+            "youden_j": 0.11179291595938268,
+            "ppv_precision": 0.7147590361445784,
+            "npv": 0.456973293768546,
+            "f1": 0.7832975738570721,
+            "mcc": 0.13855850001168055,
+            "predicted_positive_rate": 0.8312468703054582,
+            "tn_fp_fn_tp": [
+              308,
+              947,
+              366,
+              2373
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 2053,
+          "roc_auc_ci95": [
+            0.6016,
+            0.6854
+          ],
+          "pr_auc_ci95": [
+            0.761,
+            0.8222
+          ],
+          "brier_ci95": [
+            0.2175,
+            0.2503
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.5043,
+                0.5627
+              ],
+              "sensitivity": [
+                0.8954,
+                0.9655
+              ],
+              "specificity": [
+                0.0903,
+                0.1807
+              ],
+              "youden_j": [
+                0.0086,
+                0.1254
+              ],
+              "mcc": [
+                0.0146,
+                0.2137
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.5759,
+                0.6345
+              ],
+              "sensitivity": [
+                0.5924,
+                0.685
+              ],
+              "specificity": [
+                0.524,
+                0.6168
+              ],
+              "youden_j": [
+                0.1518,
+                0.2691
+              ],
+              "mcc": [
+                0.1398,
+                0.2551
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.5387,
+                0.6067
+              ],
+              "sensitivity": [
+                0.7688,
+                0.8658
+              ],
+              "specificity": [
+                0.2802,
+                0.3731
+              ],
+              "youden_j": [
+                0.0773,
+                0.2135
+              ],
+              "mcc": [
+                0.0836,
+                0.2431
+              ]
+            }
+          }
+        }
+      }
+    },
+    "DILI": {
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.05947868898510933,
+        "safety_focused": 0.11820433288812637,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.1655806601047516,
+        "sens_ge_0.90": 0.08181622624397278
+      },
+      "calibration": {
+        "roc_auc": 0.5538663004247979,
+        "pr_auc_ap": 0.6702165055813685,
+        "prevalence_baseline": 0.6459459459459459,
+        "brier_raw": 0.35244514677914185,
+        "ece_10bin_raw": 0.3388663368571879,
+        "mean_pred_prob": 0.49398572290664317,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.5135135135135135,
+            "balanced_accuracy": 0.5251205723593855,
+            "sensitivity": 0.48535564853556484,
+            "specificity": 0.5648854961832062,
+            "youden_j": 0.05024114471877095,
+            "ppv_precision": 0.6705202312138728,
+            "npv": 0.3756345177664975,
+            "f1": 0.5631067961165048,
+            "mcc": 0.04815461995469729,
+            "predicted_positive_rate": 0.46756756756756757,
+            "tn_fp_fn_tp": [
+              74,
+              57,
+              123,
+              116
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.05947868898510933,
+            "accuracy": 0.6918918918918919,
+            "balanced_accuracy": 0.5821329330224536,
+            "sensitivity": 0.9581589958158996,
+            "specificity": 0.20610687022900764,
+            "youden_j": 0.16426586604490723,
+            "ppv_precision": 0.6876876876876877,
+            "npv": 0.7297297297297297,
+            "f1": 0.8006993006993007,
+            "mcc": 0.2618538400984423,
+            "predicted_positive_rate": 0.9,
+            "tn_fp_fn_tp": [
+              27,
+              104,
+              10,
+              229
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.11820433288812637,
+            "accuracy": 0.6459459459459459,
+            "balanced_accuracy": 0.5603660289373662,
+            "sensitivity": 0.8535564853556485,
+            "specificity": 0.26717557251908397,
+            "youden_j": 0.1207320578747324,
+            "ppv_precision": 0.68,
+            "npv": 0.5,
+            "f1": 0.7569573283858998,
+            "mcc": 0.14741699500889255,
+            "predicted_positive_rate": 0.8108108108108109,
+            "tn_fp_fn_tp": [
+              35,
+              96,
+              35,
+              204
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.1655806601047516,
+            "accuracy": 0.6405405405405405,
+            "balanced_accuracy": 0.5734293653582037,
+            "sensitivity": 0.803347280334728,
+            "specificity": 0.3435114503816794,
+            "youden_j": 0.14685873071640732,
+            "ppv_precision": 0.6906474820143885,
+            "npv": 0.4891304347826087,
+            "f1": 0.7427466150870407,
+            "mcc": 0.16248678922191462,
+            "predicted_positive_rate": 0.7513513513513513,
+            "tn_fp_fn_tp": [
+              45,
+              86,
+              47,
+              192
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.08181622624397278,
+            "accuracy": 0.6675675675675675,
+            "balanced_accuracy": 0.5702034558753074,
+            "sensitivity": 0.9037656903765691,
+            "specificity": 0.2366412213740458,
+            "youden_j": 0.14040691175061482,
+            "ppv_precision": 0.6835443037974683,
+            "npv": 0.5740740740740741,
+            "f1": 0.7783783783783784,
+            "mcc": 0.19018780414933606,
+            "predicted_positive_rate": 0.8540540540540541,
+            "tn_fp_fn_tp": [
+              31,
+              100,
+              23,
+              216
+            ]
+          }
+        }
+      },
+      "lockbox": {
+        "roc_auc": 0.5790374677002583,
+        "pr_auc_ap": 0.7008589864687602,
+        "prevalence_baseline": 0.6504065040650406,
+        "brier_raw": 0.3251755809568732,
+        "log_loss_raw": 1.0136673218369556,
+        "ece_10bin_raw": 0.2788611487236683,
+        "mean_pred_prob": 0.5138037574731327,
+        "brier_platt_calibrated": 0.21799209557555682,
+        "ece_10bin_platt_calibrated": 0.054738519894423195,
+        "strict_no_other_tdc_lockbox_n": 236,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.6345589893976991,
+        "subgroup_diagnostics": {},
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.5528455284552846,
+            "balanced_accuracy": 0.5522771317829458,
+            "sensitivity": 0.5541666666666667,
+            "specificity": 0.5503875968992248,
+            "youden_j": 0.10455426356589159,
+            "ppv_precision": 0.6963350785340314,
+            "npv": 0.398876404494382,
+            "f1": 0.617169373549884,
+            "mcc": 0.09977357611638535,
+            "predicted_positive_rate": 0.5176151761517616,
+            "tn_fp_fn_tp": [
+              71,
+              58,
+              107,
+              133
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.05947868898510933,
+            "accuracy": 0.6775067750677507,
+            "balanced_accuracy": 0.5602713178294574,
+            "sensitivity": 0.95,
+            "specificity": 0.17054263565891473,
+            "youden_j": 0.12054263565891477,
+            "ppv_precision": 0.6805970149253732,
+            "npv": 0.6470588235294118,
+            "f1": 0.7930434782608695,
+            "mcc": 0.1987372596076824,
+            "predicted_positive_rate": 0.907859078590786,
+            "tn_fp_fn_tp": [
+              22,
+              107,
+              12,
+              228
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.11820433288812637,
+            "accuracy": 0.6178861788617886,
+            "balanced_accuracy": 0.5251937984496124,
+            "sensitivity": 0.8333333333333334,
+            "specificity": 0.21705426356589147,
+            "youden_j": 0.050387596899224896,
+            "ppv_precision": 0.6644518272425249,
+            "npv": 0.4117647058823529,
+            "f1": 0.7393715341959335,
+            "mcc": 0.061970702337094424,
+            "predicted_positive_rate": 0.8157181571815718,
+            "tn_fp_fn_tp": [
+              28,
+              101,
+              40,
+              200
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.1655806601047516,
+            "accuracy": 0.5989159891598916,
+            "balanced_accuracy": 0.5285368217054264,
+            "sensitivity": 0.7625,
+            "specificity": 0.29457364341085274,
+            "youden_j": 0.05707364341085275,
+            "ppv_precision": 0.6678832116788321,
+            "npv": 0.4,
+            "f1": 0.7120622568093385,
+            "mcc": 0.06224421432503664,
+            "predicted_positive_rate": 0.7425474254742548,
+            "tn_fp_fn_tp": [
+              38,
+              91,
+              57,
+              183
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.08181622624397278,
+            "accuracy": 0.6449864498644986,
+            "balanced_accuracy": 0.5424418604651162,
+            "sensitivity": 0.8833333333333333,
+            "specificity": 0.20155038759689922,
+            "youden_j": 0.08488372093023244,
+            "ppv_precision": 0.6730158730158731,
+            "npv": 0.48148148148148145,
+            "f1": 0.7639639639639639,
+            "mcc": 0.11451772929818618,
+            "predicted_positive_rate": 0.8536585365853658,
+            "tn_fp_fn_tp": [
+              26,
+              103,
+              28,
+              212
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 280,
+          "roc_auc_ci95": [
+            0.518,
+            0.6441
+          ],
+          "pr_auc_ci95": [
+            0.6398,
+            0.7746
+          ],
+          "brier_ci95": [
+            0.2888,
+            0.3615
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.4947,
+                0.6081
+              ],
+              "sensitivity": [
+                0.4751,
+                0.6292
+              ],
+              "specificity": [
+                0.4407,
+                0.6542
+              ],
+              "youden_j": [
+                -0.0106,
+                0.2162
+              ],
+              "mcc": [
+                -0.0102,
+                0.2085
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.5272,
+                0.5963
+              ],
+              "sensitivity": [
+                0.9159,
+                0.9761
+              ],
+              "specificity": [
+                0.1052,
+                0.2381
+              ],
+              "youden_j": [
+                0.0545,
+                0.1927
+              ],
+              "mcc": [
+                0.0929,
+                0.298
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.4808,
+                0.5695
+              ],
+              "sensitivity": [
+                0.774,
+                0.8867
+              ],
+              "specificity": [
+                0.1457,
+                0.2908
+              ],
+              "youden_j": [
+                -0.0384,
+                0.139
+              ],
+              "mcc": [
+                -0.0472,
+                0.1684
+              ]
+            }
+          }
+        }
+      }
+    },
+    "AMES": {
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.6109269261360168,
+        "safety_focused": 0.48056650161743164,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.5612576603889465,
+        "sens_ge_0.90": 0.359337717294693
+      },
+      "calibration": {
+        "roc_auc": 0.9026713068024576,
+        "pr_auc_ap": 0.8229867076638545,
+        "prevalence_baseline": 0.3047945205479452,
+        "brier_raw": 0.1251040305854868,
+        "ece_10bin_raw": 0.11342440337228576,
+        "mean_pred_prob": 0.41821892392023097,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8253424657534246,
+            "balanced_accuracy": 0.8286378480101844,
+            "sensitivity": 0.8370786516853933,
+            "specificity": 0.8201970443349754,
+            "youden_j": 0.6572756960203687,
+            "ppv_precision": 0.6711711711711712,
+            "npv": 0.919889502762431,
+            "f1": 0.745,
+            "mcc": 0.6232895120648,
+            "predicted_positive_rate": 0.3801369863013699,
+            "tn_fp_fn_tp": [
+              666,
+              146,
+              58,
+              298
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.6109269261360168,
+            "accuracy": 0.8587328767123288,
+            "balanced_accuracy": 0.8360892787955941,
+            "sensitivity": 0.7780898876404494,
+            "specificity": 0.8940886699507389,
+            "youden_j": 0.6721785575911883,
+            "ppv_precision": 0.7630853994490359,
+            "npv": 0.901863354037267,
+            "f1": 0.7705146036161336,
+            "mcc": 0.6685538826381024,
+            "predicted_positive_rate": 0.3107876712328767,
+            "tn_fp_fn_tp": [
+              726,
+              86,
+              79,
+              277
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.48056650161743164,
+            "accuracy": 0.8167808219178082,
+            "balanced_accuracy": 0.8264238667183262,
+            "sensitivity": 0.851123595505618,
+            "specificity": 0.8017241379310345,
+            "youden_j": 0.6528477334366525,
+            "ppv_precision": 0.6530172413793104,
+            "npv": 0.9247159090909091,
+            "f1": 0.7390243902439024,
+            "mcc": 0.6141431248623559,
+            "predicted_positive_rate": 0.3972602739726027,
+            "tn_fp_fn_tp": [
+              651,
+              161,
+              53,
+              303
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.5612576603889465,
+            "accuracy": 0.8450342465753424,
+            "balanced_accuracy": 0.8325469087286212,
+            "sensitivity": 0.800561797752809,
+            "specificity": 0.8645320197044335,
+            "youden_j": 0.6650938174572425,
+            "ppv_precision": 0.7215189873417721,
+            "npv": 0.908150064683053,
+            "f1": 0.758988015978695,
+            "mcc": 0.6471390836179454,
+            "predicted_positive_rate": 0.3381849315068493,
+            "tn_fp_fn_tp": [
+              702,
+              110,
+              71,
+              285
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.359337717294693,
+            "accuracy": 0.7662671232876712,
+            "balanced_accuracy": 0.8042909724912825,
+            "sensitivity": 0.901685393258427,
+            "specificity": 0.7068965517241379,
+            "youden_j": 0.6085819449825649,
+            "ppv_precision": 0.5742397137745975,
+            "npv": 0.9425287356321839,
+            "f1": 0.7016393442622951,
+            "mcc": 0.5607993830645708,
+            "predicted_positive_rate": 0.4785958904109589,
+            "tn_fp_fn_tp": [
+              574,
+              238,
+              35,
+              321
+            ]
+          }
+        }
+      },
+      "lockbox": {
+        "roc_auc": 0.9174171157815986,
+        "pr_auc_ap": 0.8557749857016852,
+        "prevalence_baseline": 0.3050556983718937,
+        "brier_raw": 0.1187039763453035,
+        "log_loss_raw": 0.38193649755218234,
+        "ece_10bin_raw": 0.11432653232486584,
+        "mean_pred_prob": 0.41938223069675956,
+        "brier_platt_calibrated": 0.0977425719197958,
+        "ece_10bin_platt_calibrated": 0.03765836992270276,
+        "strict_no_other_tdc_lockbox_n": 1128,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.9159452492785828,
+        "subgroup_diagnostics": {},
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8209083119108826,
+            "balanced_accuracy": 0.8309601823244988,
+            "sensitivity": 0.8567415730337079,
+            "specificity": 0.8051787916152897,
+            "youden_j": 0.6619203646489975,
+            "ppv_precision": 0.6587473002159827,
+            "npv": 0.9275568181818182,
+            "f1": 0.7448107448107448,
+            "mcc": 0.622965998947841,
+            "predicted_positive_rate": 0.3967437874892888,
+            "tn_fp_fn_tp": [
+              653,
+              158,
+              51,
+              305
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.6109269261360168,
+            "accuracy": 0.8680377035132819,
+            "balanced_accuracy": 0.8514734202468862,
+            "sensitivity": 0.8089887640449438,
+            "specificity": 0.8939580764488286,
+            "youden_j": 0.7029468404937724,
+            "ppv_precision": 0.7700534759358288,
+            "npv": 0.914249684741488,
+            "f1": 0.7890410958904109,
+            "mcc": 0.6935623582187994,
+            "predicted_positive_rate": 0.32047986289631536,
+            "tn_fp_fn_tp": [
+              725,
+              86,
+              68,
+              288
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.48056650161743164,
+            "accuracy": 0.818337617823479,
+            "balanced_accuracy": 0.831474528602502,
+            "sensitivity": 0.8651685393258427,
+            "specificity": 0.7977805178791615,
+            "youden_j": 0.6629490572050041,
+            "ppv_precision": 0.652542372881356,
+            "npv": 0.9309352517985612,
+            "f1": 0.7439613526570048,
+            "mcc": 0.621945287932762,
+            "predicted_positive_rate": 0.40445586975149955,
+            "tn_fp_fn_tp": [
+              647,
+              164,
+              48,
+              308
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.5612576603889465,
+            "accuracy": 0.8551842330762639,
+            "balanced_accuracy": 0.849317322212832,
+            "sensitivity": 0.8342696629213483,
+            "specificity": 0.8643649815043156,
+            "youden_j": 0.6986346444256639,
+            "ppv_precision": 0.7297297297297297,
+            "npv": 0.9223684210526316,
+            "f1": 0.7785058977719528,
+            "mcc": 0.674965450747272,
+            "predicted_positive_rate": 0.34875749785775495,
+            "tn_fp_fn_tp": [
+              701,
+              110,
+              59,
+              297
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.359337717294693,
+            "accuracy": 0.779777206512425,
+            "balanced_accuracy": 0.8179144903642334,
+            "sensitivity": 0.9157303370786517,
+            "specificity": 0.720098643649815,
+            "youden_j": 0.6358289807284667,
+            "ppv_precision": 0.5895117540687161,
+            "npv": 0.9511400651465798,
+            "f1": 0.7172717271727173,
+            "mcc": 0.5863122846578032,
+            "predicted_positive_rate": 0.47386461011139674,
+            "tn_fp_fn_tp": [
+              584,
+              227,
+              30,
+              326
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 704,
+          "roc_auc_ci95": [
+            0.8931,
+            0.9387
+          ],
+          "pr_auc_ci95": [
+            0.7963,
+            0.901
+          ],
+          "brier_ci95": [
+            0.104,
+            0.134
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.8007,
+                0.8572
+              ],
+              "sensitivity": [
+                0.8086,
+                0.8991
+              ],
+              "specificity": [
+                0.766,
+                0.8425
+              ],
+              "youden_j": [
+                0.6014,
+                0.7144
+              ],
+              "mcc": [
+                0.5577,
+                0.6763
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.8247,
+                0.8769
+              ],
+              "sensitivity": [
+                0.7555,
+                0.8567
+              ],
+              "specificity": [
+                0.8662,
+                0.919
+              ],
+              "youden_j": [
+                0.6494,
+                0.7539
+              ],
+              "mcc": [
+                0.639,
+                0.7416
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.8017,
+                0.8562
+              ],
+              "sensitivity": [
+                0.8209,
+                0.9049
+              ],
+              "specificity": [
+                0.7591,
+                0.8357
+              ],
+              "youden_j": [
+                0.6033,
+                0.7123
+              ],
+              "mcc": [
+                0.5603,
+                0.6723
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "representatives_fixed8": [
+    {
+      "candidate_id": "CHEMBL6193479",
+      "source_cohort": "ChEMBL37_VS",
+      "primary_track": "ChEMBL37_VS",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+      "dual_state_confirmed": 1,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "CHEMBL6193479",
+        "source_cohort": "ChEMBL37_VS",
+        "primary_track": "ChEMBL37_VS",
+        "canonical_smiles": "Cc1cccc(-c2nn3c(c2-c2ccnc4c2CN(C(N)=O)CC4)CCC3)n1",
+        "murcko_scaffold_nonisomeric": "c1ccc(-c2nn3c(c2-c2ccnc4c2CNCC4)CCC3)nc1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+        "dual_state_confirmed": "1",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "ChEMBL_baseline_non_RL",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.7241377208754961",
+        "gat_sigmoid_score": "0.6906709039363245",
+        "attentivefp_sigmoid_score": "0.6997902209198679",
+        "gnn_mean_prob": "0.7048662819105628",
+        "nn_tan_moleculenet_bace1513": "0.1828",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.1932",
+        "ad_tier_any_bace1_exp7393": "Low_AD_lt0.25",
+        "BBB_Martins": "0.9129052",
+        "BBB_Martins_platt_prob": "0.8259411072257692",
+        "AMES": "0.37037504",
+        "AMES_platt_prob": "0.1841471812433015",
+        "hERG": "0.46022898",
+        "hERG_platt_prob": "0.4270514135543371",
+        "DILI": "0.8427714",
+        "ClinTox": "0.22143364",
+        "HIA_Hou": "0.9998924",
+        "Caco2_Wang": "-5.104235",
+        "Solubility_AqSolDB": "-2.5618389",
+        "cns_mpo_5": "4.646799999999998",
+        "QED": "0.7466841284549739",
+        "sa_score": "2.9816",
+        "molecular_weight": "374.44800000000026",
+        "logP": "2.698520000000001",
+        "tpsa": "89.92999999999999",
+        "hydrogen_bond_donors": "1.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "7.3035",
+        "docking_CNNscore_at_best_CNNaff": "0.5498",
+        "docking_minimizedAffinity_at_best_CNNaff": "-6.974",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "7.1285",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.8171",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-7.568",
+        "dock4djv_asp_any_contact_le_3_5A": "1",
+        "dock4djv_asp_dual_contact_le_3_5A": "1",
+        "max_2state_CNNaffinity": "7.3035",
+        "LLE_CNN_5HU1": "4.6049799999999985",
+        "LE_CNN_5HU1": "0.2608392857142857",
+        "pose_RMSD_5HU1_vs_4DJV_A": "5.366",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P1_LLE,P2_hERG,P3_4D) + 4DJV_DualConfirmed(Youden+Asp<=3.5A)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "ChEMBL (2-상태 이중 확인)",
+      "reason_kr": "여러 선별 축·두 구조 기준 충족",
+      "mw": 374.4,
+      "logp": 2.7,
+      "tpsa": 89.9,
+      "qed": 0.75,
+      "cnn_5hu1": 7.3,
+      "cnn_4djv": 7.13,
+      "max_2state_cnn": 7.3,
+      "lle_5hu1": 4.6,
+      "le_5hu1": 0.261,
+      "raw": {
+        "mw": 374.44800000000026,
+        "logp": 2.698520000000001,
+        "tpsa": 89.92999999999999,
+        "qed": 0.7466841284549739,
+        "cnn_5hu1": 7.3035,
+        "cnn_4djv": 7.1285,
+        "max_2state_cnn": 7.3035,
+        "lle_5hu1": 4.6049799999999985,
+        "le_5hu1": 0.2608392857142857,
+        "gnn_mean_prob": 0.7048662819105628,
+        "BBB_Martins": 0.9129052,
+        "AMES": 0.37037504,
+        "hERG": 0.46022898,
+        "DILI": 0.8427714
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      },
+      "asp_4djv": {
+        "any": 1,
+        "dual": 1,
+        "code": "dual",
+        "label_kr": "이중"
+      }
+    },
+    {
+      "candidate_id": "CHEMBL4209360",
+      "source_cohort": "ChEMBL37_VS",
+      "primary_track": "ChEMBL37_VS",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+      "dual_state_confirmed": 1,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "CHEMBL4209360",
+        "source_cohort": "ChEMBL37_VS",
+        "primary_track": "ChEMBL37_VS",
+        "canonical_smiles": "CCC1(C#N)CCN(c2c(C(=O)N3CCN(C(=O)C4CC4)CC3)cnc3ccc(F)cc23)CC1",
+        "murcko_scaffold_nonisomeric": "O=C(c1cnc2ccccc2c1N1CCCCC1)N1CCN(C(=O)C2CC2)CC1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+        "dual_state_confirmed": "1",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "ChEMBL_baseline_non_RL",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.5906979085563558",
+        "gat_sigmoid_score": "0.6082380172404277",
+        "attentivefp_sigmoid_score": "0.8494786487795032",
+        "gnn_mean_prob": "0.6828048581920956",
+        "nn_tan_moleculenet_bace1513": "0.2222",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.2301",
+        "ad_tier_any_bace1_exp7393": "Low_AD_lt0.25",
+        "BBB_Martins": "0.8507201",
+        "BBB_Martins_platt_prob": "0.7350372866858677",
+        "AMES": "0.08116924",
+        "AMES_platt_prob": "0.031191355515307606",
+        "hERG": "0.4472108",
+        "hERG_platt_prob": "0.4205501367818557",
+        "DILI": "0.8037998",
+        "ClinTox": "0.098948516",
+        "HIA_Hou": "0.9998148",
+        "Caco2_Wang": "-4.450967",
+        "Solubility_AqSolDB": "-3.8803291",
+        "cns_mpo_5": "3.6857829928571393",
+        "QED": "0.6923629952788415",
+        "sa_score": "2.839",
+        "molecular_weight": "463.5570000000003",
+        "logP": "3.5884800000000023",
+        "tpsa": "80.54",
+        "hydrogen_bond_donors": "0.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "7.9015",
+        "docking_CNNscore_at_best_CNNaff": "0.7744",
+        "docking_minimizedAffinity_at_best_CNNaff": "-2.828",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "6.8768",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.5381",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-8.236",
+        "dock4djv_asp_any_contact_le_3_5A": "1",
+        "dock4djv_asp_dual_contact_le_3_5A": "0",
+        "max_2state_CNNaffinity": "7.9015",
+        "LLE_CNN_5HU1": "4.313019999999998",
+        "LE_CNN_5HU1": "0.23239705882352943",
+        "pose_RMSD_5HU1_vs_4DJV_A": "7.904",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P2_hERG,P3_4D) + 4DJV_DualConfirmed(Youden+Asp<=3.5A)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "ChEMBL (2-상태 이중 확인)",
+      "reason_kr": "높은 폐쇄형 점수·두 구조 기준 충족",
+      "mw": 463.6,
+      "logp": 3.59,
+      "tpsa": 80.5,
+      "qed": 0.69,
+      "cnn_5hu1": 7.9,
+      "cnn_4djv": 6.88,
+      "max_2state_cnn": 7.9,
+      "lle_5hu1": 4.31,
+      "le_5hu1": 0.232,
+      "raw": {
+        "mw": 463.5570000000003,
+        "logp": 3.5884800000000023,
+        "tpsa": 80.54,
+        "qed": 0.6923629952788415,
+        "cnn_5hu1": 7.9015,
+        "cnn_4djv": 6.8768,
+        "max_2state_cnn": 7.9015,
+        "lle_5hu1": 4.313019999999998,
+        "le_5hu1": 0.23239705882352943,
+        "gnn_mean_prob": 0.6828048581920956,
+        "BBB_Martins": 0.8507201,
+        "AMES": 0.08116924,
+        "hERG": 0.4472108,
+        "DILI": 0.8037998
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      },
+      "asp_4djv": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      }
+    },
+    {
+      "candidate_id": "CHEMBL5925403",
+      "source_cohort": "ChEMBL37_VS",
+      "primary_track": "ChEMBL37_VS",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+      "dual_state_confirmed": 0,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "CHEMBL5925403",
+        "source_cohort": "ChEMBL37_VS",
+        "primary_track": "ChEMBL37_VS",
+        "canonical_smiles": "N#Cc1cncc2c1OCCN(C(=O)C1(F)CCN(c3ncc(F)cc3F)CC1)C2",
+        "murcko_scaffold_nonisomeric": "O=C(C1CCN(c2ccccn2)CC1)N1CCOc2ccncc2C1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+        "dual_state_confirmed": "0",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "ChEMBL_baseline_non_RL",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.7722334576121216",
+        "gat_sigmoid_score": "0.4312458099554317",
+        "attentivefp_sigmoid_score": "0.8530449779904378",
+        "gnn_mean_prob": "0.6855080818526637",
+        "nn_tan_moleculenet_bace1513": "0.234",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.25",
+        "ad_tier_any_bace1_exp7393": "Moderate_AD_0.25_0.40",
+        "BBB_Martins": "0.8925735",
+        "BBB_Martins_platt_prob": "0.7945328137674867",
+        "AMES": "0.01274278",
+        "AMES_platt_prob": "0.004444907356257574",
+        "hERG": "0.49483776",
+        "hERG_platt_prob": "0.4443435133271061",
+        "DILI": "0.90815246",
+        "ClinTox": "0.08714264",
+        "HIA_Hou": "0.9999955",
+        "Caco2_Wang": "-4.469352",
+        "Solubility_AqSolDB": "-4.4181733",
+        "cns_mpo_5": "4.265118935714285",
+        "QED": "0.7462720730343105",
+        "sa_score": "3.2758",
+        "molecular_weight": "417.3910000000001",
+        "logP": "2.35618",
+        "tpsa": "82.35",
+        "hydrogen_bond_donors": "0.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "1",
+        "docking_CNNaffinity": "7.9369",
+        "docking_CNNscore_at_best_CNNaff": "0.9405",
+        "docking_minimizedAffinity_at_best_CNNaff": "-7.919",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "6.6375",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.361",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-7.943",
+        "dock4djv_asp_any_contact_le_3_5A": "0",
+        "dock4djv_asp_dual_contact_le_3_5A": "0",
+        "max_2state_CNNaffinity": "7.9369",
+        "LLE_CNN_5HU1": "5.5807199999999995",
+        "LE_CNN_5HU1": "0.2645633333333333",
+        "pose_RMSD_5HU1_vs_4DJV_A": "3.774",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Pareto_Front1(P1_LLE,P2_hERG,P3_4D) + 5HU1_ClosedFlap_Selective",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5;CYP_inh=3/5;RegExtrap"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "ChEMBL (폐쇄형 선택)",
+      "reason_kr": "폐쇄형 점수·LLE가 높은 구조 의존 사례",
+      "mw": 417.4,
+      "logp": 2.36,
+      "tpsa": 82.3,
+      "qed": 0.75,
+      "cnn_5hu1": 7.94,
+      "cnn_4djv": 6.64,
+      "max_2state_cnn": 7.94,
+      "lle_5hu1": 5.58,
+      "le_5hu1": 0.265,
+      "raw": {
+        "mw": 417.3910000000001,
+        "logp": 2.35618,
+        "tpsa": 82.35,
+        "qed": 0.7462720730343105,
+        "cnn_5hu1": 7.9369,
+        "cnn_4djv": 6.6375,
+        "max_2state_cnn": 7.9369,
+        "lle_5hu1": 5.5807199999999995,
+        "le_5hu1": 0.2645633333333333,
+        "gnn_mean_prob": 0.6855080818526637,
+        "BBB_Martins": 0.8925735,
+        "AMES": 0.01274278,
+        "hERG": 0.49483776,
+        "DILI": 0.90815246
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      },
+      "asp_4djv": {
+        "any": 0,
+        "dual": 0,
+        "code": "none",
+        "label_kr": "없음"
+      }
+    },
+    {
+      "candidate_id": "CHEMBL3965121",
+      "source_cohort": "ChEMBL37_VS",
+      "primary_track": "ChEMBL37_VS",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_4DJV_OpenFlap_Rescued",
+      "dual_state_confirmed": 0,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "CHEMBL3965121",
+        "source_cohort": "ChEMBL37_VS",
+        "primary_track": "ChEMBL37_VS",
+        "canonical_smiles": "CN1C(=O)C2(N=C1N)c1cc(C3CC3)ccc1C[C@]21CC[C@@H](OC(F)F)CC1",
+        "murcko_scaffold_nonisomeric": "O=C1NC=NC12c1cc(C3CC3)ccc1CC21CCCCC1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_4DJV_OpenFlap_Rescued",
+        "dual_state_confirmed": "0",
+        "experimental_bace1_status": "known_bace1_ic50_rediscovery",
+        "experimental_bace1_ic50_nm": "176.8",
+        "experimental_bace1_pic50": "6.75",
+        "experimental_bace1_assay_ids": "CHEMBL3887679 (176.6 nM, doc CHEMBL3886403) & CHEMBL5734173 (177.0 nM, doc CHEMBL5727175)",
+        "experimental_bace1_leakage_note": "Gray-zone (6<pIC50<7), excluded from GNN external calibration (zero leakage); blind 4DJV open-flap rescue of real 177 nM inhibitor (ChEMBL Rep #4), NOT untested",
+        "rl_evaluation_circularity_note": "ChEMBL_baseline_non_RL",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.24839831066768553",
+        "gat_sigmoid_score": "0.6436954580105192",
+        "attentivefp_sigmoid_score": "0.3677542880119963",
+        "gnn_mean_prob": "0.41994935223006696",
+        "nn_tan_moleculenet_bace1513": "0.3973",
+        "ad_tier_moleculenet_bace1513": "Moderate_AD_0.25_0.40",
+        "nn_tan_any_bace1_exp7393": "0.7797",
+        "ad_tier_any_bace1_exp7393": "High_AD_ge0.40",
+        "BBB_Martins": "0.84134007",
+        "BBB_Martins_platt_prob": "0.7224973696145655",
+        "AMES": "0.45318738",
+        "AMES_platt_prob": "0.24298477029338497",
+        "hERG": "0.7209581",
+        "hERG_platt_prob": "0.566613416855335",
+        "DILI": "0.25847396",
+        "ClinTox": "0.4123767",
+        "HIA_Hou": "0.99483526",
+        "Caco2_Wang": "-4.8242517",
+        "Solubility_AqSolDB": "-4.710612",
+        "cns_mpo_5": "3.8482979285714265",
+        "QED": "0.862775718976448",
+        "sa_score": "4.3878",
+        "molecular_weight": "389.44600000000014",
+        "logP": "3.2703000000000015",
+        "tpsa": "67.92",
+        "hydrogen_bond_donors": "1.0",
+        "warning_dili_ge_0_5": "0",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "6.1798",
+        "docking_CNNscore_at_best_CNNaff": "0.4134",
+        "docking_minimizedAffinity_at_best_CNNaff": "4.638",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "1",
+        "dock4djv_CNNaffinity": "7.267",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.9357",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-9.781",
+        "dock4djv_asp_any_contact_le_3_5A": "1",
+        "dock4djv_asp_dual_contact_le_3_5A": "1",
+        "max_2state_CNNaffinity": "7.267",
+        "LLE_CNN_5HU1": "2.9094999999999986",
+        "LE_CNN_5HU1": "0.22070714285714285",
+        "pose_RMSD_5HU1_vs_4DJV_A": "7.254",
+        "n_isomers_enumerated": "2",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "4DJV_OpenFlap_Rescued(from_5HU1_Clash93+GNN3/3+4DJV_Youden+Asp<=3.5A)",
+        "isomer_uncertainty_note": "unassigned_stereo_low_spread(n=2,5HU1_spread=0.41,4DJV_spread=0.41)",
+        "all_warnings_combined": "hERG_high(0.72); 5HU1_closed_flap_clash_rescued_by_4DJV"
+      },
+      "experimental_bace1_status": "known_bace1_ic50_rediscovery",
+      "experimental_bace1_ic50_nm": 176.8,
+      "source_type_kr": "ChEMBL (개방형 보완·기존 활성)",
+      "reason_kr": "개방형 보완 선별·기존 활성 176.6/177.0 nM",
+      "mw": 389.4,
+      "logp": 3.27,
+      "tpsa": 67.9,
+      "qed": 0.86,
+      "cnn_5hu1": 6.18,
+      "cnn_4djv": 7.27,
+      "max_2state_cnn": 7.27,
+      "lle_5hu1": 2.91,
+      "le_5hu1": 0.221,
+      "raw": {
+        "mw": 389.44600000000014,
+        "logp": 3.2703000000000015,
+        "tpsa": 67.92,
+        "qed": 0.862775718976448,
+        "cnn_5hu1": 6.1798,
+        "cnn_4djv": 7.267,
+        "max_2state_cnn": 7.267,
+        "lle_5hu1": 2.9094999999999986,
+        "le_5hu1": 0.22070714285714285,
+        "gnn_mean_prob": 0.41994935223006696,
+        "BBB_Martins": 0.84134007,
+        "AMES": 0.45318738,
+        "hERG": 0.7209581,
+        "DILI": 0.25847396
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 1,
+        "code": "dual",
+        "label_kr": "이중"
+      },
+      "asp_4djv": {
+        "any": 1,
+        "dual": 1,
+        "code": "dual",
+        "label_kr": "이중"
+      }
+    },
+    {
+      "candidate_id": "DENOVO_21483",
+      "source_cohort": "REINVENT4_DeNovo",
+      "primary_track": "B1_MMP",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+      "dual_state_confirmed": 1,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "DENOVO_21483",
+        "source_cohort": "REINVENT4_DeNovo",
+        "primary_track": "B1_MMP",
+        "canonical_smiles": "NC(=O)c1cc(-c2c(F)cc(Cl)cc2F)c2c(n1)CN(Cc1cnc(C(F)(F)F)cn1)CC2",
+        "murcko_scaffold_nonisomeric": "c1ccc(-c2ccnc3c2CCN(Cc2cnccn2)C3)cc1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_Flagship_OptionB_AND_Pareto",
+        "dual_state_confirmed": "1",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "REINVENT4_2D_inloop_3D_outofloop",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.751653341837601",
+        "gat_sigmoid_score": "0.8753649280858807",
+        "attentivefp_sigmoid_score": "0.8393164189767582",
+        "gnn_mean_prob": "0.8221115629667467",
+        "nn_tan_moleculenet_bace1513": "0.2396",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.2809",
+        "ad_tier_any_bace1_exp7393": "Moderate_AD_0.25_0.40",
+        "BBB_Martins": "0.8071463704109192",
+        "BBB_Martins_platt_prob": "0.6788322353032752",
+        "AMES": "0.047430288046598434",
+        "AMES_platt_prob": "0.01755289936369027",
+        "hERG": "0.4479668140411377",
+        "hERG_platt_prob": "0.4209278600407249",
+        "DILI": "0.9771907925605774",
+        "ClinTox": "0.1879798173904419",
+        "HIA_Hou": "0.9997590184211731",
+        "Caco2_Wang": "-4.829836845397949",
+        "Solubility_AqSolDB": "-4.75649356842041",
+        "cns_mpo_5": "2.5451",
+        "QED": "0.5636186882762835",
+        "sa_score": "3.0936",
+        "molecular_weight": "483.8280000000002",
+        "logP": "4.146200000000002",
+        "tpsa": "85.00000000000001",
+        "hydrogen_bond_donors": "1.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "7.863",
+        "docking_CNNscore_at_best_CNNaff": "0.9022",
+        "docking_minimizedAffinity_at_best_CNNaff": "-9.973",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "7.1884",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.5381",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-8.728",
+        "dock4djv_asp_any_contact_le_3_5A": "0",
+        "dock4djv_asp_dual_contact_le_3_5A": "0",
+        "max_2state_CNNaffinity": "7.863",
+        "LLE_CNN_5HU1": "3.7168",
+        "LE_CNN_5HU1": "0.2383",
+        "pose_RMSD_5HU1_vs_4DJV_A": "6.364",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + Standalone_Pareto(P1,P2,P3) + Joint_Pareto_P3_vs_ChEMBL7125 + 4DJV_DualConfirmed(Youden)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5; CYP(1/5)"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "REINVENT4 B1 (이중 확인)",
+      "reason_kr": "부분 구조 변환·높은 예측 점수",
+      "mw": 483.8,
+      "logp": 4.15,
+      "tpsa": 85.0,
+      "qed": 0.56,
+      "cnn_5hu1": 7.86,
+      "cnn_4djv": 7.19,
+      "max_2state_cnn": 7.86,
+      "lle_5hu1": 3.72,
+      "le_5hu1": 0.238,
+      "raw": {
+        "mw": 483.8280000000002,
+        "logp": 4.146200000000002,
+        "tpsa": 85.00000000000001,
+        "qed": 0.5636186882762835,
+        "cnn_5hu1": 7.863,
+        "cnn_4djv": 7.1884,
+        "max_2state_cnn": 7.863,
+        "lle_5hu1": 3.7168,
+        "le_5hu1": 0.2383,
+        "gnn_mean_prob": 0.8221115629667467,
+        "BBB_Martins": 0.8071463704109192,
+        "AMES": 0.047430288046598434,
+        "hERG": 0.4479668140411377,
+        "DILI": 0.9771907925605774
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      },
+      "asp_4djv": {
+        "any": 0,
+        "dual": 0,
+        "code": "none",
+        "label_kr": "없음"
+      }
+    },
+    {
+      "candidate_id": "DENOVO_19966",
+      "source_cohort": "REINVENT4_DeNovo",
+      "primary_track": "A1_Scaffold",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_OptionB_DualConfirmed",
+      "dual_state_confirmed": 1,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "DENOVO_19966",
+        "source_cohort": "REINVENT4_DeNovo",
+        "primary_track": "A1_Scaffold",
+        "canonical_smiles": "N#C[C@@H]1CCCN1C(=O)C1CCN(c2cnccc2-c2nnsc2F)CC1",
+        "murcko_scaffold_nonisomeric": "O=C(C1CCN(c2cnccc2-c2csnn2)CC1)N1CCCC1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_OptionB_DualConfirmed",
+        "dual_state_confirmed": "1",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "REINVENT4_2D_inloop_3D_outofloop",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.3832960599757097",
+        "gat_sigmoid_score": "0.43517165264787433",
+        "attentivefp_sigmoid_score": "0.7957418166728244",
+        "gnn_mean_prob": "0.5380698430988028",
+        "nn_tan_moleculenet_bace1513": "0.1882",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.2143",
+        "ad_tier_any_bace1_exp7393": "Low_AD_lt0.25",
+        "BBB_Martins": "0.8175908923149109",
+        "BBB_Martins_platt_prob": "0.6918503606606992",
+        "AMES": "0.07881516963243484",
+        "AMES_platt_prob": "0.030213585535208927",
+        "hERG": "0.4845893979072571",
+        "hERG_platt_prob": "0.4392170317521998",
+        "DILI": "0.8718902468681335",
+        "ClinTox": "0.12414216995239258",
+        "HIA_Hou": "0.9999526739120483",
+        "Caco2_Wang": "-4.7532782554626465",
+        "Solubility_AqSolDB": "-3.103767156600952",
+        "cns_mpo_5": "4.811",
+        "QED": "0.8054987523669763",
+        "sa_score": "3.472",
+        "molecular_weight": "386.45600000000013",
+        "logP": "2.47018",
+        "tpsa": "86.01",
+        "hydrogen_bond_donors": "0.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "1",
+        "docking_CNNaffinity": "7.1559",
+        "docking_CNNscore_at_best_CNNaff": "0.7313",
+        "docking_minimizedAffinity_at_best_CNNaff": "-7.94",
+        "docking_asp_any_contact_le_3_5A": "1",
+        "docking_asp_dual_contact_le_3_5A": "1",
+        "dock4djv_CNNaffinity": "6.9315",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.629",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-7.415",
+        "dock4djv_asp_any_contact_le_3_5A": "1",
+        "dock4djv_asp_dual_contact_le_3_5A": "0",
+        "max_2state_CNNaffinity": "7.1559",
+        "LLE_CNN_5HU1": "4.6857",
+        "LE_CNN_5HU1": "0.265",
+        "pose_RMSD_5HU1_vs_4DJV_A": "2.597",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "OptionB(GNN3/3+5HU1_Youden+Asp<=3.5A) + 4DJV_DualConfirmed(Youden+Asp<=3.5A)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5; CYP(3/5); Low_AD_2D(<0.25)"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "REINVENT4 A1 (이중 확인)",
+      "reason_kr": "새 골격 탐색·두 구조 기준 충족",
+      "mw": 386.5,
+      "logp": 2.47,
+      "tpsa": 86.0,
+      "qed": 0.81,
+      "cnn_5hu1": 7.16,
+      "cnn_4djv": 6.93,
+      "max_2state_cnn": 7.16,
+      "lle_5hu1": 4.69,
+      "le_5hu1": 0.265,
+      "raw": {
+        "mw": 386.45600000000013,
+        "logp": 2.47018,
+        "tpsa": 86.01,
+        "qed": 0.8054987523669763,
+        "cnn_5hu1": 7.1559,
+        "cnn_4djv": 6.9315,
+        "max_2state_cnn": 7.1559,
+        "lle_5hu1": 4.6857,
+        "le_5hu1": 0.265,
+        "gnn_mean_prob": 0.5380698430988028,
+        "BBB_Martins": 0.8175908923149109,
+        "AMES": 0.07881516963243484,
+        "hERG": 0.4845893979072571,
+        "DILI": 0.8718902468681335
+      },
+      "asp_5hu1": {
+        "any": 1,
+        "dual": 1,
+        "code": "dual",
+        "label_kr": "이중"
+      },
+      "asp_4djv": {
+        "any": 1,
+        "dual": 0,
+        "code": "single",
+        "label_kr": "단일"
+      }
+    },
+    {
+      "candidate_id": "DENOVO_18642",
+      "source_cohort": "REINVENT4_DeNovo",
+      "primary_track": "C_DeNovo",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_Pareto_DualConfirmed",
+      "dual_state_confirmed": 1,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "DENOVO_18642",
+        "source_cohort": "REINVENT4_DeNovo",
+        "primary_track": "C_DeNovo",
+        "canonical_smiles": "Cn1cnc(C(=O)N(CC(F)F)C(C)(C)CN2CCc3nc(C(=O)N4CCOCC4)cn3CC2)c1",
+        "murcko_scaffold_nonisomeric": "O=C(NCCN1CCc2nc(C(=O)N3CCOCC3)cn2CC1)c1c[nH]cn1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_Pareto_DualConfirmed",
+        "dual_state_confirmed": "1",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "REINVENT4_2D_inloop_3D_outofloop",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.5914813538090232",
+        "gat_sigmoid_score": "0.8368900859300564",
+        "attentivefp_sigmoid_score": "0.834046507939893",
+        "gnn_mean_prob": "0.7541393158929909",
+        "nn_tan_moleculenet_bace1513": "0.1731",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.21",
+        "ad_tier_any_bace1_exp7393": "Low_AD_lt0.25",
+        "BBB_Martins": "0.7541256546974182",
+        "BBB_Martins_platt_prob": "0.6164709965565756",
+        "AMES": "0.04156779870390892",
+        "AMES_platt_prob": "0.015267459250491668",
+        "hERG": "0.3170653283596039",
+        "hERG_platt_prob": "0.353885297532162",
+        "DILI": "0.7587411403656006",
+        "ClinTox": "0.10685849189758301",
+        "HIA_Hou": "0.9994918704032898",
+        "Caco2_Wang": "-5.12605619430542",
+        "Solubility_AqSolDB": "-1.3610408306121826",
+        "cns_mpo_5": "4.046",
+        "QED": "0.5748495034617371",
+        "sa_score": "3.4143",
+        "molecular_weight": "493.5590000000004",
+        "logP": "1.1332000000000018",
+        "tpsa": "88.73000000000002",
+        "hydrogen_bond_donors": "0.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "7.4316",
+        "docking_CNNscore_at_best_CNNaff": "0.776",
+        "docking_minimizedAffinity_at_best_CNNaff": "-8.421",
+        "docking_asp_any_contact_le_3_5A": "0",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "7.2848",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.6722",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-7.851",
+        "dock4djv_asp_any_contact_le_3_5A": "0",
+        "dock4djv_asp_dual_contact_le_3_5A": "0",
+        "max_2state_CNNaffinity": "7.4316",
+        "LLE_CNN_5HU1": "6.2984",
+        "LE_CNN_5HU1": "0.2123",
+        "pose_RMSD_5HU1_vs_4DJV_A": "6.245",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "Standalone_Pareto(P1,P3) + Joint_Pareto_P3_vs_ChEMBL7125 + 4DJV_DualConfirmed(Youden)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5; Low_AD_2D(<0.25)"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "REINVENT4 C (이중 확인)",
+      "reason_kr": "신규 구조 생성·대표 8종 중 높은 LLE",
+      "mw": 493.6,
+      "logp": 1.13,
+      "tpsa": 88.7,
+      "qed": 0.57,
+      "cnn_5hu1": 7.43,
+      "cnn_4djv": 7.28,
+      "max_2state_cnn": 7.43,
+      "lle_5hu1": 6.3,
+      "le_5hu1": 0.212,
+      "raw": {
+        "mw": 493.5590000000004,
+        "logp": 1.1332000000000018,
+        "tpsa": 88.73000000000002,
+        "qed": 0.5748495034617371,
+        "cnn_5hu1": 7.4316,
+        "cnn_4djv": 7.2848,
+        "max_2state_cnn": 7.4316,
+        "lle_5hu1": 6.2984,
+        "le_5hu1": 0.2123,
+        "gnn_mean_prob": 0.7541393158929909,
+        "BBB_Martins": 0.7541256546974182,
+        "AMES": 0.04156779870390892,
+        "hERG": 0.3170653283596039,
+        "DILI": 0.7587411403656006
+      },
+      "asp_5hu1": {
+        "any": 0,
+        "dual": 0,
+        "code": "none",
+        "label_kr": "없음"
+      },
+      "asp_4djv": {
+        "any": 0,
+        "dual": 0,
+        "code": "none",
+        "label_kr": "없음"
+      }
+    },
+    {
+      "candidate_id": "DENOVO_21341",
+      "source_cohort": "REINVENT4_DeNovo",
+      "primary_track": "A2_ScafGen",
+      "final_tier": "Tier_C1_Core",
+      "final_subtier": "C1_4DJV_OpenFlap_Rescued",
+      "dual_state_confirmed": 0,
+      "positive_model_votes": 3,
+      "source_row_exact": {
+        "candidate_id": "DENOVO_21341",
+        "source_cohort": "REINVENT4_DeNovo",
+        "primary_track": "A2_ScafGen",
+        "canonical_smiles": "NC(=O)c1c(-c2ccc(F)cc2)c(Cl)n2c1CN(C(=O)NC1CCCCC1)CC2",
+        "murcko_scaffold_nonisomeric": "O=C(NC1CCCCC1)N1CCn2cc(-c3ccccc3)cc2C1",
+        "final_tier": "Tier_C1_Core",
+        "final_subtier": "C1_4DJV_OpenFlap_Rescued",
+        "dual_state_confirmed": "0",
+        "experimental_bace1_status": "untested_candidate",
+        "experimental_bace1_ic50_nm": "",
+        "experimental_bace1_pic50": "",
+        "experimental_bace1_assay_ids": "",
+        "experimental_bace1_leakage_note": "none",
+        "rl_evaluation_circularity_note": "REINVENT4_2D_inloop_3D_outofloop",
+        "positive_model_votes": "3",
+        "gnn_3of3": "1",
+        "gcn_sigmoid_score": "0.3674545469033209",
+        "gat_sigmoid_score": "0.3864376773732731",
+        "attentivefp_sigmoid_score": "0.41437653511058115",
+        "gnn_mean_prob": "0.3894229197957251",
+        "nn_tan_moleculenet_bace1513": "0.2471",
+        "ad_tier_moleculenet_bace1513": "Low_AD_lt0.25",
+        "nn_tan_any_bace1_exp7393": "0.2597",
+        "ad_tier_any_bace1_exp7393": "Moderate_AD_0.25_0.40",
+        "BBB_Martins": "0.8243052363395691",
+        "BBB_Martins_platt_prob": "0.7003627774552834",
+        "AMES": "0.19164839386940002",
+        "AMES_platt_prob": "0.08151828934356606",
+        "hERG": "0.5330135822296143",
+        "hERG_platt_prob": "0.4635514214334846",
+        "DILI": "0.8817967176437378",
+        "ClinTox": "0.10975251346826553",
+        "HIA_Hou": "0.9997259974479675",
+        "Caco2_Wang": "-4.62310266494751",
+        "Solubility_AqSolDB": "-4.950964450836182",
+        "cns_mpo_5": "2.9696",
+        "QED": "0.7920763996009673",
+        "sa_score": "2.6077",
+        "molecular_weight": "418.9000000000003",
+        "logP": "3.9044000000000034",
+        "tpsa": "80.36000000000001",
+        "hydrogen_bond_donors": "2.0",
+        "warning_dili_ge_0_5": "1",
+        "warning_unreliable_reg_extrapolation": "0",
+        "docking_CNNaffinity": "6.6304",
+        "docking_CNNscore_at_best_CNNaff": "0.4999",
+        "docking_minimizedAffinity_at_best_CNNaff": "0.481",
+        "docking_asp_any_contact_le_3_5A": "0",
+        "docking_asp_dual_contact_le_3_5A": "0",
+        "dock4djv_CNNaffinity": "7.1657",
+        "dock4djv_CNNscore_at_best_CNNaff": "0.7834",
+        "dock4djv_minimizedAffinity_at_best_CNNaff": "-7.91",
+        "dock4djv_asp_any_contact_le_3_5A": "1",
+        "dock4djv_asp_dual_contact_le_3_5A": "1",
+        "max_2state_CNNaffinity": "7.1657",
+        "LLE_CNN_5HU1": "2.726",
+        "LE_CNN_5HU1": "0.2286",
+        "pose_RMSD_5HU1_vs_4DJV_A": "9.983",
+        "n_isomers_enumerated": "1",
+        "chiral_resolution_flag": "0",
+        "selection_rationale": "4DJV_OpenFlap_Rescued(GNN3/3+4DJV_Youden+Asp<=3.5A)",
+        "isomer_uncertainty_note": "defined_stereochemistry",
+        "all_warnings_combined": "DILI>=0.5; CYP(3/5); hERG_mod(0.53); 5HU1_closed_flap_rescued_by_4DJV"
+      },
+      "experimental_bace1_status": "untested_candidate",
+      "experimental_bace1_ic50_nm": null,
+      "source_type_kr": "REINVENT4 A2 (개방형 보완)",
+      "reason_kr": "개방형 보완 선별·기존 골격의 새 분자",
+      "mw": 418.9,
+      "logp": 3.9,
+      "tpsa": 80.4,
+      "qed": 0.79,
+      "cnn_5hu1": 6.63,
+      "cnn_4djv": 7.17,
+      "max_2state_cnn": 7.17,
+      "lle_5hu1": 2.73,
+      "le_5hu1": 0.229,
+      "raw": {
+        "mw": 418.9000000000003,
+        "logp": 3.9044000000000034,
+        "tpsa": 80.36000000000001,
+        "qed": 0.7920763996009673,
+        "cnn_5hu1": 6.6304,
+        "cnn_4djv": 7.1657,
+        "max_2state_cnn": 7.1657,
+        "lle_5hu1": 2.726,
+        "le_5hu1": 0.2286,
+        "gnn_mean_prob": 0.3894229197957251,
+        "BBB_Martins": 0.8243052363395691,
+        "AMES": 0.19164839386940002,
+        "hERG": 0.5330135822296143,
+        "DILI": 0.8817967176437378
+      },
+      "asp_5hu1": {
+        "any": 0,
+        "dual": 0,
+        "code": "none",
+        "label_kr": "없음"
+      },
+      "asp_4djv": {
+        "any": 1,
+        "dual": 1,
+        "code": "dual",
+        "label_kr": "이중"
+      }
+    }
+  ],
+  "asp_definition": "Minimum distance between ligand N/O and receptor-specific Asp93/289 OD1/OD2 <=3.5 A; no hydrogen-bond/efficacy proof",
+  "source_sha256": {
+    "experiment/final_audit_remediation/statistics/stage_matched_effect_sizes_fdr_corrected.tsv": "b82bc981893972c9218fe1a495100db18661e6a3f88fe23b3294713f3eb37786",
+    "experiment/final_audit_remediation/statistics/scaffold_cluster_adjusted_sensitivity.tsv": "e0a343d8e32d9831caf6637ede30d4fc785f1ad0871dd108123110c911734175",
+    "experiment/final_audit_remediation/statistics/untested_only_sensitivity_check.tsv": "f165a4757b2985539df70e277ef86577cc8cd71a56db817982927e19b0bcef67",
+    "experiment/admet_external_validation/admet_external_validation_summary.json": "46d4dc468ecde5561ae45c87bef6bc18999de6088cf625973eddf3627c97710e",
+    "experiment/final_audit_remediation/tables/final_unified_647_candidates_audited.tsv": "a1129318d7926e6c3637a9bdb67c72b29352d0a82bab23a8c88ec80dbeb5af4e"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "receptor": "/work/receptors/5HU1_ASP93H_ASP289m.pdb",
+  "autobox_ligand": "/work/native_ligands/5HU1_66F_native.sdf",
+  "ligand_sdf": "/work/gate3_results/gpu_scaling_bench/bench_40_instances.sdf",
+  "out_sdf": "/work/gate3_results/gpu_scaling_bench/docked_w6.sdf",
+  "cnn": "default",
+  "autobox_add": 4.0,
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "cnn_scoring": "rescore",
+  "seed": 20261213,
+  "n_instances": 40,
+  "workers": 6,
+  "cpu_per_worker": 4,
+  "wall_seconds": 84.0,
+  "sec_per_instance": 2.1,
+  "instances_per_min": 28.57,
+  "gpu_stats": {
+    "vram_samples_count": 155,
+    "peak_vram_mib": 1946,
+    "mean_vram_mib": 1807.1,
+    "peak_gpu_util_pct": 99,
+    "mean_gpu_util_pct": 14.5
+  },
+  "shards": [
+    {
+      "worker": 0,
+      "n_instances": 7,
+      "seconds": 80.14
+    },
+    {
+      "worker": 1,
+      "n_instances": 7,
+      "seconds": 81.86
+    },
+    {
+      "worker": 2,
+      "n_instances": 7,
+      "seconds": 83.46
+    },
+    {
+      "worker": 3,
+      "n_instances": 7,
+      "seconds": 83.99
+    },
+    {
+      "worker": 4,
+      "n_instances": 6,
+      "seconds": 83.99
+    },
+    {
+      "worker": 5,
+      "n_instances": 6,
+      "seconds": 83.99
+    }
+  ],
+  "wall_seconds_incl_docker": 84.65
+}

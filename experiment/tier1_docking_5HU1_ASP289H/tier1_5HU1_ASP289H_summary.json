@@ -1,0 +1,197 @@
+{
+  "protocol": {
+    "receptor": "docking_prep/receptors/5HU1_ASP93m_ASP289H.pdb",
+    "autobox_ligand": "docking_prep/native_ligands/5HU1_66F_native.sdf",
+    "autobox_add": 4.0,
+    "gnina_image": "gnina/gnina:v1.3.3",
+    "cnn": "default",
+    "cnn_scoring": "rescore",
+    "exhaustiveness": 8,
+    "num_modes": 9,
+    "seed": 20261213,
+    "ligand_pH": 5.0,
+    "max_stereoisomers": 4,
+    "max_ring_puckers": 2,
+    "workers": 6,
+    "cpu_per_worker": 4,
+    "primary_metric": "docking_CNNaffinity",
+    "sdf_parser_sanitize": false
+  },
+  "integrity_audit": {
+    "tier1_input_compounds": 4367,
+    "compounds_docked_ok": 4367,
+    "compounds_failed": 0,
+    "coverage_pct": 100.0,
+    "total_isomers_docked": 5502,
+    "total_instances_docked": 9451,
+    "total_instances_manifest": 9451,
+    "total_poses_written_sdf_gz": 85059,
+    "best_poses_written_sdf_gz": 4367,
+    "duplicate_chembl_id": 0,
+    "duplicate_isomer_id": 0,
+    "duplicate_instance_id": 0,
+    "merged_master_shape": [
+      4367,
+      160
+    ],
+    "audit_events_by_severity": {
+      "skipped_epimer": 77,
+      "fallback": 9
+    }
+  },
+  "runtime_and_gpu": {
+    "n_batches": 44,
+    "batch_size": 100,
+    "total_ligand_prep_seconds": 2374.55,
+    "total_gnina_gpu_seconds": 22098.43,
+    "total_gnina_gpu_hours": 6.138,
+    "total_gnina_incl_docker_seconds": 22139.15,
+    "total_parse_seconds": 41.3,
+    "total_batch_sum_seconds": 24555.1,
+    "total_batch_sum_hours": 6.821,
+    "merge_seconds": 33.96,
+    "mean_sec_per_instance_gnina": 2.338,
+    "mean_sec_per_compound_gnina": 5.06,
+    "mean_instances_per_min": 25.66,
+    "peak_vram_mib": 1869,
+    "mean_gpu_util_pct": 14.1
+  },
+  "score_distributions_compound_level": {
+    "docking_CNNaffinity": {
+      "count": 4367,
+      "mean": 6.5543,
+      "std": 0.4908,
+      "min": 4.2095,
+      "p10": 5.9191,
+      "p25": 6.2296,
+      "median": 6.5682,
+      "p75": 6.8953,
+      "p90": 7.1594,
+      "max": 8.2628
+    },
+    "docking_CNNscore_at_best_CNNaff": {
+      "count": 4367,
+      "mean": 0.5325,
+      "std": 0.2015,
+      "min": 0.0879,
+      "p10": 0.2609,
+      "p25": 0.3729,
+      "median": 0.5329,
+      "p75": 0.6875,
+      "p90": 0.809,
+      "max": 0.9705
+    },
+    "docking_CNN_VS_at_best_CNNaff": {
+      "count": 4367,
+      "mean": 3.5363,
+      "std": 1.4573,
+      "min": 0.4736,
+      "p10": 1.6198,
+      "p25": 2.377,
+      "median": 3.4903,
+      "p75": 4.6256,
+      "p90": 5.5175,
+      "max": 7.5994
+    },
+    "docking_minimizedAffinity_at_best_CNNaff": {
+      "count": 4367,
+      "mean": -7.2781,
+      "std": 2.4572,
+      "min": -10.556,
+      "p10": -8.956,
+      "p25": -8.3455,
+      "median": -7.633,
+      "p75": -6.9185,
+      "p90": -6.016,
+      "max": 45.607
+    },
+    "docking_max_CNN_VS": {
+      "count": 4367,
+      "mean": 3.6298,
+      "std": 1.4338,
+      "min": 0.4736,
+      "p10": 1.7023,
+      "p25": 2.5008,
+      "median": 3.6114,
+      "p75": 4.6861,
+      "p90": 5.5899,
+      "max": 7.5994
+    },
+    "docking_max_CNNscore": {
+      "count": 4367,
+      "mean": 0.5502,
+      "std": 0.1975,
+      "min": 0.0879,
+      "p10": 0.2772,
+      "p25": 0.3974,
+      "median": 0.5528,
+      "p75": 0.7037,
+      "p90": 0.8172,
+      "max": 0.9705
+    },
+    "docking_min_minimizedAffinity": {
+      "count": 4367,
+      "mean": -8.6181,
+      "std": 0.768,
+      "min": -10.932,
+      "p10": -9.587,
+      "p25": -9.164,
+      "median": -8.651,
+      "p75": -8.093,
+      "p90": -7.6072,
+      "max": -4.591
+    },
+    "docking_ASP93_dist_A": {
+      "count": 4367,
+      "mean": 4.2989,
+      "std": 1.16,
+      "min": 1.16,
+      "p10": 3.14,
+      "p25": 3.43,
+      "median": 4.02,
+      "p75": 4.865,
+      "p90": 6.004,
+      "max": 10.33
+    },
+    "docking_ASP289_dist_A": {
+      "count": 4367,
+      "mean": 5.366,
+      "std": 1.4022,
+      "min": 2.49,
+      "p10": 3.22,
+      "p25": 4.37,
+      "median": 5.4,
+      "p75": 6.435,
+      "p90": 7.21,
+      "max": 10.33
+    }
+  },
+  "catalytic_asp_contacts_at_best_CNNaffinity": {
+    "asp93_le_3_5A_count": 1294,
+    "asp93_le_3_5A_pct": 29.63,
+    "asp289_le_3_5A_count": 538,
+    "asp289_le_3_5A_pct": 12.32,
+    "any_asp_le_3_5A_count": 1612,
+    "any_asp_le_3_5A_pct": 36.91,
+    "dual_asp_le_3_5A_count": 220,
+    "dual_asp_le_3_5A_pct": 5.04,
+    "pose_confident_CNNscore_ge_0_5_count": 2410,
+    "pose_confident_CNNscore_ge_0_5_pct": 55.19
+  },
+  "stereoisomer_sensitivity": {
+    "multi_isomer_compounds": 903,
+    "median_CNNaffinity_spread": 0.3141,
+    "max_CNNaffinity_spread": 2.2414,
+    "spread_ge_0_5_count": 267,
+    "spread_ge_0_5_pct": 29.57
+  },
+  "output_files": {
+    "merged_master_tsv_gz": "C:\\Users\\DS\\deep-learning\\experiment\\bace_admet_tier1_docking_5HU1_ASP289H.tsv.gz",
+    "per_compound_tsv_gz": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_per_compound.tsv.gz",
+    "per_isomer_tsv_gz": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_per_isomer.tsv.gz",
+    "per_instance_tsv_gz": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_per_instance.tsv.gz",
+    "all_poses_sdf_gz": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_all_poses.sdf.gz",
+    "best_pose_per_compound_sdf_gz": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_best_pose_per_compound.sdf.gz",
+    "failures_audit_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\tier1_docking_5HU1_ASP289H\\tier1_5HU1_ASP289H_failures_audit.tsv"
+  }
+}

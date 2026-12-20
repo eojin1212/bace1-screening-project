@@ -1,0 +1,1504 @@
+{
+  "completed_utc": "2026-12-13T12:30:02Z",
+  "standardization": "RDKit Cleanup -> FragmentParent -> Uncharger -> canonical isomeric SMILES",
+  "split_method": "Murcko scaffold split (0 cyclic scaffold overlap, seed=20261213)",
+  "bootstrap_iterations": 1000,
+  "candidate_library_filtered": false,
+  "tdc_training_sets": {
+    "BBB_Martins": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\tdc_bbb_martins.tab",
+      "sha256": "eb32676c7bf6e2bcd98b7625186bbb2ba4e4644c1d1468dfa18b6be665bd5e98",
+      "raw_rows": 2039,
+      "positive_rows": 1560,
+      "negative_rows": 479,
+      "positive_rate": 0.7651,
+      "invalid_smiles": 0,
+      "unique_standardized_parents": 1966
+    },
+    "hERG": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\tdc_herg.tab",
+      "sha256": "dfce97b6a89b710d20c93cf211f005fbee0d8445a60ca7df584cac430798a379",
+      "raw_rows": 655,
+      "positive_rows": 451,
+      "negative_rows": 204,
+      "positive_rate": 0.6885,
+      "invalid_smiles": 0,
+      "unique_standardized_parents": 618
+    },
+    "DILI": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\tdc_dili.tab",
+      "sha256": "d3961647ff6df9711b6aa4b9fe59d6cbeb40f9d23dd6e9d51d6656e6e6df5ed8",
+      "raw_rows": 475,
+      "positive_rows": 236,
+      "negative_rows": 239,
+      "positive_rate": 0.4968,
+      "invalid_smiles": 0,
+      "unique_standardized_parents": 474
+    },
+    "AMES": {
+      "file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\tdc_ames.tab",
+      "sha256": "825c2b4c31c9cec81aa32eb394fd24e6b32ee4959905d4272e56483ecb6f3e16",
+      "raw_rows": 7278,
+      "positive_rows": 3974,
+      "negative_rows": 3304,
+      "positive_rate": 0.546,
+      "invalid_smiles": 0,
+      "unique_standardized_parents": 7255
+    }
+  },
+  "endpoints": {
+    "BBB_Martins": {
+      "endpoint": "BBB_Martins",
+      "curation": {
+        "source_name": "B3DB (Meng et al., 2021, Scientific Data 8:289; groups A, B, C)",
+        "source_file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\b3db_classification.tsv",
+        "source_sha256": "47a160aea1551423ead2aab70b301fb1646aea03cf151fd614eb37c78fa55b82",
+        "label_definition": "BBB+ (1) vs BBB- (0); groups A & B use logBB >= -1.0 (matching TDC BBB_Martins), group C uses curated literature BBB class; group D (ambiguous) excluded.",
+        "curation_counts": {
+          "raw_records": 7807,
+          "excluded_tdc_parent_duplicate": 1762,
+          "excluded_invalid_smiles": 2,
+          "excluded_group_D_ambiguous": 51,
+          "collapsed_duplicate_records": 1,
+          "final_unique_parents": 5991,
+          "final_positive": 3533,
+          "final_negative": 2458,
+          "final_unique_cyclic_scaffolds": 3030
+        }
+      },
+      "sufficiency_check": {
+        "sufficient_for_threshold_calibration": true,
+        "criteria": {
+          "min_total": 400,
+          "min_class_per_split": 50,
+          "min_cyclic_scaffolds": 100
+        },
+        "actual": {
+          "total": 5991,
+          "unique_cyclic_scaffolds": 3030,
+          "calibration_total": 2996,
+          "calibration_pos": 1767,
+          "calibration_neg": 1229,
+          "calibration_prevalence": 0.5898,
+          "lockbox_total": 2995,
+          "lockbox_pos": 1766,
+          "lockbox_neg": 1229,
+          "lockbox_prevalence": 0.5896,
+          "in_other_tdc_task_train_count": 471
+        }
+      },
+      "calibration_metrics": {
+        "roc_auc": 0.8830846046058215,
+        "pr_auc_ap": 0.8945961414407826,
+        "prevalence_baseline": 0.5897863818424566,
+        "brier_raw": 0.13416488233517432,
+        "ece_10bin_raw": 0.07140859783813139,
+        "mean_pred_prob": 0.661194979680588,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8124165554072096,
+            "balanced_accuracy": 0.7859754112439292,
+            "sensitivity": 0.9332201471420487,
+            "specificity": 0.6387306753458096,
+            "youden_j": 0.5719508224878584,
+            "ppv_precision": 0.78786430960344,
+            "npv": 0.8693244739756367,
+            "f1": 0.8544041450777202,
+            "mcc": 0.6130902586877792,
+            "predicted_positive_rate": 0.6985981308411215,
+            "tn_fp_fn_tp": [
+              785,
+              444,
+              118,
+              1649
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.7518613934516907,
+            "accuracy": 0.8154205607476636,
+            "balanced_accuracy": 0.8137914473051049,
+            "sensitivity": 0.822863610639502,
+            "specificity": 0.8047192839707079,
+            "youden_j": 0.6275828946102098,
+            "ppv_precision": 0.8583234946871311,
+            "npv": 0.7596006144393241,
+            "f1": 0.8402195897139555,
+            "mcc": 0.6227347758516589,
+            "predicted_positive_rate": 0.5654205607476636,
+            "tn_fp_fn_tp": [
+              989,
+              240,
+              313,
+              1454
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.8439202308654785,
+            "accuracy": 0.7750333778371161,
+            "balanced_accuracy": 0.7864893078650589,
+            "sensitivity": 0.722693831352575,
+            "specificity": 0.8502847843775427,
+            "youden_j": 0.5729786157301178,
+            "ppv_precision": 0.8740588637919233,
+            "npv": 0.6807817589576547,
+            "f1": 0.7912019826517968,
+            "mcc": 0.5638366890987936,
+            "predicted_positive_rate": 0.4876502002670227,
+            "tn_fp_fn_tp": [
+              1045,
+              184,
+              490,
+              1277
+            ]
+          },
+          "spec_ge_0.80": {
+            "threshold": 0.7471876740455627,
+            "accuracy": 0.815086782376502,
+            "balanced_accuracy": 0.8128891350926464,
+            "sensitivity": 0.8251273344651953,
+            "specificity": 0.8006509357200976,
+            "youden_j": 0.6257782701852928,
+            "ppv_precision": 0.8561362301820317,
+            "npv": 0.7610208816705336,
+            "f1": 0.8403458213256484,
+            "mcc": 0.6214527414756891,
+            "predicted_positive_rate": 0.5684245660881175,
+            "tn_fp_fn_tp": [
+              984,
+              245,
+              309,
+              1458
+            ]
+          },
+          "sens_ge_0.85": {
+            "threshold": 0.7122330665588379,
+            "accuracy": 0.8177570093457944,
+            "balanced_accuracy": 0.8106935624317625,
+            "sensitivity": 0.8500282965478212,
+            "specificity": 0.7713588283157038,
+            "youden_j": 0.621387124863525,
+            "ppv_precision": 0.8424004486819966,
+            "npv": 0.7815333882934872,
+            "f1": 0.8461971830985916,
+            "mcc": 0.6226591788958573,
+            "predicted_positive_rate": 0.5951268357810414,
+            "tn_fp_fn_tp": [
+              948,
+              281,
+              265,
+              1502
+            ]
+          }
+        }
+      },
+      "lockbox_metrics": {
+        "roc_auc": 0.8839539368986746,
+        "pr_auc_ap": 0.8870356149682801,
+        "prevalence_baseline": 0.5896494156928214,
+        "brier_raw": 0.1277337292765251,
+        "log_loss_raw": 0.42874658883443173,
+        "ece_10bin_raw": 0.06009585065209383,
+        "mean_pred_prob": 0.6486706973177704,
+        "brier_platt_calibrated": 0.12438178265726839,
+        "ece_10bin_platt_calibrated": 0.028717747967030968,
+        "strict_no_other_tdc_lockbox_n": 2788,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.899742487699117,
+        "subgroup_diagnostics": {
+          "B3DB_groups_AB_explicit_logBB": {
+            "n": 2995,
+            "pos": 1766,
+            "neg": 1229,
+            "roc_auc": 0.8839539368986746,
+            "pr_auc_ap": 0.8870356152228775
+          },
+          "B3DB_group_C_categorical": {
+            "n": 1474,
+            "pos": 738,
+            "neg": 736,
+            "roc_auc": 0.872521945328149,
+            "pr_auc_ap": 0.8225563887845195
+          }
+        },
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8313856427378965,
+            "balanced_accuracy": 0.8095172165310398,
+            "sensitivity": 0.9314835787089468,
+            "specificity": 0.6875508543531327,
+            "youden_j": 0.6190344330620796,
+            "ppv_precision": 0.8107442089699359,
+            "npv": 0.8747412008281573,
+            "f1": 0.8669301712779973,
+            "mcc": 0.6514131346746778,
+            "predicted_positive_rate": 0.6774624373956595,
+            "tn_fp_fn_tp": [
+              845,
+              384,
+              121,
+              1645
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.7518613934516907,
+            "accuracy": 0.8250417362270451,
+            "balanced_accuracy": 0.8225704865523351,
+            "sensitivity": 0.8363533408833522,
+            "specificity": 0.8087876322213181,
+            "youden_j": 0.6451409731046702,
+            "ppv_precision": 0.8627336448598131,
+            "npv": 0.774746687451286,
+            "f1": 0.8493387004025302,
+            "mcc": 0.6412992140352824,
+            "predicted_positive_rate": 0.5716193656093489,
+            "tn_fp_fn_tp": [
+              994,
+              235,
+              289,
+              1477
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.8439202308654785,
+            "accuracy": 0.7959933222036728,
+            "balanced_accuracy": 0.8054848061245459,
+            "sensitivity": 0.7525481313703284,
+            "specificity": 0.8584214808787632,
+            "youden_j": 0.6109696122490917,
+            "ppv_precision": 0.8842315369261478,
+            "npv": 0.7071045576407506,
+            "f1": 0.8130926888956868,
+            "mcc": 0.6010726947769547,
+            "predicted_positive_rate": 0.5018363939899833,
+            "tn_fp_fn_tp": [
+              1055,
+              174,
+              437,
+              1329
+            ]
+          },
+          "spec_ge_0.80": {
+            "threshold": 0.7471876740455627,
+            "accuracy": 0.8257095158597663,
+            "balanced_accuracy": 0.8228893197334701,
+            "sensitivity": 0.8386183465458663,
+            "specificity": 0.807160292921074,
+            "youden_j": 0.6457786394669403,
+            "ppv_precision": 0.8620488940628638,
+            "npv": 0.7768206734534064,
+            "f1": 0.8501722158438576,
+            "mcc": 0.6423148138627114,
+            "predicted_positive_rate": 0.5736227045075125,
+            "tn_fp_fn_tp": [
+              992,
+              237,
+              285,
+              1481
+            ]
+          },
+          "sens_ge_0.85": {
+            "threshold": 0.7122330665588379,
+            "accuracy": 0.8317195325542571,
+            "balanced_accuracy": 0.8251402727774517,
+            "sensitivity": 0.8618346545866364,
+            "specificity": 0.7884458909682669,
+            "youden_j": 0.6502805455549034,
+            "ppv_precision": 0.8540965207631874,
+            "npv": 0.798845836768343,
+            "f1": 0.8579481397970687,
+            "mcc": 0.6516100923646811,
+            "predicted_positive_rate": 0.594991652754591,
+            "tn_fp_fn_tp": [
+              969,
+              260,
+              244,
+              1522
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 1628,
+          "roc_auc_ci95": [
+            0.8634,
+            0.9027
+          ],
+          "pr_auc_ci95": [
+            0.8603,
+            0.9126
+          ],
+          "brier_ci95": [
+            0.1132,
+            0.1439
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.7873,
+                0.8307
+              ],
+              "sensitivity": [
+                0.9119,
+                0.9474
+              ],
+              "specificity": [
+                0.6422,
+                0.7285
+              ],
+              "youden_j": [
+                0.5747,
+                0.6615
+              ],
+              "mcc": [
+                0.609,
+                0.6893
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.7986,
+                0.843
+              ],
+              "sensitivity": [
+                0.8062,
+                0.8648
+              ],
+              "specificity": [
+                0.7741,
+                0.8387
+              ],
+              "youden_j": [
+                0.5972,
+                0.6861
+              ],
+              "mcc": [
+                0.5935,
+                0.6815
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.783,
+                0.8265
+              ],
+              "sensitivity": [
+                0.7165,
+                0.786
+              ],
+              "specificity": [
+                0.8264,
+                0.8853
+              ],
+              "youden_j": [
+                0.5661,
+                0.653
+              ],
+              "mcc": [
+                0.5582,
+                0.6401
+              ]
+            }
+          }
+        }
+      },
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.7518613934516907,
+        "safety_focused": 0.8439202308654785,
+        "safety_focused_rule": "CNS-conservative high-specificity threshold (Calibration Specificity >= 0.85, max Sensitivity)",
+        "spec_ge_0.80": 0.7471876740455627,
+        "sens_ge_0.85": 0.7122330665588379
+      },
+      "predictions_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\curated\\external_bbb_martins_predictions.tsv",
+      "elapsed_seconds": 17.46
+    },
+    "hERG": {
+      "endpoint": "hERG",
+      "curation": {
+        "source_name": "ChEMBL 37 human hERG (CHEMBL240) exact IC50 (assay_type B/F, nM, no validity flags)",
+        "source_file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\chembl_herg_ic50_raw.jsonl",
+        "source_sha256": "13a1c773814a8107c925ebabc187026983326df5cf401aeacedf3985dd7e7cde",
+        "label_definition": "Blocker (1): IC50 <= 10 uM (10,000 nM, pIC50 >= 5.0); Non-blocker (0): IC50 > 10 uM (pIC50 < 5.0), matching TDC hERG / Karim et al. (2021) 10 uM cutoff. Parents with measurements straddling 10 uM excluded.",
+        "curation_counts": {
+          "raw_api_records": 19130,
+          "excluded_assay_type": 2695,
+          "excluded_non_exact_relation": 5990,
+          "excluded_tdc_parent_duplicate": 456,
+          "excluded_validity_flag": 263,
+          "excluded_non_nM_units": 9,
+          "excluded_invalid_smiles": 2,
+          "collapsed_duplicate_records": 1454,
+          "excluded_label_conflict_parents": 102,
+          "final_unique_parents": 7989,
+          "final_positive": 5478,
+          "final_negative": 2511,
+          "final_unique_cyclic_scaffolds": 4107
+        }
+      },
+      "sufficiency_check": {
+        "sufficient_for_threshold_calibration": true,
+        "criteria": {
+          "min_total": 400,
+          "min_class_per_split": 50,
+          "min_cyclic_scaffolds": 100
+        },
+        "actual": {
+          "total": 7989,
+          "unique_cyclic_scaffolds": 4107,
+          "calibration_total": 3995,
+          "calibration_pos": 2739,
+          "calibration_neg": 1256,
+          "calibration_prevalence": 0.6856,
+          "lockbox_total": 3994,
+          "lockbox_pos": 2739,
+          "lockbox_neg": 1255,
+          "lockbox_prevalence": 0.6858,
+          "in_other_tdc_task_train_count": 45
+        }
+      },
+      "calibration_metrics": {
+        "roc_auc": 0.6790469637670543,
+        "pr_auc_ap": 0.8163667347698227,
+        "prevalence_baseline": 0.6856070087609512,
+        "brier_raw": 0.22602463563502498,
+        "ece_10bin_raw": 0.15847455261832333,
+        "mean_pred_prob": 0.8353529793729024,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.6936170212765957,
+            "balanced_accuracy": 0.5358017187452764,
+            "sensitivity": 0.9609346476816356,
+            "specificity": 0.1106687898089172,
+            "youden_j": 0.07160343749055276,
+            "ppv_precision": 0.7020538810349427,
+            "npv": 0.5650406504065041,
+            "f1": 0.8113440197287299,
+            "mcc": 0.13829275681009517,
+            "predicted_positive_rate": 0.9384230287859825,
+            "tn_fp_fn_tp": [
+              139,
+              1117,
+              107,
+              2632
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.8782287836074829,
+            "accuracy": 0.6367959949937422,
+            "balanced_accuracy": 0.6333870513902744,
+            "sensitivity": 0.642570281124498,
+            "specificity": 0.6242038216560509,
+            "youden_j": 0.2667741027805488,
+            "ppv_precision": 0.7885304659498208,
+            "npv": 0.4446965399886557,
+            "f1": 0.7081070207201771,
+            "mcc": 0.2494372170575811,
+            "predicted_positive_rate": 0.5586983729662077,
+            "tn_fp_fn_tp": [
+              784,
+              472,
+              979,
+              1760
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.7394779920578003,
+            "accuracy": 0.6878598247809762,
+            "balanced_accuracy": 0.5919545291763464,
+            "sensitivity": 0.8503103322380431,
+            "specificity": 0.3335987261146497,
+            "youden_j": 0.18390905835269278,
+            "ppv_precision": 0.7356285533796588,
+            "npv": 0.5054282267792521,
+            "f1": 0.7888230313293819,
+            "mcc": 0.21055290415607522,
+            "predicted_positive_rate": 0.7924906132665832,
+            "tn_fp_fn_tp": [
+              419,
+              837,
+              410,
+              2329
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.788927435874939,
+            "accuracy": 0.6755944931163955,
+            "balanced_accuracy": 0.6019772488913384,
+            "sensitivity": 0.8002920774005111,
+            "specificity": 0.4036624203821656,
+            "youden_j": 0.20395449778267682,
+            "ppv_precision": 0.745324719483169,
+            "npv": 0.4810246679316888,
+            "f1": 0.7718309859154929,
+            "mcc": 0.21486036310500328,
+            "predicted_positive_rate": 0.7361702127659574,
+            "tn_fp_fn_tp": [
+              507,
+              749,
+              547,
+              2192
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.6573692560195923,
+            "accuracy": 0.6916145181476846,
+            "balanced_accuracy": 0.5683967776142207,
+            "sensitivity": 0.9003285870755751,
+            "specificity": 0.23646496815286625,
+            "youden_j": 0.1367935552284414,
+            "ppv_precision": 0.72,
+            "npv": 0.5210526315789473,
+            "f1": 0.8001297858533419,
+            "mcc": 0.18158867385069985,
+            "predicted_positive_rate": 0.8573216520650814,
+            "tn_fp_fn_tp": [
+              297,
+              959,
+              273,
+              2466
+            ]
+          }
+        }
+      },
+      "lockbox_metrics": {
+        "roc_auc": 0.6451380312994099,
+        "pr_auc_ap": 0.790430193098738,
+        "prevalence_baseline": 0.685778668002003,
+        "brier_raw": 0.2350396096612082,
+        "log_loss_raw": 0.7393846529520973,
+        "ece_10bin_raw": 0.1738035619831571,
+        "mean_pred_prob": 0.8261391325831846,
+        "brier_platt_calibrated": 0.20623288484374638,
+        "ece_10bin_platt_calibrated": 0.034202760975322676,
+        "strict_no_other_tdc_lockbox_n": 3972,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.6441515062454077,
+        "subgroup_diagnostics": {
+          "clean_margin_le1uM_vs_gt10uM": {
+            "n": 2063,
+            "pos": 808,
+            "neg": 1255,
+            "roc_auc": 0.6681363654293717,
+            "pr_auc_ap": 0.59061808086011
+          }
+        },
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.6825237856785178,
+            "balanced_accuracy": 0.5330275829867823,
+            "sensitivity": 0.9353778751369113,
+            "specificity": 0.1306772908366534,
+            "youden_j": 0.06605516597356464,
+            "ppv_precision": 0.7013413632630714,
+            "npv": 0.4809384164222874,
+            "f1": 0.8016270337922403,
+            "mcc": 0.10972930830339349,
+            "predicted_positive_rate": 0.914621932899349,
+            "tn_fp_fn_tp": [
+              164,
+              1091,
+              177,
+              2562
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.8782287836074829,
+            "accuracy": 0.6176765147721582,
+            "balanced_accuracy": 0.6051170273269827,
+            "sensitivity": 0.6389193136181088,
+            "specificity": 0.5713147410358566,
+            "youden_j": 0.21023405465396539,
+            "ppv_precision": 0.7648601398601399,
+            "npv": 0.42028135990621335,
+            "f1": 0.696240302367217,
+            "mcc": 0.19728925003810172,
+            "predicted_positive_rate": 0.5728592889334001,
+            "tn_fp_fn_tp": [
+              717,
+              538,
+              989,
+              1750
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.7394779920578003,
+            "accuracy": 0.6652478718077116,
+            "balanced_accuracy": 0.572885238891095,
+            "sensitivity": 0.8214676889375685,
+            "specificity": 0.3243027888446215,
+            "youden_j": 0.14577047778219,
+            "ppv_precision": 0.7262750161394448,
+            "npv": 0.45424107142857145,
+            "f1": 0.7709439780709268,
+            "mcc": 0.1622156476181055,
+            "predicted_positive_rate": 0.7756634952428643,
+            "tn_fp_fn_tp": [
+              407,
+              848,
+              489,
+              2250
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.788927435874939,
+            "accuracy": 0.6622433650475713,
+            "balanced_accuracy": 0.5914170263087846,
+            "sensitivity": 0.7820372398685652,
+            "specificity": 0.400796812749004,
+            "youden_j": 0.18283405261756913,
+            "ppv_precision": 0.7401520387007602,
+            "npv": 0.4572727272727273,
+            "f1": 0.7605183738682763,
+            "mcc": 0.1899893945724547,
+            "predicted_positive_rate": 0.7245868803204807,
+            "tn_fp_fn_tp": [
+              503,
+              752,
+              597,
+              2142
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.6573692560195923,
+            "accuracy": 0.671256885327992,
+            "balanced_accuracy": 0.5558964579796913,
+            "sensitivity": 0.8663745892661555,
+            "specificity": 0.24541832669322708,
+            "youden_j": 0.11179291595938268,
+            "ppv_precision": 0.7147590361445784,
+            "npv": 0.456973293768546,
+            "f1": 0.7832975738570721,
+            "mcc": 0.13855850001168055,
+            "predicted_positive_rate": 0.8312468703054582,
+            "tn_fp_fn_tp": [
+              308,
+              947,
+              366,
+              2373
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 2053,
+          "roc_auc_ci95": [
+            0.6016,
+            0.6854
+          ],
+          "pr_auc_ci95": [
+            0.761,
+            0.8222
+          ],
+          "brier_ci95": [
+            0.2175,
+            0.2503
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.5043,
+                0.5627
+              ],
+              "sensitivity": [
+                0.8954,
+                0.9655
+              ],
+              "specificity": [
+                0.0903,
+                0.1807
+              ],
+              "youden_j": [
+                0.0086,
+                0.1254
+              ],
+              "mcc": [
+                0.0146,
+                0.2137
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.5759,
+                0.6345
+              ],
+              "sensitivity": [
+                0.5924,
+                0.685
+              ],
+              "specificity": [
+                0.524,
+                0.6168
+              ],
+              "youden_j": [
+                0.1518,
+                0.2691
+              ],
+              "mcc": [
+                0.1398,
+                0.2551
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.5387,
+                0.6067
+              ],
+              "sensitivity": [
+                0.7688,
+                0.8658
+              ],
+              "specificity": [
+                0.2802,
+                0.3731
+              ],
+              "youden_j": [
+                0.0773,
+                0.2135
+              ],
+              "mcc": [
+                0.0836,
+                0.2431
+              ]
+            }
+          }
+        }
+      },
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.8782287836074829,
+        "safety_focused": 0.7394779920578003,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.788927435874939,
+        "sens_ge_0.90": 0.6573692560195923
+      },
+      "predictions_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\curated\\external_herg_predictions.tsv",
+      "elapsed_seconds": 17.19
+    },
+    "DILI": {
+      "endpoint": "DILI",
+      "curation": {
+        "source_name": "FDA DILIst (Thakkar et al., 2020, Drug Discov. Today; curated SMILES via tlee23-ic/GNN_DILI)",
+        "source_file": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\dilist_cleaned.csv",
+        "source_sha256": "bbf678049a8e057aa0973dc9ba9a9bb7641e9a2d4664eb83be6409a1b2e8b8f3",
+        "cross_check_goldstandard_1111": {
+          "overlap_parents": 501,
+          "label_agreement": 495,
+          "agreement_rate": 0.988
+        },
+        "label_definition": "DILI-positive (1) vs DILI-negative (0) binary human hepatotoxicity classification from FDA NCTR DILIst.",
+        "curation_counts": {
+          "raw_records": 1167,
+          "excluded_tdc_parent_duplicate": 411,
+          "collapsed_duplicate_records": 15,
+          "excluded_label_conflict_parents": 1,
+          "final_unique_parents": 739,
+          "final_positive": 479,
+          "final_negative": 260,
+          "final_unique_cyclic_scaffolds": 512
+        }
+      },
+      "sufficiency_check": {
+        "sufficient_for_threshold_calibration": true,
+        "criteria": {
+          "min_total": 400,
+          "min_class_per_split": 50,
+          "min_cyclic_scaffolds": 100
+        },
+        "actual": {
+          "total": 739,
+          "unique_cyclic_scaffolds": 512,
+          "calibration_total": 370,
+          "calibration_pos": 239,
+          "calibration_neg": 131,
+          "calibration_prevalence": 0.6459,
+          "lockbox_total": 369,
+          "lockbox_pos": 240,
+          "lockbox_neg": 129,
+          "lockbox_prevalence": 0.6504,
+          "in_other_tdc_task_train_count": 267
+        }
+      },
+      "calibration_metrics": {
+        "roc_auc": 0.5538663004247979,
+        "pr_auc_ap": 0.6702165055813685,
+        "prevalence_baseline": 0.6459459459459459,
+        "brier_raw": 0.35244514677914185,
+        "ece_10bin_raw": 0.3388663368571879,
+        "mean_pred_prob": 0.49398572290664317,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.5135135135135135,
+            "balanced_accuracy": 0.5251205723593855,
+            "sensitivity": 0.48535564853556484,
+            "specificity": 0.5648854961832062,
+            "youden_j": 0.05024114471877095,
+            "ppv_precision": 0.6705202312138728,
+            "npv": 0.3756345177664975,
+            "f1": 0.5631067961165048,
+            "mcc": 0.04815461995469729,
+            "predicted_positive_rate": 0.46756756756756757,
+            "tn_fp_fn_tp": [
+              74,
+              57,
+              123,
+              116
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.05947868898510933,
+            "accuracy": 0.6918918918918919,
+            "balanced_accuracy": 0.5821329330224536,
+            "sensitivity": 0.9581589958158996,
+            "specificity": 0.20610687022900764,
+            "youden_j": 0.16426586604490723,
+            "ppv_precision": 0.6876876876876877,
+            "npv": 0.7297297297297297,
+            "f1": 0.8006993006993007,
+            "mcc": 0.2618538400984423,
+            "predicted_positive_rate": 0.9,
+            "tn_fp_fn_tp": [
+              27,
+              104,
+              10,
+              229
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.11820433288812637,
+            "accuracy": 0.6459459459459459,
+            "balanced_accuracy": 0.5603660289373662,
+            "sensitivity": 0.8535564853556485,
+            "specificity": 0.26717557251908397,
+            "youden_j": 0.1207320578747324,
+            "ppv_precision": 0.68,
+            "npv": 0.5,
+            "f1": 0.7569573283858998,
+            "mcc": 0.14741699500889255,
+            "predicted_positive_rate": 0.8108108108108109,
+            "tn_fp_fn_tp": [
+              35,
+              96,
+              35,
+              204
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.1655806601047516,
+            "accuracy": 0.6405405405405405,
+            "balanced_accuracy": 0.5734293653582037,
+            "sensitivity": 0.803347280334728,
+            "specificity": 0.3435114503816794,
+            "youden_j": 0.14685873071640732,
+            "ppv_precision": 0.6906474820143885,
+            "npv": 0.4891304347826087,
+            "f1": 0.7427466150870407,
+            "mcc": 0.16248678922191462,
+            "predicted_positive_rate": 0.7513513513513513,
+            "tn_fp_fn_tp": [
+              45,
+              86,
+              47,
+              192
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.08181622624397278,
+            "accuracy": 0.6675675675675675,
+            "balanced_accuracy": 0.5702034558753074,
+            "sensitivity": 0.9037656903765691,
+            "specificity": 0.2366412213740458,
+            "youden_j": 0.14040691175061482,
+            "ppv_precision": 0.6835443037974683,
+            "npv": 0.5740740740740741,
+            "f1": 0.7783783783783784,
+            "mcc": 0.19018780414933606,
+            "predicted_positive_rate": 0.8540540540540541,
+            "tn_fp_fn_tp": [
+              31,
+              100,
+              23,
+              216
+            ]
+          }
+        }
+      },
+      "lockbox_metrics": {
+        "roc_auc": 0.5790374677002583,
+        "pr_auc_ap": 0.7008589864687602,
+        "prevalence_baseline": 0.6504065040650406,
+        "brier_raw": 0.3251755809568732,
+        "log_loss_raw": 1.0136673218369556,
+        "ece_10bin_raw": 0.2788611487236683,
+        "mean_pred_prob": 0.5138037574731327,
+        "brier_platt_calibrated": 0.21799209557555682,
+        "ece_10bin_platt_calibrated": 0.054738519894423195,
+        "strict_no_other_tdc_lockbox_n": 236,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.6345589893976991,
+        "subgroup_diagnostics": {},
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.5528455284552846,
+            "balanced_accuracy": 0.5522771317829458,
+            "sensitivity": 0.5541666666666667,
+            "specificity": 0.5503875968992248,
+            "youden_j": 0.10455426356589159,
+            "ppv_precision": 0.6963350785340314,
+            "npv": 0.398876404494382,
+            "f1": 0.617169373549884,
+            "mcc": 0.09977357611638535,
+            "predicted_positive_rate": 0.5176151761517616,
+            "tn_fp_fn_tp": [
+              71,
+              58,
+              107,
+              133
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.05947868898510933,
+            "accuracy": 0.6775067750677507,
+            "balanced_accuracy": 0.5602713178294574,
+            "sensitivity": 0.95,
+            "specificity": 0.17054263565891473,
+            "youden_j": 0.12054263565891477,
+            "ppv_precision": 0.6805970149253732,
+            "npv": 0.6470588235294118,
+            "f1": 0.7930434782608695,
+            "mcc": 0.1987372596076824,
+            "predicted_positive_rate": 0.907859078590786,
+            "tn_fp_fn_tp": [
+              22,
+              107,
+              12,
+              228
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.11820433288812637,
+            "accuracy": 0.6178861788617886,
+            "balanced_accuracy": 0.5251937984496124,
+            "sensitivity": 0.8333333333333334,
+            "specificity": 0.21705426356589147,
+            "youden_j": 0.050387596899224896,
+            "ppv_precision": 0.6644518272425249,
+            "npv": 0.4117647058823529,
+            "f1": 0.7393715341959335,
+            "mcc": 0.061970702337094424,
+            "predicted_positive_rate": 0.8157181571815718,
+            "tn_fp_fn_tp": [
+              28,
+              101,
+              40,
+              200
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.1655806601047516,
+            "accuracy": 0.5989159891598916,
+            "balanced_accuracy": 0.5285368217054264,
+            "sensitivity": 0.7625,
+            "specificity": 0.29457364341085274,
+            "youden_j": 0.05707364341085275,
+            "ppv_precision": 0.6678832116788321,
+            "npv": 0.4,
+            "f1": 0.7120622568093385,
+            "mcc": 0.06224421432503664,
+            "predicted_positive_rate": 0.7425474254742548,
+            "tn_fp_fn_tp": [
+              38,
+              91,
+              57,
+              183
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.08181622624397278,
+            "accuracy": 0.6449864498644986,
+            "balanced_accuracy": 0.5424418604651162,
+            "sensitivity": 0.8833333333333333,
+            "specificity": 0.20155038759689922,
+            "youden_j": 0.08488372093023244,
+            "ppv_precision": 0.6730158730158731,
+            "npv": 0.48148148148148145,
+            "f1": 0.7639639639639639,
+            "mcc": 0.11451772929818618,
+            "predicted_positive_rate": 0.8536585365853658,
+            "tn_fp_fn_tp": [
+              26,
+              103,
+              28,
+              212
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 280,
+          "roc_auc_ci95": [
+            0.518,
+            0.6441
+          ],
+          "pr_auc_ci95": [
+            0.6398,
+            0.7746
+          ],
+          "brier_ci95": [
+            0.2888,
+            0.3615
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.4947,
+                0.6081
+              ],
+              "sensitivity": [
+                0.4751,
+                0.6292
+              ],
+              "specificity": [
+                0.4407,
+                0.6542
+              ],
+              "youden_j": [
+                -0.0106,
+                0.2162
+              ],
+              "mcc": [
+                -0.0102,
+                0.2085
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.5272,
+                0.5963
+              ],
+              "sensitivity": [
+                0.9159,
+                0.9761
+              ],
+              "specificity": [
+                0.1052,
+                0.2381
+              ],
+              "youden_j": [
+                0.0545,
+                0.1927
+              ],
+              "mcc": [
+                0.0929,
+                0.298
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.4808,
+                0.5695
+              ],
+              "sensitivity": [
+                0.774,
+                0.8867
+              ],
+              "specificity": [
+                0.1457,
+                0.2908
+              ],
+              "youden_j": [
+                -0.0384,
+                0.139
+              ],
+              "mcc": [
+                -0.0472,
+                0.1684
+              ]
+            }
+          }
+        }
+      },
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.05947868898510933,
+        "safety_focused": 0.11820433288812637,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.1655806601047516,
+        "sens_ge_0.90": 0.08181622624397278
+      },
+      "predictions_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\curated\\external_dili_predictions.tsv",
+      "elapsed_seconds": 9.18
+    },
+    "AMES": {
+      "endpoint": "AMES",
+      "curation": {
+        "source_name": "OECD QSAR Toolbox Regulatory Ames Databases (ISSSTY, MHLW, EFSAP, OASIS; curated in Lui et al., 2023, Chem. Res. Toxicol.)",
+        "source_files": {
+          "ISSSTY": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\gmtames_ISSSTY.csv",
+          "MHLW": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\gmtames_MHLW.csv",
+          "EFSAP": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\gmtames_EFSAP.csv",
+          "OASIS": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\raw\\gmtames_OASIS.csv"
+        },
+        "source_sha256": {
+          "ISSSTY": "f6196d9c91642784a2e15882667f341e8bba084a5ffb80c81d1ddd5cca45b90d",
+          "MHLW": "4e609758bce779fd33cab6435e4a04ccac58f6cc299996654478d56670a7f704",
+          "EFSAP": "27c828b3fb2e3ca3a19c99ea34141ea12619999fdb911fdc94e054b407105cec",
+          "OASIS": "2778c4d62a46a36ede21a85bbf914dba8504b55c9c3102cd20197e33ed1510b7"
+        },
+        "label_definition": "OECD TG 471 Salmonella typhimurium aggregation: Positive (1) if >=1 strain clearly Positive with no same-strain conflict; Negative (0) if 0 positive strains AND >=2 distinct Salmonella strains clearly Negative; Equivocal/Inconclusive and same-strain conflicts excluded.",
+        "curation_counts": {
+          "raw_records_ISSSTY": 39226,
+          "raw_records_total": 76997,
+          "excluded_tdc_parent_duplicate": 45965,
+          "flagged_ambiguous_overall_records": 890,
+          "excluded_invalid_smiles": 1415,
+          "excluded_non_salmonella": 5208,
+          "flagged_ambiguous_value_records": 99,
+          "raw_records_MHLW": 2505,
+          "raw_records_EFSAP": 9907,
+          "raw_records_OASIS": 25359,
+          "excluded_ambiguous_parents": 103,
+          "excluded_same_strain_conflict_parents": 334,
+          "excluded_single_strain_negative_only": 172,
+          "final_unique_parents": 2335,
+          "final_positive": 712,
+          "final_negative": 1623,
+          "final_unique_cyclic_scaffolds": 1020
+        }
+      },
+      "sufficiency_check": {
+        "sufficient_for_threshold_calibration": true,
+        "criteria": {
+          "min_total": 400,
+          "min_class_per_split": 50,
+          "min_cyclic_scaffolds": 100
+        },
+        "actual": {
+          "total": 2335,
+          "unique_cyclic_scaffolds": 1020,
+          "calibration_total": 1168,
+          "calibration_pos": 356,
+          "calibration_neg": 812,
+          "calibration_prevalence": 0.3048,
+          "lockbox_total": 1167,
+          "lockbox_pos": 356,
+          "lockbox_neg": 811,
+          "lockbox_prevalence": 0.3051,
+          "in_other_tdc_task_train_count": 70
+        }
+      },
+      "calibration_metrics": {
+        "roc_auc": 0.9026713068024576,
+        "pr_auc_ap": 0.8229867076638545,
+        "prevalence_baseline": 0.3047945205479452,
+        "brier_raw": 0.1251040305854868,
+        "ece_10bin_raw": 0.11342440337228576,
+        "mean_pred_prob": 0.41821892392023097,
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8253424657534246,
+            "balanced_accuracy": 0.8286378480101844,
+            "sensitivity": 0.8370786516853933,
+            "specificity": 0.8201970443349754,
+            "youden_j": 0.6572756960203687,
+            "ppv_precision": 0.6711711711711712,
+            "npv": 0.919889502762431,
+            "f1": 0.745,
+            "mcc": 0.6232895120648,
+            "predicted_positive_rate": 0.3801369863013699,
+            "tn_fp_fn_tp": [
+              666,
+              146,
+              58,
+              298
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.6109269261360168,
+            "accuracy": 0.8587328767123288,
+            "balanced_accuracy": 0.8360892787955941,
+            "sensitivity": 0.7780898876404494,
+            "specificity": 0.8940886699507389,
+            "youden_j": 0.6721785575911883,
+            "ppv_precision": 0.7630853994490359,
+            "npv": 0.901863354037267,
+            "f1": 0.7705146036161336,
+            "mcc": 0.6685538826381024,
+            "predicted_positive_rate": 0.3107876712328767,
+            "tn_fp_fn_tp": [
+              726,
+              86,
+              79,
+              277
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.48056650161743164,
+            "accuracy": 0.8167808219178082,
+            "balanced_accuracy": 0.8264238667183262,
+            "sensitivity": 0.851123595505618,
+            "specificity": 0.8017241379310345,
+            "youden_j": 0.6528477334366525,
+            "ppv_precision": 0.6530172413793104,
+            "npv": 0.9247159090909091,
+            "f1": 0.7390243902439024,
+            "mcc": 0.6141431248623559,
+            "predicted_positive_rate": 0.3972602739726027,
+            "tn_fp_fn_tp": [
+              651,
+              161,
+              53,
+              303
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.5612576603889465,
+            "accuracy": 0.8450342465753424,
+            "balanced_accuracy": 0.8325469087286212,
+            "sensitivity": 0.800561797752809,
+            "specificity": 0.8645320197044335,
+            "youden_j": 0.6650938174572425,
+            "ppv_precision": 0.7215189873417721,
+            "npv": 0.908150064683053,
+            "f1": 0.758988015978695,
+            "mcc": 0.6471390836179454,
+            "predicted_positive_rate": 0.3381849315068493,
+            "tn_fp_fn_tp": [
+              702,
+              110,
+              71,
+              285
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.359337717294693,
+            "accuracy": 0.7662671232876712,
+            "balanced_accuracy": 0.8042909724912825,
+            "sensitivity": 0.901685393258427,
+            "specificity": 0.7068965517241379,
+            "youden_j": 0.6085819449825649,
+            "ppv_precision": 0.5742397137745975,
+            "npv": 0.9425287356321839,
+            "f1": 0.7016393442622951,
+            "mcc": 0.5607993830645708,
+            "predicted_positive_rate": 0.4785958904109589,
+            "tn_fp_fn_tp": [
+              574,
+              238,
+              35,
+              321
+            ]
+          }
+        }
+      },
+      "lockbox_metrics": {
+        "roc_auc": 0.9174171157815986,
+        "pr_auc_ap": 0.8557749857016852,
+        "prevalence_baseline": 0.3050556983718937,
+        "brier_raw": 0.1187039763453035,
+        "log_loss_raw": 0.38193649755218234,
+        "ece_10bin_raw": 0.11432653232486584,
+        "mean_pred_prob": 0.41938223069675956,
+        "brier_platt_calibrated": 0.0977425719197958,
+        "ece_10bin_platt_calibrated": 0.03765836992270276,
+        "strict_no_other_tdc_lockbox_n": 1128,
+        "strict_no_other_tdc_lockbox_roc_auc": 0.9159452492785828,
+        "subgroup_diagnostics": {},
+        "by_threshold": {
+          "default_0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.8209083119108826,
+            "balanced_accuracy": 0.8309601823244988,
+            "sensitivity": 0.8567415730337079,
+            "specificity": 0.8051787916152897,
+            "youden_j": 0.6619203646489975,
+            "ppv_precision": 0.6587473002159827,
+            "npv": 0.9275568181818182,
+            "f1": 0.7448107448107448,
+            "mcc": 0.622965998947841,
+            "predicted_positive_rate": 0.3967437874892888,
+            "tn_fp_fn_tp": [
+              653,
+              158,
+              51,
+              305
+            ]
+          },
+          "youden_j": {
+            "threshold": 0.6109269261360168,
+            "accuracy": 0.8680377035132819,
+            "balanced_accuracy": 0.8514734202468862,
+            "sensitivity": 0.8089887640449438,
+            "specificity": 0.8939580764488286,
+            "youden_j": 0.7029468404937724,
+            "ppv_precision": 0.7700534759358288,
+            "npv": 0.914249684741488,
+            "f1": 0.7890410958904109,
+            "mcc": 0.6935623582187994,
+            "predicted_positive_rate": 0.32047986289631536,
+            "tn_fp_fn_tp": [
+              725,
+              86,
+              68,
+              288
+            ]
+          },
+          "safety_focused": {
+            "threshold": 0.48056650161743164,
+            "accuracy": 0.818337617823479,
+            "balanced_accuracy": 0.831474528602502,
+            "sensitivity": 0.8651685393258427,
+            "specificity": 0.7977805178791615,
+            "youden_j": 0.6629490572050041,
+            "ppv_precision": 0.652542372881356,
+            "npv": 0.9309352517985612,
+            "f1": 0.7439613526570048,
+            "mcc": 0.621945287932762,
+            "predicted_positive_rate": 0.40445586975149955,
+            "tn_fp_fn_tp": [
+              647,
+              164,
+              48,
+              308
+            ]
+          },
+          "sens_ge_0.80": {
+            "threshold": 0.5612576603889465,
+            "accuracy": 0.8551842330762639,
+            "balanced_accuracy": 0.849317322212832,
+            "sensitivity": 0.8342696629213483,
+            "specificity": 0.8643649815043156,
+            "youden_j": 0.6986346444256639,
+            "ppv_precision": 0.7297297297297297,
+            "npv": 0.9223684210526316,
+            "f1": 0.7785058977719528,
+            "mcc": 0.674965450747272,
+            "predicted_positive_rate": 0.34875749785775495,
+            "tn_fp_fn_tp": [
+              701,
+              110,
+              59,
+              297
+            ]
+          },
+          "sens_ge_0.90": {
+            "threshold": 0.359337717294693,
+            "accuracy": 0.779777206512425,
+            "balanced_accuracy": 0.8179144903642334,
+            "sensitivity": 0.9157303370786517,
+            "specificity": 0.720098643649815,
+            "youden_j": 0.6358289807284667,
+            "ppv_precision": 0.5895117540687161,
+            "npv": 0.9511400651465798,
+            "f1": 0.7172717271727173,
+            "mcc": 0.5863122846578032,
+            "predicted_positive_rate": 0.47386461011139674,
+            "tn_fp_fn_tp": [
+              584,
+              227,
+              30,
+              326
+            ]
+          }
+        },
+        "bootstrap_95ci": {
+          "n_bootstrap_valid": 1000,
+          "n_scaffold_clusters": 704,
+          "roc_auc_ci95": [
+            0.8931,
+            0.9387
+          ],
+          "pr_auc_ci95": [
+            0.7963,
+            0.901
+          ],
+          "brier_ci95": [
+            0.104,
+            0.134
+          ],
+          "by_threshold_ci95": {
+            "default_0.5": {
+              "balanced_accuracy": [
+                0.8007,
+                0.8572
+              ],
+              "sensitivity": [
+                0.8086,
+                0.8991
+              ],
+              "specificity": [
+                0.766,
+                0.8425
+              ],
+              "youden_j": [
+                0.6014,
+                0.7144
+              ],
+              "mcc": [
+                0.5577,
+                0.6763
+              ]
+            },
+            "youden_j": {
+              "balanced_accuracy": [
+                0.8247,
+                0.8769
+              ],
+              "sensitivity": [
+                0.7555,
+                0.8567
+              ],
+              "specificity": [
+                0.8662,
+                0.919
+              ],
+              "youden_j": [
+                0.6494,
+                0.7539
+              ],
+              "mcc": [
+                0.639,
+                0.7416
+              ]
+            },
+            "safety_focused": {
+              "balanced_accuracy": [
+                0.8017,
+                0.8562
+              ],
+              "sensitivity": [
+                0.8209,
+                0.9049
+              ],
+              "specificity": [
+                0.7591,
+                0.8357
+              ],
+              "youden_j": [
+                0.6033,
+                0.7123
+              ],
+              "mcc": [
+                0.5603,
+                0.6723
+              ]
+            }
+          }
+        }
+      },
+      "selected_thresholds": {
+        "default_0.5": 0.5,
+        "youden_j": 0.6109269261360168,
+        "safety_focused": 0.48056650161743164,
+        "safety_focused_rule": "Toxicity safety-focused high-sensitivity threshold (Calibration Sensitivity >= 0.85, max Specificity)",
+        "sens_ge_0.80": 0.5612576603889465,
+        "sens_ge_0.90": 0.359337717294693
+      },
+      "predictions_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\admet_external_validation\\curated\\external_ames_predictions.tsv",
+      "elapsed_seconds": 19.69
+    }
+  }
+}

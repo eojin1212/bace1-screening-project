@@ -1,0 +1,20 @@
+run_type = "transfer_learning"
+device = "cuda:0"
+tb_logdir = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/pilots/trackC_denovo/tb_tl"
+json_out_config = "{{REPO_ROOT}}/experiment/reinvent4_expansion/configs/pilots/trackC_tl_resolved.json"
+
+[parameters]
+num_epochs = 6
+save_every_n_epochs = 6
+batch_size = 32
+sample_batch_size = 100
+num_refs = 0
+tb_isim = false
+shuffle_each_epoch = true
+randomize_smiles = true
+standardize_smiles = true
+isomeric_smiles = false
+input_model_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/priors/reinvent.prior"
+output_model_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/runs/pilots/trackC_denovo/tl_bace1_pilot.model"
+smiles_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/inputs/trackC_tl_train.smi"
+validation_smiles_file = "{{REPO_ROOT}}/experiment/reinvent4_expansion/inputs/trackC_tl_val.smi"

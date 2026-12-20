@@ -1,0 +1,313 @@
+{
+  "completed_utc": "2026-12-13T13:20:39Z",
+  "source_file": {
+    "path": "C:\\Users\\DS\\deep-learning\\experiment\\bace_admet_full_predictions.tsv.gz",
+    "sha256": "553640adf0926931a3f4b14ee9b28457ea3dd0e018695a190748146c7784517b",
+    "rows": 419865,
+    "unmodified": true
+  },
+  "docking_executed": false,
+  "criteria_final": {
+    "mandatory_all_qualified": {
+      "BBB_Martins_min_exact": 0.7518613934516907,
+      "AMES_max_exclusive_exact": 0.48056650161743164,
+      "PAINS_alert_eq": 0,
+      "NIH_alert_eq": 0,
+      "Solubility_AqSolDB_min": -5.0,
+      "molecular_weight_max": 500.0,
+      "tpsa_max": 90.0,
+      "hydrogen_bond_donors_max": 3,
+      "logP_max": 5.0
+    },
+    "tier1_additional_criteria": {
+      "hERG_max_exclusive_exact": 0.7394779920578003,
+      "BRENK_alert_eq": 0,
+      "QED_min": 0.5,
+      "Caco2_Wang_min_log10_cm_per_s": -5.15
+    },
+    "demoted_to_auxiliary": [
+      "ClinTox (unvalidated 0.5 cutoff; preserved as raw score, DrugBank percentile, and 0.3/0.7 tier)",
+      "HIA_Hou (unvalidated 0.5 cutoff & 0 compounds fail after mandatory CNS filter; preserved as auxiliary)",
+      "CNS_MPO_5 (5-parameter proxy missing pKa, designed as continuous score not hard cutoff; preserved as cns_mpo_5)"
+    ],
+    "warning_only_excluded_from_filtering": [
+      "DILI (Lockbox ROC-AUC 0.579 [95% CI 0.518-0.644], PR-AUC 0.701 [0.640-0.775] overlapping prevalence 0.650, default 0.5 & safety 0.118 Youden J/MCC 95% CIs include 0)",
+      "VDss_Lombardo (TDC R^2=-1.211), Half_Life_Obach (TDC R^2=-2.386), Clearance_Hepatocyte_AZ (0.264), Clearance_Microsome_AZ (0.277)",
+      "Tox21 12 endpoints (annotated as warning_tox21_ge05_count)"
+    ]
+  },
+  "revision_comparison": {
+    "before_revision_proposal2": {
+      "total_qualified_tier1_plus_tier2": 13107,
+      "total_qualified_scaffolds": 8275,
+      "tier1_count": 3431,
+      "tier1_scaffolds": 2371,
+      "tier2_only_count": 9676,
+      "tier2_only_scaffolds": 6307,
+      "criteria_notes": "Included uncalibrated ClinTox<0.5 & HIA>=0.5 in Mandatory; included proxy CNS_MPO_5>=3.5 in Tier 1"
+    },
+    "after_revision_final": {
+      "total_qualified_tier1_plus_tier2": 21724,
+      "total_qualified_scaffolds": 13436,
+      "tier1_count": 4367,
+      "tier1_scaffolds": 2912,
+      "tier2_only_count": 17357,
+      "tier2_only_scaffolds": 10943,
+      "criteria_notes": "ClinTox, HIA_Hou, and CNS_MPO_5 demoted to auxiliary annotations; Caco2_Wang unit corrected to log10(cm/s)"
+    },
+    "stepwise_demotion_effect": {
+      "demote_HIA_ge_0_5_alone_delta_qualified": 0,
+      "demote_ClinTox_lt_0_5_delta_qualified": 8617,
+      "tier1_after_demoting_ClinTox_HIA_keeping_MPO5_ge_3_5": 3485,
+      "tier1_after_demoting_MPO5_ge_3_5_final": 4367
+    }
+  },
+  "mandatory_funnel": [
+    {
+      "step": "0. Starting ADMET-AI pool (2-of-3, non-benchmark)",
+      "individual_count": 419865,
+      "individual_pct": 100.0,
+      "cumulative_count": 419865,
+      "cumulative_pct": 100.0,
+      "step_retention_pct": 100.0,
+      "unique_cyclic_scaffolds": 176778,
+      "gat_active_count": 325912,
+      "votes_3_of_3_count": 224762
+    },
+    {
+      "step": "1. + BBB_Martins >= 0.7518613934516907 (external Youden J)",
+      "individual_count": 104627,
+      "individual_pct": 24.92,
+      "cumulative_count": 104627,
+      "cumulative_pct": 24.92,
+      "step_retention_pct": 24.92,
+      "unique_cyclic_scaffolds": 54237,
+      "gat_active_count": 81602,
+      "votes_3_of_3_count": 43542
+    },
+    {
+      "step": "2. + AMES < 0.48056650161743164 (external Safety Sens>=0.85)",
+      "individual_count": 306965,
+      "individual_pct": 73.11,
+      "cumulative_count": 69034,
+      "cumulative_pct": 16.44,
+      "step_retention_pct": 65.98,
+      "unique_cyclic_scaffolds": 37723,
+      "gat_active_count": 54538,
+      "votes_3_of_3_count": 27414
+    },
+    {
+      "step": "3. + PAINS_alert == 0 & NIH_alert == 0",
+      "individual_count": 369682,
+      "individual_pct": 88.05,
+      "cumulative_count": 65251,
+      "cumulative_pct": 15.54,
+      "step_retention_pct": 94.52,
+      "unique_cyclic_scaffolds": 35795,
+      "gat_active_count": 51760,
+      "votes_3_of_3_count": 26019
+    },
+    {
+      "step": "4. + Solubility_AqSolDB >= -5.0",
+      "individual_count": 266076,
+      "individual_pct": 63.37,
+      "cumulative_count": 43028,
+      "cumulative_pct": 10.25,
+      "step_retention_pct": 65.94,
+      "unique_cyclic_scaffolds": 24912,
+      "gat_active_count": 35256,
+      "votes_3_of_3_count": 17382
+    },
+    {
+      "step": "5. + CNS Physchem (MW<=500, TPSA<=90, HBD<=3, logP<=5.0)",
+      "individual_count": 84263,
+      "individual_pct": 20.07,
+      "cumulative_count": 21724,
+      "cumulative_pct": 5.17,
+      "step_retention_pct": 50.49,
+      "unique_cyclic_scaffolds": 13436,
+      "gat_active_count": 16911,
+      "votes_3_of_3_count": 7386
+    }
+  ],
+  "outputs": {
+    "tier1_gzip_tsv": {
+      "path": "C:\\Users\\DS\\deep-learning\\experiment\\bace_admet_tier1_candidates.tsv.gz",
+      "bytes": 2515466,
+      "sha256": "b15fa880ae92047d8fea8cb13b002dff937e6c70242a22609b44cda2fef985b7",
+      "rows": 4367,
+      "columns": 135,
+      "missing_cells": 0
+    },
+    "tier2_gzip_tsv": {
+      "path": "C:\\Users\\DS\\deep-learning\\experiment\\bace_admet_tier2_candidates.tsv.gz",
+      "bytes": 10144938,
+      "sha256": "e5b6be46e55c2c3646657b17659e10def00e2e26da3890cd7081bc2383a44e64",
+      "rows": 17357,
+      "columns": 135,
+      "missing_cells": 0
+    },
+    "disjoint_verified": true,
+    "total_columns_preserved": 135,
+    "column_breakdown": {
+      "bace1_columns": 15,
+      "admet_ai_columns": 104,
+      "scaffold_column": 1,
+      "tier_platt_auxiliary_warning_columns": 15
+    }
+  },
+  "tier1_profile": {
+    "n_compounds": 4367,
+    "n_cyclic_compounds": 4367,
+    "n_acyclic_compounds": 0,
+    "unique_cyclic_scaffolds": 2912,
+    "scaffold_singleton_fraction": 0.7802,
+    "top10_scaffold_fraction": 0.0355,
+    "gat_active_count": 3212,
+    "votes_3_of_3_count": 1146,
+    "votes_2_of_3_count": 3221,
+    "medians": {
+      "gcn_sigmoid_score": 0.2664,
+      "gat_sigmoid_score": 0.3711,
+      "attentivefp_sigmoid_score": 0.5754,
+      "BBB_Martins": 0.8731,
+      "BBB_Martins_platt_prob": 0.7661,
+      "AMES": 0.1916,
+      "AMES_platt_prob": 0.0815,
+      "hERG": 0.5501,
+      "hERG_platt_prob": 0.4723,
+      "ClinTox": 0.1237,
+      "HIA_Hou": 1.0,
+      "DILI": 0.9191,
+      "molecular_weight": 398.482,
+      "logP": 3.0459,
+      "tpsa": 75.63,
+      "hydrogen_bond_donors": 0.0,
+      "hydrogen_bond_acceptors": 5.0,
+      "Solubility_AqSolDB": -4.0861,
+      "Lipophilicity_AstraZeneca": 2.6703,
+      "Caco2_Wang": -4.794,
+      "QED": 0.6962,
+      "cns_mpo_5": 4.1109
+    },
+    "auxiliary_and_warning_rates": {
+      "clintox_ge_0_5_rate": 0.014,
+      "clintox_ge_0_7_rate": 0.0002,
+      "hia_lt_0_5_rate": 0.0,
+      "cns_mpo_5_ge_3_333_rate": 0.8541,
+      "cns_mpo_5_ge_3_5_rate": 0.798,
+      "herg_ge_0_739_rate": 0.0,
+      "herg_ge_0_878_rate": 0.0,
+      "brenk_gt_0_rate": 0.0,
+      "cyp_inh_ge_3_of_5_rate": 0.3107,
+      "warning_dili_ge_0_5_rate": 0.956,
+      "warning_tox21_ge_2_of_12_rate": 0.0188,
+      "warning_reg_extrapolation_rate": 0.3378
+    }
+  },
+  "tier2_profile": {
+    "n_compounds": 17357,
+    "n_cyclic_compounds": 17357,
+    "n_acyclic_compounds": 0,
+    "unique_cyclic_scaffolds": 10943,
+    "scaffold_singleton_fraction": 0.7743,
+    "top10_scaffold_fraction": 0.0233,
+    "gat_active_count": 13699,
+    "votes_3_of_3_count": 6240,
+    "votes_2_of_3_count": 11117,
+    "medians": {
+      "gcn_sigmoid_score": 0.2811,
+      "gat_sigmoid_score": 0.4085,
+      "attentivefp_sigmoid_score": 0.5772,
+      "BBB_Martins": 0.8798,
+      "BBB_Martins_platt_prob": 0.7757,
+      "AMES": 0.2519,
+      "AMES_platt_prob": 0.1129,
+      "hERG": 0.9197,
+      "hERG_platt_prob": 0.7356,
+      "ClinTox": 0.495,
+      "HIA_Hou": 0.9998,
+      "DILI": 0.7132,
+      "molecular_weight": 443.559,
+      "logP": 3.737,
+      "tpsa": 71.5,
+      "hydrogen_bond_donors": 1.0,
+      "hydrogen_bond_acceptors": 5.0,
+      "Solubility_AqSolDB": -4.1459,
+      "Lipophilicity_AstraZeneca": 2.6649,
+      "Caco2_Wang": -4.9928,
+      "QED": 0.597,
+      "cns_mpo_5": 3.4746
+    },
+    "auxiliary_and_warning_rates": {
+      "clintox_ge_0_5_rate": 0.4929,
+      "clintox_ge_0_7_rate": 0.1489,
+      "hia_lt_0_5_rate": 0.0,
+      "cns_mpo_5_ge_3_333_rate": 0.5716,
+      "cns_mpo_5_ge_3_5_rate": 0.4883,
+      "herg_ge_0_739_rate": 0.9106,
+      "herg_ge_0_878_rate": 0.6518,
+      "brenk_gt_0_rate": 0.1993,
+      "cyp_inh_ge_3_of_5_rate": 0.3543,
+      "warning_dili_ge_0_5_rate": 0.7425,
+      "warning_tox21_ge_2_of_12_rate": 0.0386,
+      "warning_reg_extrapolation_rate": 0.1742
+    }
+  },
+  "tier2_failure_reason_counts": {
+    "hERG_ge_0_739478": 15806,
+    "BRENK_gt_0": 3460,
+    "QED_lt_0_50": 4247,
+    "Caco2_lt_minus_5_15": 4802
+  },
+  "all_qualified_profile": {
+    "n_compounds": 21724,
+    "n_cyclic_compounds": 21724,
+    "n_acyclic_compounds": 0,
+    "unique_cyclic_scaffolds": 13436,
+    "scaffold_singleton_fraction": 0.7649,
+    "top10_scaffold_fraction": 0.0188,
+    "gat_active_count": 16911,
+    "votes_3_of_3_count": 7386,
+    "votes_2_of_3_count": 14338,
+    "medians": {
+      "gcn_sigmoid_score": 0.2776,
+      "gat_sigmoid_score": 0.3993,
+      "attentivefp_sigmoid_score": 0.5768,
+      "BBB_Martins": 0.8785,
+      "BBB_Martins_platt_prob": 0.7738,
+      "AMES": 0.2395,
+      "AMES_platt_prob": 0.1062,
+      "hERG": 0.8865,
+      "hERG_platt_prob": 0.6961,
+      "ClinTox": 0.4183,
+      "HIA_Hou": 0.9999,
+      "DILI": 0.7679,
+      "molecular_weight": 435.577,
+      "logP": 3.5989,
+      "tpsa": 72.525,
+      "hydrogen_bond_donors": 1.0,
+      "hydrogen_bond_acceptors": 5.0,
+      "Solubility_AqSolDB": -4.1362,
+      "Lipophilicity_AstraZeneca": 2.6655,
+      "Caco2_Wang": -4.9466,
+      "QED": 0.6195,
+      "cns_mpo_5": 3.5987
+    },
+    "auxiliary_and_warning_rates": {
+      "clintox_ge_0_5_rate": 0.3967,
+      "clintox_ge_0_7_rate": 0.119,
+      "hia_lt_0_5_rate": 0.0,
+      "cns_mpo_5_ge_3_333_rate": 0.6284,
+      "cns_mpo_5_ge_3_5_rate": 0.5506,
+      "herg_ge_0_739_rate": 0.7276,
+      "herg_ge_0_878_rate": 0.5208,
+      "brenk_gt_0_rate": 0.1593,
+      "cyp_inh_ge_3_of_5_rate": 0.3456,
+      "warning_dili_ge_0_5_rate": 0.7854,
+      "warning_tox21_ge_2_of_12_rate": 0.0346,
+      "warning_reg_extrapolation_rate": 0.2071
+    }
+  },
+  "elapsed_seconds": 8.38
+}

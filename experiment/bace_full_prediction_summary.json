@@ -1,0 +1,125 @@
+{
+  "input": {
+    "path": "C:\\Users\\DS\\deep-learning\\experiment\\chembl_ro5_unique.tsv",
+    "sha256": "a9a6e767db240d785b09f0d6c253177e3c2cbef57df68a692df19519e861fde2",
+    "bytes": 435015247,
+    "expected_rows": 2501910
+  },
+  "model_checkpoints": {
+    "gcn": {
+      "sha256": "90ce114874d85f4690c2e318850e485e857643669b3785c351375a545acbbb92",
+      "bytes": 99191
+    },
+    "gat": {
+      "sha256": "a670ef119a9d3e2b8e7c41ef18db9e59d7afba80135f0a7d24db22c6a3ea454c",
+      "bytes": 229355
+    },
+    "attentivefp": {
+      "sha256": "c057244fc8061ef0931072416e996f6b56e6ccca727ea938189d15c89a27f200",
+      "bytes": 74955
+    }
+  },
+  "thresholds_sigmoid_score_full_precision": {
+    "gcn": 0.24384154454834556,
+    "gat": 0.3246713823524972,
+    "attentivefp": 0.3489111322869449
+  },
+  "threshold_selection_source": "experiment/chembl_bace_external_validation_summary.json; scaffold calibration split Youden J thresholds",
+  "threshold_validation": {
+    "gcn": {
+      "n": 2941,
+      "active": 2086,
+      "inactive": 855,
+      "threshold_sigmoid_score": 0.24384154454834556,
+      "roc_auc": 0.8209915168233785,
+      "pr_auc_average_precision": 0.8944992307585864,
+      "accuracy": 0.7738864331859912,
+      "balanced_accuracy": 0.7443205328758137,
+      "sensitivity": 0.8149568552253116,
+      "specificity": 0.6736842105263158,
+      "youden_j_at_threshold": 0.48864106575162736,
+      "mcc": 0.4729549104478692,
+      "confusion_matrix_tn_fp_fn_tp": [
+        576,
+        279,
+        386,
+        1700
+      ],
+      "brier_on_sigmoid_score": 0.22664907669826526,
+      "log_loss_on_sigmoid_score": 0.6840774362760433
+    },
+    "gat": {
+      "n": 2941,
+      "active": 2086,
+      "inactive": 855,
+      "threshold_sigmoid_score": 0.3246713823524972,
+      "roc_auc": 0.8397607553559514,
+      "pr_auc_average_precision": 0.9032728894399235,
+      "accuracy": 0.7949676980618837,
+      "balanced_accuracy": 0.7705698810785353,
+      "sensitivity": 0.8288590604026845,
+      "specificity": 0.712280701754386,
+      "youden_j_at_threshold": 0.5411397621570706,
+      "mcc": 0.5232118151485371,
+      "confusion_matrix_tn_fp_fn_tp": [
+        609,
+        246,
+        357,
+        1729
+      ],
+      "brier_on_sigmoid_score": 0.1953192268029115,
+      "log_loss_on_sigmoid_score": 0.5964459700602811
+    },
+    "attentivefp": {
+      "n": 2941,
+      "active": 2086,
+      "inactive": 855,
+      "threshold_sigmoid_score": 0.3489111322869449,
+      "roc_auc": 0.8234019052104534,
+      "pr_auc_average_precision": 0.8996440928399753,
+      "accuracy": 0.7970078204692281,
+      "balanced_accuracy": 0.750611708241521,
+      "sensitivity": 0.861457334611697,
+      "specificity": 0.639766081871345,
+      "youden_j_at_threshold": 0.501223416483042,
+      "mcc": 0.5045943380200201,
+      "confusion_matrix_tn_fp_fn_tp": [
+        547,
+        308,
+        289,
+        1797
+      ],
+      "brier_on_sigmoid_score": 0.18853758275150193,
+      "log_loss_on_sigmoid_score": 0.5578662890696632
+    }
+  },
+  "rows": 2501910,
+  "counts": {
+    "benchmark_exact_parent_duplicate": 567,
+    "gcn_active": 403792,
+    "gat_active": 334886,
+    "attentivefp_active": 770562,
+    "consensus_2_of_3_active": 420156,
+    "nonbenchmark_gat_active": 334601,
+    "nonbenchmark_consensus_active": 419865,
+    "gcn_gat_attentivefp_positive_votes_1": 443970,
+    "gcn_gat_attentivefp_positive_votes_0": 1637784,
+    "gcn_gat_attentivefp_positive_votes_3": 224958,
+    "gcn_gat_attentivefp_positive_votes_2": 195198,
+    "benchmark_duplicate_gat_active": 285,
+    "benchmark_duplicate_consensus_active": 291
+  },
+  "output_gzip_tsv": "C:\\Users\\DS\\deep-learning\\experiment\\bace_full_predictions.tsv.gz",
+  "resume_batches_directory": "C:\\Users\\DS\\deep-learning\\experiment\\bace_full_prediction_batches",
+  "batch_rows": 10000,
+  "inference_batch_rows": 512,
+  "device": "cpu",
+  "rdkit": "2026.09.2",
+  "torch": "2.3.0+cpu",
+  "admet_ai_executed": false,
+  "notes": [
+    "Sigmoid scores are not calibrated probabilities.",
+    "benchmark duplicate means RDKit Cleanup/FragmentParent/Uncharger canonical parent overlap with any row of supplied MoleculeNet BACE CSV.",
+    "GAT and 2-of-3 selections are separate calls; do not interpret as experimentally confirmed activity."
+  ]
+}

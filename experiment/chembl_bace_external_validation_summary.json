@@ -1,0 +1,391 @@
+{
+  "api": {
+    "url": "https://www.ebi.ac.uk/chembl/api/data/activity.json",
+    "target_chembl_id": "CHEMBL4822",
+    "standard_type": "IC50",
+    "api_records": 13777,
+    "cache_note": "cached raw download",
+    "release": "ChEMBL 37 (queried 2026-12-13; API status release 2026-05-01)"
+  },
+  "curation": {
+    "organism": "Homo sapiens",
+    "assay_type": "B",
+    "standard_relation": "=",
+    "standard_units": "nM",
+    "validity_flagged_excluded": true,
+    "active_rule": "pIC50 >= 7 (IC50 <= 100 nM)",
+    "inactive_rule": "pIC50 <= 6 (IC50 >= 1000 nM)",
+    "gray_zone": "6 < pIC50 < 7 excluded",
+    "structure_standardization": "RDKit Cleanup -> FragmentParent -> Uncharge -> canonical isomeric SMILES",
+    "exact_standardized_parent_overlap_with_entire_moleculenet_bace_csv_excluded": true,
+    "repeated_same_label_measurements_collapsed_to_one_parent; conflicting labels excluded": true,
+    "counts": {
+      "api_activity_records": 13777,
+      "gray_zone_6_to_7": 2969,
+      "non_exact_relation": 863,
+      "validity_flagged": 190,
+      "benchmark_exact_parent_overlap": 945,
+      "not_biochemical_assay": 19,
+      "non_nM_or_missing_value": 2,
+      "conflicting_parent_structures": 101,
+      "extra_repeated_measurements": 2589,
+      "unique_parent_structures_after_conflict_removal": 5880,
+      "benchmark_unique_standardized_parent_structures": 1512,
+      "checkpoint_training_independence": "unknown: training data, date, and split manifest are unavailable"
+    },
+    "label_counts": {
+      "0": 2286,
+      "1": 3594
+    },
+    "distinct_scaffolds": 2299
+  },
+  "checkpoint_metadata": {
+    "gcn": {
+      "model_name": "GCN_canonical_BACE",
+      "epochs": 20,
+      "validation_loss": 0.3936726292564531,
+      "seed": 2026
+    },
+    "gat": {
+      "model_name": "GAT_canonical_BACE",
+      "epochs": 20,
+      "validation_loss": 0.4313399802536854,
+      "seed": 2026
+    },
+    "attentivefp": {
+      "model_name": "AttentiveFP_canonical_BACE",
+      "epochs": 20,
+      "validation_loss": 0.5257623526129392,
+      "seed": 2026
+    }
+  },
+  "limitations": [
+    "Exact structure independence from the supplied MoleculeNet BACE CSV is enforced after parent standardization.",
+    "Checkpoint training data, training cutoff date, and training split manifest are unavailable; independence from the actual checkpoint fit cannot be established.",
+    "ChEMBL records are assay heterogeneous; only exact human biochemical IC50 records without validity flags were included, but substrate, construct, and protocol differences remain.",
+    "pIC50 thresholds define a gray zone and do not reproduce the MoleculeNet binary Class label perfectly.",
+    "Thresholds are selected on the scaffold calibration partition and evaluated on the scaffold lockbox; this reduces threshold reuse bias, but both partitions originate from the same ChEMBL extraction and are not separately sourced cohorts."
+  ],
+  "model_results": {
+    "gcn": {
+      "fixed_sigmoid_0_5_all_external": {
+        "n": 5880,
+        "active": 3594,
+        "inactive": 2286,
+        "threshold_sigmoid_score": 0.5,
+        "roc_auc": 0.8098689684518428,
+        "pr_auc_average_precision": 0.8518988725197526,
+        "accuracy": 0.6814625850340136,
+        "balanced_accuracy": 0.7130785926383576,
+        "sensitivity": 0.5709515859766278,
+        "specificity": 0.8552055993000874,
+        "youden_j_at_threshold": 0.4261571852767152,
+        "mcc": 0.42314296746959107,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1955,
+          331,
+          1542,
+          2052
+        ],
+        "brier_on_sigmoid_score": 0.22000765574850045,
+        "log_loss_on_sigmoid_score": 0.6688603986331542
+      }
+    },
+    "gat": {
+      "fixed_sigmoid_0_5_all_external": {
+        "n": 5880,
+        "active": 3594,
+        "inactive": 2286,
+        "threshold_sigmoid_score": 0.5,
+        "roc_auc": 0.8274508865996647,
+        "pr_auc_average_precision": 0.8553190996385455,
+        "accuracy": 0.7163265306122449,
+        "balanced_accuracy": 0.7372998450318919,
+        "sensitivity": 0.6430161380077908,
+        "specificity": 0.831583552055993,
+        "youden_j_at_threshold": 0.4745996900637839,
+        "mcc": 0.4643100950499938,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1901,
+          385,
+          1283,
+          2311
+        ],
+        "brier_on_sigmoid_score": 0.19438596845452075,
+        "log_loss_on_sigmoid_score": 0.5940333017705243
+      }
+    },
+    "attentivefp": {
+      "fixed_sigmoid_0_5_all_external": {
+        "n": 5880,
+        "active": 3594,
+        "inactive": 2286,
+        "threshold_sigmoid_score": 0.5,
+        "roc_auc": 0.7901470493010856,
+        "pr_auc_average_precision": 0.8292687500475395,
+        "accuracy": 0.7076530612244898,
+        "balanced_accuracy": 0.7138066944470005,
+        "sensitivity": 0.6861435726210351,
+        "specificity": 0.7414698162729659,
+        "youden_j_at_threshold": 0.427613388894001,
+        "mcc": 0.41722976746292934,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1695,
+          591,
+          1128,
+          2466
+        ],
+        "brier_on_sigmoid_score": 0.19246942184266483,
+        "log_loss_on_sigmoid_score": 0.5663333923647722
+      }
+    }
+  },
+  "scaffold_holdout": {
+    "calibration_n": 2941,
+    "calibration_class_counts": {
+      "1": 2086,
+      "0": 855
+    },
+    "lockbox_n": 2939,
+    "lockbox_class_counts": {
+      "1": 1508,
+      "0": 1431
+    },
+    "results": {
+      "gcn": {
+        "calibration_youden_threshold_sigmoid_score": 0.24384154454834556,
+        "calibration_metrics": {
+          "n": 2941,
+          "active": 2086,
+          "inactive": 855,
+          "threshold_sigmoid_score": 0.24384154454834556,
+          "roc_auc": 0.8209915168233785,
+          "pr_auc_average_precision": 0.8944992307585864,
+          "accuracy": 0.7738864331859912,
+          "balanced_accuracy": 0.7443205328758137,
+          "sensitivity": 0.8149568552253116,
+          "specificity": 0.6736842105263158,
+          "youden_j_at_threshold": 0.48864106575162736,
+          "mcc": 0.4729549104478692,
+          "confusion_matrix_tn_fp_fn_tp": [
+            576,
+            279,
+            386,
+            1700
+          ],
+          "brier_on_sigmoid_score": 0.22664907669826526,
+          "log_loss_on_sigmoid_score": 0.6840774362760433
+        },
+        "lockbox_metrics_at_frozen_threshold": {
+          "n": 2939,
+          "active": 1508,
+          "inactive": 1431,
+          "threshold_sigmoid_score": 0.24384154454834556,
+          "roc_auc": 0.7896809839718104,
+          "pr_auc_average_precision": 0.7911965578958616,
+          "accuracy": 0.7101054780537598,
+          "balanced_accuracy": 0.7088180530763485,
+          "sensitivity": 0.7579575596816976,
+          "specificity": 0.6596785464709993,
+          "youden_j_at_threshold": 0.417636106152697,
+          "mcc": 0.420005425113682,
+          "confusion_matrix_tn_fp_fn_tp": [
+            944,
+            487,
+            365,
+            1143
+          ],
+          "brier_on_sigmoid_score": 0.2133617152880519,
+          "log_loss_on_sigmoid_score": 0.6536330057417838
+        }
+      },
+      "gat": {
+        "calibration_youden_threshold_sigmoid_score": 0.3246713823524972,
+        "calibration_metrics": {
+          "n": 2941,
+          "active": 2086,
+          "inactive": 855,
+          "threshold_sigmoid_score": 0.3246713823524972,
+          "roc_auc": 0.8397607553559514,
+          "pr_auc_average_precision": 0.9032728894399235,
+          "accuracy": 0.7949676980618837,
+          "balanced_accuracy": 0.7705698810785353,
+          "sensitivity": 0.8288590604026845,
+          "specificity": 0.712280701754386,
+          "youden_j_at_threshold": 0.5411397621570706,
+          "mcc": 0.5232118151485371,
+          "confusion_matrix_tn_fp_fn_tp": [
+            609,
+            246,
+            357,
+            1729
+          ],
+          "brier_on_sigmoid_score": 0.1953192268029115,
+          "log_loss_on_sigmoid_score": 0.5964459700602811
+        },
+        "lockbox_metrics_at_frozen_threshold": {
+          "n": 2939,
+          "active": 1508,
+          "inactive": 1431,
+          "threshold_sigmoid_score": 0.3246713823524972,
+          "roc_auc": 0.8098346206674119,
+          "pr_auc_average_precision": 0.7923025790118637,
+          "accuracy": 0.7390268798911195,
+          "balanced_accuracy": 0.7381250614009235,
+          "sensitivity": 0.7725464190981433,
+          "specificity": 0.7037037037037037,
+          "youden_j_at_threshold": 0.476250122801847,
+          "mcc": 0.47766866819452397,
+          "confusion_matrix_tn_fp_fn_tp": [
+            1007,
+            424,
+            343,
+            1165
+          ],
+          "brier_on_sigmoid_score": 0.19345207502048972,
+          "log_loss_on_sigmoid_score": 0.5916189916513769
+        }
+      },
+      "attentivefp": {
+        "calibration_youden_threshold_sigmoid_score": 0.3489111322869449,
+        "calibration_metrics": {
+          "n": 2941,
+          "active": 2086,
+          "inactive": 855,
+          "threshold_sigmoid_score": 0.3489111322869449,
+          "roc_auc": 0.8234019052104534,
+          "pr_auc_average_precision": 0.8996440928399753,
+          "accuracy": 0.7970078204692281,
+          "balanced_accuracy": 0.750611708241521,
+          "sensitivity": 0.861457334611697,
+          "specificity": 0.639766081871345,
+          "youden_j_at_threshold": 0.501223416483042,
+          "mcc": 0.5045943380200201,
+          "confusion_matrix_tn_fp_fn_tp": [
+            547,
+            308,
+            289,
+            1797
+          ],
+          "brier_on_sigmoid_score": 0.18853758275150193,
+          "log_loss_on_sigmoid_score": 0.5578662890696632
+        },
+        "lockbox_metrics_at_frozen_threshold": {
+          "n": 2939,
+          "active": 1508,
+          "inactive": 1431,
+          "threshold_sigmoid_score": 0.3489111322869449,
+          "roc_auc": 0.769966421804418,
+          "pr_auc_average_precision": 0.7535531432760286,
+          "accuracy": 0.681524328002722,
+          "balanced_accuracy": 0.6772199793507536,
+          "sensitivity": 0.8415119363395226,
+          "specificity": 0.5129280223619846,
+          "youden_j_at_threshold": 0.35443995870150724,
+          "mcc": 0.3764566628403586,
+          "confusion_matrix_tn_fp_fn_tp": [
+            734,
+            697,
+            239,
+            1269
+          ],
+          "brier_on_sigmoid_score": 0.19640393656437632,
+          "log_loss_on_sigmoid_score": 0.5748062575539236
+        }
+      }
+    },
+    "shared_scaffolds_calibration_vs_lockbox": 0,
+    "consensus_2_of_3": {
+      "frozen_model_thresholds": {
+        "gcn": 0.24384154454834556,
+        "gat": 0.3246713823524972,
+        "attentivefp": 0.3489111322869449
+      },
+      "lockbox_metrics": {
+        "n": 2939,
+        "active": 1508,
+        "inactive": 1431,
+        "accuracy": 0.7277985709424974,
+        "balanced_accuracy": 0.7256669298796821,
+        "sensitivity": 0.8070291777188329,
+        "specificity": 0.6443046820405312,
+        "youden_j": 0.45133385975936413,
+        "mcc": 0.45821321235641427,
+        "confusion_matrix_tn_fp_fn_tp": [
+          922,
+          509,
+          291,
+          1217
+        ],
+        "vote_counts": {
+          "3": 1275,
+          "0": 755,
+          "1": 458,
+          "2": 451
+        }
+      }
+    },
+    "voting_sensitivity_analysis": {
+      "any_of_3": {
+        "balanced_accuracy": 0.669827539866577,
+        "sensitivity": 0.9084880636604774,
+        "specificity": 0.43116701607267643,
+        "youden_j": 0.3396550797331539,
+        "mcc": 0.38856064278777963,
+        "confusion_matrix_tn_fp_fn_tp": [
+          617,
+          814,
+          138,
+          1370
+        ]
+      },
+      "two_of_3": {
+        "balanced_accuracy": 0.7256669298796821,
+        "sensitivity": 0.8070291777188329,
+        "specificity": 0.6443046820405312,
+        "youden_j": 0.45133385975936413,
+        "mcc": 0.45821321235641427,
+        "confusion_matrix_tn_fp_fn_tp": [
+          922,
+          509,
+          291,
+          1217
+        ]
+      },
+      "all_of_3": {
+        "balanced_accuracy": 0.7286686240817666,
+        "sensitivity": 0.656498673740053,
+        "specificity": 0.80083857442348,
+        "youden_j": 0.45733724816353316,
+        "mcc": 0.4612382423919871,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1146,
+          285,
+          518,
+          990
+        ]
+      },
+      "gcn_and_gat": {
+        "balanced_accuracy": 0.7352315718451047,
+        "sensitivity": 0.6982758620689655,
+        "specificity": 0.7721872816212438,
+        "youden_j": 0.47046314369020936,
+        "mcc": 0.4711960722427769,
+        "confusion_matrix_tn_fp_fn_tp": [
+          1105,
+          326,
+          455,
+          1053
+        ]
+      }
+    }
+  },
+  "software": {
+    "rdkit": "2026.09.2"
+  },
+  "artifacts": {
+    "curated_dataset": "C:\\Users\\DS\\deep-learning\\experiment\\chembl_bace_external_validation.tsv",
+    "model_predictions": "C:\\Users\\DS\\deep-learning\\experiment\\chembl_bace_external_validation_predictions.tsv",
+    "raw_api_cache": "C:\\Users\\DS\\deep-learning\\experiment\\chembl_bace_ic50_raw.jsonl"
+  }
+}

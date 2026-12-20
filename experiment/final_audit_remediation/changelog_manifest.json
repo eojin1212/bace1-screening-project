@@ -1,0 +1,270 @@
+{
+  "completed_utc": "2026-12-15T02:40:17.660393+00:00",
+  "original_files_100pct_unmodified": true,
+  "guarded_original_files_verified": 15,
+  "guarded_hashes": {
+    "experiment/chembl_ro5_unique.tsv": "a9a6e767db240d785b09f0d6c253177e3c2cbef57df68a692df19519e861fde2",
+    "experiment/bace_admet_full_predictions.tsv.gz": "553640adf0926931a3f4b14ee9b28457ea3dd0e018695a190748146c7784517b",
+    "experiment/bace_admet_tier1_candidates.tsv.gz": "b15fa880ae92047d8fea8cb13b002dff937e6c70242a22609b44cda2fef985b7",
+    "experiment/bace_admet_tier2_candidates.tsv.gz": "e5b6be46e55c2c3646657b17659e10def00e2e26da3890cd7081bc2383a44e64",
+    "experiment/bace_admet_tier1_docking_5HU1_ASP289H.tsv.gz": "94e9361cc01c2b2b645175a2e22d05916058f5add28caef30be5c84b8851bd1b",
+    "experiment/final_candidates_optionC/final_candidates_optionC_185.tsv": "c695a62ae7a2bf1b249ce184ca3e807db57e387f80f5cac250b56ecc1012850c",
+    "experiment/final_candidates_optionC/final_tierC1_core_43.tsv": "dfd9a4fce66b61a537cea39e10661f978d50d705e40b97a394d9f0afc7aa0cf6",
+    "experiment/final_candidates_optionC/final_tierC2_expansion_142.tsv": "61a4f0d27143d42db84111e6af48efb76899838811358d507f7c0ae289a10496",
+    "experiment/final_candidates_optionC/final_candidates_optionC_report.md": "c4f13484c0d92ba3c71c4fd942183cde5a77511b38c68903f4646e675d35fd2e",
+    "experiment/reinvent4_expansion/evaluation/denovo_tier1_candidates.tsv.gz": "74bbcda2d9450629b4d59336ca46eb8557189a9fd23b5d88f73470f80f95a518",
+    "experiment/reinvent4_expansion/final_denovo_optionC/final_denovo_optionC.tsv": "0a1c45de8bfb5a11e1af92217bfe6556b352fd571e93d66cfc93028c97394811",
+    "experiment/reinvent4_expansion/final_denovo_optionC/final_denovo_tierC1_core.tsv": "76fc277e5f4abd03db968df15bbd6d4cc44870a72906bc621be8759e08a7473d",
+    "experiment/reinvent4_expansion/final_denovo_optionC/final_denovo_tierC2_expansion.tsv": "93aed4e64d6b15b4ecf49600bbaaf492d065f495507eee22936aa7c4b057d952",
+    "experiment/reinvent4_expansion/final_denovo_optionC/stage_matched_effect_sizes.tsv": "6060d7b421d8a286c6829fb585c83ee7e6e8fd9da4aee1a2c29b6174cce30da1",
+    "experiment/reinvent4_expansion/final_denovo_optionC/final_denovo_optionC_report.md": "9f2090d8e1acc3f362945e1608b1c28c18272174f9e4276b6350563cb335a51a"
+  },
+  "no_additional_model_inference_performed": true,
+  "remediation_verification": {
+    "R1_known_bace1_rediscoveries_separated": {
+      "total_647": 647,
+      "tier_C1_146": 146,
+      "tier_C2_501": 501,
+      "untested_645": 645,
+      "known_rediscoveries_2": [
+        "CHEMBL3946221",
+        "CHEMBL3965121"
+      ],
+      "untested_sensitivity_optionC_max2state": {
+        "stage": "OptionC_Untested_462_vs_183",
+        "metric": "max_2state_CNNaffinity",
+        "n1": 462,
+        "n2": 183,
+        "med1": 7.4187,
+        "med2": 7.1692,
+        "diff": 0.2495,
+        "cliffs_delta": 0.3524,
+        "magnitude": "medium",
+        "p_value": 2.9090156111204994e-12,
+        "q_fdr_within_7": 2.0363109277843495e-11
+      },
+      "untested_sensitivity_tierC1_max2state": {
+        "stage": "TierC1_Untested_103_vs_41",
+        "metric": "max_2state_CNNaffinity",
+        "n1": 103,
+        "n2": 41,
+        "med1": 7.4281,
+        "med2": 7.2781,
+        "diff": 0.15,
+        "cliffs_delta": 0.2164,
+        "magnitude": "small",
+        "p_value": 0.043293533032334144,
+        "q_fdr_within_7": 0.303054731226339
+      }
+    },
+    "R2_fdr_and_scaffold_cluster_stats": {
+      "total_tests": 69,
+      "raw_sig": 25,
+      "survives_within_fdr": 22,
+      "survives_global_fdr": 22,
+      "fdr_flips": [
+        {
+          "stage": "OptionC_Total",
+          "metric": "BBB_Martins",
+          "p_value": 0.026413163540279203,
+          "q_fdr_within_stage_23": 0.05062523011886847,
+          "q_fdr_global_69": 0.07923949062083761
+        },
+        {
+          "stage": "OptionC_Total",
+          "metric": "hERG",
+          "p_value": 0.03676599096154701,
+          "q_fdr_within_stage_23": 0.06504752247042932,
+          "q_fdr_global_69": 0.10147413505386974
+        },
+        {
+          "stage": "Tier_C1_Core",
+          "metric": "max_2state_CNNaffinity",
+          "p_value": 0.03522095219381643,
+          "q_fdr_within_stage_23": 0.658792622658112,
+          "q_fdr_global_69": 0.10126023755722223
+        }
+      ],
+      "scaffold_median_optionC_key": [
+        {
+          "metric": "max_2state_CNNaffinity",
+          "n1": 240,
+          "n2": 146,
+          "cliffs_delta": 0.2728,
+          "p_value": 6.936513105255779e-06,
+          "q_fdr_within_11": 7.630164415781357e-05,
+          "survives_fdr_005": 1
+        },
+        {
+          "metric": "docking_CNNaffinity",
+          "n1": 240,
+          "n2": 146,
+          "cliffs_delta": 0.2522,
+          "p_value": 3.244886674166555e-05,
+          "q_fdr_within_11": 0.00017102643788684775,
+          "survives_fdr_005": 1
+        },
+        {
+          "metric": "LLE_CNN_5HU1",
+          "n1": 240,
+          "n2": 146,
+          "cliffs_delta": 0.0989,
+          "p_value": 0.10315010398961677,
+          "q_fdr_within_11": 0.1891085239809641,
+          "survives_fdr_005": 0
+        },
+        {
+          "metric": "hERG",
+          "n1": 240,
+          "n2": 146,
+          "cliffs_delta": 0.0703,
+          "p_value": 0.24666933221392284,
+          "q_fdr_within_11": 0.38762323633616447,
+          "survives_fdr_005": 0
+        },
+        {
+          "metric": "QED",
+          "n1": 240,
+          "n2": 146,
+          "cliffs_delta": 0.0082,
+          "p_value": 0.8929908354598635,
+          "q_fdr_within_11": 0.9086304815563456,
+          "survives_fdr_005": 0
+        }
+      ]
+    },
+    "R4_nonisomeric_murcko_unified": {
+      "chembl_185_unique": 146,
+      "denovo_462_unique": 240,
+      "combined_647_unique": 318,
+      "combined_tierC1_146_unique": 86
+    },
+    "R5_schema_harmonized": {
+      "unified_columns": 63,
+      "denovo_462_reg_extrapolation_pct": 23.4,
+      "denovo_c1_103_reg_extrapolation_pct": 25.2,
+      "chembl_185_reg_extrapolation_pct": 36.8,
+      "combined_647_reg_extrapolation_pct": 27.2,
+      "combined_647_low_ad_mnet_pct": 83.3,
+      "combined_647_low_ad_any7393_pct": 60.9
+    },
+    "R6_lockfiles_and_docker_manifest": {
+      "lockfiles_verified": [
+        "requirements_bace_env.txt",
+        "requirements_admet_gpu_env.txt",
+        "requirements_reinvent4_gpu_env.txt"
+      ],
+      "docker_digest": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2"
+    },
+    "R7_portable_configs_zero_hardcoded_paths": {
+      "portable_files_created": 15,
+      "hardcoded_path_matches_remaining": 0
+    },
+    "R8_300dpi_metadata_copies": {
+      "n_copied": 9,
+      "all_pixel_identical": true,
+      "all_300dpi_verified": true,
+      "files": [
+        {
+          "source": "experiment/final_candidates_optionC/structures/tierC1_core_43_grid.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/tierC1_core_43_grid.png",
+          "width": 1600,
+          "height": 2340,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/final_candidates_optionC/structures/tierC1_flagship12_and_rescue4_grid.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/tierC1_flagship12_and_rescue4_grid.png",
+          "width": 1520,
+          "height": 1200,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/final_candidates_optionC/structures/tierC2_expansion_142_grid_p1.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/tierC2_expansion_142_grid_p1.png",
+          "width": 1740,
+          "height": 1920,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/final_candidates_optionC/structures/tierC2_expansion_142_grid_p2.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/tierC2_expansion_142_grid_p2.png",
+          "width": 1740,
+          "height": 1920,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/final_candidates_optionC/structures/tierC2_expansion_142_grid_p3.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/tierC2_expansion_142_grid_p3.png",
+          "width": 1740,
+          "height": 1920,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/final_candidates_optionC/visualizations/representative_4_combined_plate.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/representative_4_combined_plate.png",
+          "width": 4706,
+          "height": 7882,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/reinvent4_expansion/final_denovo_optionC/structures/denovo_flagship_and_rescued_grid.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/denovo_flagship_and_rescued_grid.png",
+          "width": 1650,
+          "height": 2160,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/reinvent4_expansion/final_denovo_optionC/structures/denovo_tierC1_top40_grid.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/denovo_tierC1_top40_grid.png",
+          "width": 1650,
+          "height": 2160,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        },
+        {
+          "source": "experiment/reinvent4_expansion/final_denovo_optionC/structures/denovo_trackC_pure_denovo_tierC1_grid.png",
+          "copy_300dpi": "experiment/final_audit_remediation/visualizations_300dpi/denovo_trackC_pure_denovo_tierC1_grid.png",
+          "width": 1650,
+          "height": 810,
+          "pixel_identical": true,
+          "verified_dpi": [
+            300.0,
+            300.0
+          ]
+        }
+      ]
+    }
+  }
+}

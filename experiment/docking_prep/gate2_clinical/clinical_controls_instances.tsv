@@ -1,0 +1,11 @@
+instance_id	compound_id	isomer_id	conformer_rank	n_isomers_for_compound	has_saturated_ring	formal_charge_pH5	mmff_energy	isomer_smiles_neutral	isomer_smiles_pH5
+Verubecestat__iso1__c1	Verubecestat	Verubecestat__iso1	1	1	1	1	-236.706	CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O	CN1C(=[NH+][C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O)N
+Verubecestat__iso1__c2	Verubecestat	Verubecestat__iso1	2	1	1	1	-234.053	CN1C(N)=N[C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O	CN1C(=[NH+][C@](C)(c2cc(NC(=O)c3ccc(F)cn3)ccc2F)CS1(=O)=O)N
+Lanabecestat__iso1__c1	Lanabecestat	Lanabecestat__iso1	1	1	1	1	71.701	CC#Cc1cncc(-c2ccc3c(c2)[C@@]2(N=C(C)C(N)=N2)[C@]2(CC[C@H](OC)CC2)C3)c1	CC#Cc1cncc(c2ccc3c(c2)[C@@]2(N=C(C)C(=[NH+]2)N)[C@]2(CC[C@H](OC)CC2)C3)c1
+Lanabecestat__iso1__c2	Lanabecestat	Lanabecestat__iso1	2	1	1	1	73.834	CC#Cc1cncc(-c2ccc3c(c2)[C@@]2(N=C(C)C(N)=N2)[C@]2(CC[C@H](OC)CC2)C3)c1	CC#Cc1cncc(c2ccc3c(c2)[C@@]2(N=C(C)C(=[NH+]2)N)[C@]2(CC[C@H](OC)CC2)C3)c1
+Atabecestat__iso1__c1	Atabecestat	Atabecestat__iso1	1	1	1	1	-20.889	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(N)=N1	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(=[NH+]1)N
+Atabecestat__iso1__c2	Atabecestat	Atabecestat__iso1	2	1	1	1	-20.573	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(N)=N1	C[C@@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)C=CSC(=[NH+]1)N
+Elenbecestat__iso1__c1	Elenbecestat	Elenbecestat__iso1	1	1	1	1	49.981	C[C@H]1OC[C@]2(c3cc(NC(=O)c4cnc(C(F)F)cn4)ccc3F)N=C(N)SC[C@H]12	C[C@H]1OC[C@]2(c3cc(NC(=O)c4cnc(C(F)F)cn4)ccc3F)[NH+]=C(N)SC[C@H]12
+Umibecestat__iso1__c1	Umibecestat	Umibecestat__iso1	1	1	1	1	146.434	C[C@@]1(c2nc(NC(=O)c3ncc(C(F)(F)F)cc3Cl)ccc2F)CO[C@@](C)(C(F)(F)F)C(N)=N1	C[C@@]1(c2nc(NC(=O)c3ncc(C(F)(F)F)cc3Cl)ccc2F)CO[C@@](C)(C(F)(F)F)C(=[NH+]1)N
+LY2811376__iso1__c1	LY2811376	LY2811376__iso1	1	1	1	1	-57.657	C[C@@]1(c2cc(-c3cncnc3)c(F)cc2F)CCSC(N)=N1	C[C@@]1(c2cc(c3cncnc3)c(F)cc2F)CCSC(=[NH+]1)N
+LY2811376__iso1__c2	LY2811376	LY2811376__iso1	2	1	1	1	-56.953	C[C@@]1(c2cc(-c3cncnc3)c(F)cc2F)CCSC(N)=N1	C[C@@]1(c2cc(c3cncnc3)c(F)cc2F)CCSC(=[NH+]1)N

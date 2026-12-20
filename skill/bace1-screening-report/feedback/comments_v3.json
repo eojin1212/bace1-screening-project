@@ -1,0 +1,193 @@
+{
+  "source_docx": "report/reviewed_v3.docx",
+  "n_comments": 17,
+  "comments": [
+    {
+      "comment_id": "0",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:53:00Z",
+      "comment_text": "보고서 전체에서 AI에게 전달한 작성 지침이 본문에 남아 있는 부분을 점검할 것. '혼동하지 않도록 주의한다', '구분해 서술해야 한다', '이렇게 기술해야 한다' 등의 작성 지침성 표현은 삭제하거나 실제 연구 방법 및 결과를 설명하는 객관적인 문장으로 수정할 것. 과학적 한계와 주의사항 자체는 유지할 것.\n.\n임계값이 소수점 아래 16~17자리까지 표시되어 표를 읽기 어려워. 본문에서는 소수점 4~6자리 정도로 표시하고 실제 계산에 적용한 정확한 값은 부록이나 Skill에 보존하면 좋겠어.",
+      "paragraph_index": 1,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "알츠하이머병 BACE1 억제제 발굴을 위한 다단계 가상 스크리닝 및 REINVENT4 기반 신규 화학 공간 확장",
+      "paragraph_context": "알츠하이머병 BACE1 억제제 발굴을 위한 다단계 가상 스크리닝 및 REINVENT4 기반 신규 화학 공간 확장"
+    },
+    {
+      "comment_id": "1",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T09:11:00Z",
+      "comment_text": "삭제해",
+      "paragraph_index": 2,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "(v2)",
+      "paragraph_context": "기말 프로젝트 최종 보고서 (v2)"
+    },
+    {
+      "comment_id": "2",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:39:00Z",
+      "comment_text": "",
+      "paragraph_index": 4,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "의 주요 병인 인자 중 하나인 β-세크레타아제 1(BACE1)",
+      "paragraph_context": "본 연구는 후기 발병 알츠하이머병(AD)의 주요 병인 인자 중 하나인 β-세크레타아제 1(BACE1)을 표적으로 삼아, 경구 적용이 가능한 중추신경계(CNS) 후보 화합물을 다단계 가상 스크리닝으로 발굴하는 파이프라인을 구축하였다. ChEMBL 37 기록(총 2897819행, 이 중 유효 SMILES 2897804행, 파싱 실패 15행; SSOT report/logs/_verified_evidence_pack.json의 stage1_lipinski_ro5 기준)에서 출발하여 Lipinski Rule-of-5(Ro5) 정제, 3종 그래프 신경망(GNN: GCN, GAT, AttentiveFP) 기반 BACE1 활성 예측, ADMET-AI 외부 검증과 2-Tier 안전성 선별, GNINA 2-상태(폐쇄형 5HU1·개방형 4DJV) 3차원(3D) 분자 도킹, 그리고 REINVENT4 강화학습 기반 신규 화학 공간 확장을 순차적으로 수행하였다. 최종적으로 647종(기존 ChEMBL 라이브러리 기반 조사한 데이터베이스 범위에서 BACE1 실험 활성 기록이 확인되지 않은 후보 183종 + REINVENT4 비교 참조 DB 범위 내 중복 0건으로 확인된 신규 후보 462종 + 기지 BACE1 활성 재발견 2종)을 통합 후보로 구성하였고, 이 중 조사한 데이터베이스 범위에서 BACE1 실험 활성 기록이 확인되지 않은 후보 645종을 실질적 신규 제안 후보로 정리하였다. 기지 재발견 2종은 각각 calibration 포함 후향 재발견 1종과 외부 보정·Lockbox 제외 구출 1종이다. 핵심 146종(Tier C1)과 확장 501종(Tier C2)으로 계층을 나누었으며, 비이성질체 Murcko 스캐폴드 기준 318종(Tier C1 기준 86종)의 구조적 다양성을 확보하였다. 본 보고서는 각 단계의 모델·선별 기준·실제 적용한 임계값과 시드, 단계별 결과 해석, 그리고 적용 가능 영역(AD)·통계 보정·도킹 계산적 한계와 후속 검증 계획을 하나의 흐름으로 서술한다."
+    },
+    {
+      "comment_id": "3",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:40:00Z",
+      "comment_text": "‘Aβ 생성에 관여하는 주요 효소인 BACE1’로 바꿔",
+      "paragraph_index": 4,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "주요 병인 인자 중 하나인 β-세크레타아제 1(BACE1)",
+      "paragraph_context": "본 연구는 후기 발병 알츠하이머병(AD)의 주요 병인 인자 중 하나인 β-세크레타아제 1(BACE1)을 표적으로 삼아, 경구 적용이 가능한 중추신경계(CNS) 후보 화합물을 다단계 가상 스크리닝으로 발굴하는 파이프라인을 구축하였다. ChEMBL 37 기록(총 2897819행, 이 중 유효 SMILES 2897804행, 파싱 실패 15행; SSOT report/logs/_verified_evidence_pack.json의 stage1_lipinski_ro5 기준)에서 출발하여 Lipinski Rule-of-5(Ro5) 정제, 3종 그래프 신경망(GNN: GCN, GAT, AttentiveFP) 기반 BACE1 활성 예측, ADMET-AI 외부 검증과 2-Tier 안전성 선별, GNINA 2-상태(폐쇄형 5HU1·개방형 4DJV) 3차원(3D) 분자 도킹, 그리고 REINVENT4 강화학습 기반 신규 화학 공간 확장을 순차적으로 수행하였다. 최종적으로 647종(기존 ChEMBL 라이브러리 기반 조사한 데이터베이스 범위에서 BACE1 실험 활성 기록이 확인되지 않은 후보 183종 + REINVENT4 비교 참조 DB 범위 내 중복 0건으로 확인된 신규 후보 462종 + 기지 BACE1 활성 재발견 2종)을 통합 후보로 구성하였고, 이 중 조사한 데이터베이스 범위에서 BACE1 실험 활성 기록이 확인되지 않은 후보 645종을 실질적 신규 제안 후보로 정리하였다. 기지 재발견 2종은 각각 calibration 포함 후향 재발견 1종과 외부 보정·Lockbox 제외 구출 1종이다. 핵심 146종(Tier C1)과 확장 501종(Tier C2)으로 계층을 나누었으며, 비이성질체 Murcko 스캐폴드 기준 318종(Tier C1 기준 86종)의 구조적 다양성을 확보하였다. 본 보고서는 각 단계의 모델·선별 기준·실제 적용한 임계값과 시드, 단계별 결과 해석, 그리고 적용 가능 영역(AD)·통계 보정·도킹 계산적 한계와 후속 검증 계획을 하나의 흐름으로 서술한다."
+    },
+    {
+      "comment_id": "4",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:41:00Z",
+      "comment_text": "‘분자량 및 위상학적 극성 표면적(TPSA)’ 로 바꿔",
+      "paragraph_index": 11,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "분자 크기(TPSA, 분자량)",
+      "paragraph_context": "혈뇌장벽(BBB)은 화합물 진입의 까다로운 관문이며, 단순히 지질 친화도가 높다고 해서 뇌 투과가 보장되지는 않는다. 분자 크기(TPSA, 분자량), 수소 결합 공여체 수, 용해도, 대사 안정성, hERG 심장 독성, 간독성(DILI) 등 여러 특성이 서로 상충할 수 있다. 본 연구는 단일 점수나 직감적 기준 대신, (1) 경구 약물 기본 규칙을 통과한 구조, (2) GNN이 예측한 BACE1 활성 가능성, (3) 외부 검증으로 보정한 ADMET 특성, (4) 두 가지 수용체 상태에 대한 3D 도킹, (5) 강화학습으로 얻은 신규 스캐폴드까지 이어가는 다단계 필터를 설계하였다. 각 단계는 \"무엇을 배제하려는가\"가 분명하도록 기준을 세웠고, 후반부에서는 통계 보정을 통해 단계 간 비교에서 거짓 신호를 줄이려 하였다."
+    },
+    {
+      "comment_id": "5",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T09:17:00Z",
+      "comment_text": "Part 2의 REINVENT4는 Part 1에서 선별된 화합물을 활용하므로 두 과정이 독립적으로 진행되었다는 표현을 수정할 것. 기존 화합물 선별 결과를 기반으로 신규 화학 공간을 확장한 후 두 후보군을 통합했다는 흐름으로 설명할 것. 결론에도 동일하게 적용할 것.",
+      "paragraph_index": 12,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "1.3 전체 파이프라인 개요와 단계별 실제 시드",
+      "paragraph_context": "1.3 전체 파이프라인 개요와 단계별 실제 시드"
+    },
+    {
+      "comment_id": "6",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:42:00Z",
+      "comment_text": "‘외부 데이터에서의 일반화 성능을 평가’로 바꿔",
+      "paragraph_index": 60,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "이 과적합 없이 일반화되는지를 확인",
+      "paragraph_context": "GNN이 과적합 없이 일반화되는지를 확인하기 위해, ChEMBL 인간 BACE1 정제 실험 데이터를 외부 검증용으로 나누었다. 전체 5880종(calibration 2941종, lockbox 2939종)으로 구성하였고, 분할 시 공유 스캐폴드가 0이 되도록 scaffold 분할을 적용하였다(분할 시드 20261213). calibration 집합은 임계값을 정하는 데, lockbox는 최종 성능을 평가하는 데 쓰는 역할을 분리했다. 체크포인트의 메타 시드는 2026, 추론 배치는 512행 단위로 CPU에서 수행하였다. 예측은 bace-env의 PyTorch 2.3.0+cpu 환경에서 실행되었으므로, 본 단계의 GNN 추론은 GPU가 아니라 CPU 추론이다(SSOT: stage2_bace1_3gnn.device=cpu)."
+    },
+    {
+      "comment_id": "7",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:43:00Z",
+      "comment_text": "‘Youden J 최대화 임계값’으로 바꿔",
+      "paragraph_index": 102,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "참고 Youden J",
+      "paragraph_context": "참고 Youden J"
+    },
+    {
+      "comment_id": "8",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:36:00Z",
+      "comment_text": "평균 KS 거리가 선별 단계마다 지속적으로 감소한 것은 아니므로 단조롭게 개선되었다는 해석을 수정할 것. 초기 BACE1 후보군 대비 최종 후보군의 CNS 승인 약물 분포 유사성이 전반적으로 증가했으나, 모든 단계와 항목에서 일관된 개선이 나타난 것은 아니라고 설명할 것.그리고 이봉성이라는 말보다 좀 더 자연스러운 말 써줘.",
+      "paragraph_index": 149,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "4.5 7개 코호트 52항목 분포와 CNS 정렬도, PAMPA_NCATS 이봉성",
+      "paragraph_context": "4.5 7개 코호트 52항목 분포와 CNS 정렬도, PAMPA_NCATS 이봉성"
+    },
+    {
+      "comment_id": "9",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:37:00Z",
+      "comment_text": "306종은 5HU1과 4DJV 양쪽에서 선정된 교집합이 아니라 5HU1 도킹 이후 4DJV 교차도킹 대상으로 선정된 후보군임. 원본 선별 로직을 재확인하고 본문과 표 4의 교집합 표현을 수정할 것.",
+      "paragraph_index": 166,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "5.4 Gate 3: Selection/Lockbox 120종 판별력과 Option C 185종 도출",
+      "paragraph_context": "5.4 Gate 3: Selection/Lockbox 120종 판별력과 Option C 185종 도출"
+    },
+    {
+      "comment_id": "10",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:47:00Z",
+      "comment_text": "‘결합 친화도에 대한 계산적 예측 지표’로 바꿔",
+      "paragraph_index": 167,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "실험 pKi/pIC50의 근사치",
+      "paragraph_context": "Gate 3은 실제로 후보를 골라내는 기준(selection)과, 외부 스캐폴드 홀드아웃인 lockbox 120종에서의 판별력을 함께 확인한 단계이다. 5HU1_ASP93m_ASP289H의 CNNaffinity는 selection ROC-AUC 0.6322, lockbox ROC-AUC 0.6267(95% CI 0.5274~0.7249), Spearman ρ 0.2277, Youden 임계값 pK 7.0073이었다. 4DJV_aligned_ASP93H_ASP289m의 CNNaffinity는 selection ROC-AUC 0.5983, lockbox ROC-AUC 0.656, Spearman ρ 0.262, Youden 임계값 pK 6.7674였다. 두 상태 모두 lockbox AUC가 0.627과 0.656으로, 무작위 추측(0.5)보다는 높지만 단독 확정에는 부족한 중등도 변별력이다. 즉 CNNaffinity는 실험 pKi/pIC50의 근사치일 뿐, 생화학적 효소 실험 검증이 반드시 필요하다."
+    },
+    {
+      "comment_id": "11",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:38:00Z",
+      "comment_text": "Joint Pareto P3의 84.5%에 대한 분자와 분모 및 비교 대상 집단을 명확히 설명할 것. 해당 비율만으로 공동 Pareto 방식이 더 안정적이거나 유리하다고 단정하지 말 것.",
+      "paragraph_index": 198,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "6.2 신규성 평가: 비교 참조 데이터베이스 범위 내 중복 0건",
+      "paragraph_context": "6.2 신규성 평가: 비교 참조 데이터베이스 범위 내 중복 0건"
+    },
+    {
+      "comment_id": "12",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:38:00Z",
+      "comment_text": "GNN 평균 확률을 GNN 평균 예측 점수로 수정할 것. 실제 강화학습 보상 함수에 포함된 항목과 생성 후 별도로 평가한 항목도 원본 설정 파일을 대조하여 구분할 것.",
+      "paragraph_index": 201,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "6.3 In-Loop 2D 보상 지표와 Out-of-Loop 3D 도킹 평가의 분리",
+      "paragraph_context": "6.3 In-Loop 2D 보상 지표와 Out-of-Loop 3D 도킹 평가의 분리"
+    },
+    {
+      "comment_id": "13",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:38:00Z",
+      "comment_text": "Joint Pareto P3의 84.5%에 대한 분자와 분모 및 비교 대상 집단을 명확히 설명할 것. 해당 비율만으로 공동 Pareto 방식이 더 안정적이거나 유리하다고 단정하지 말 것.",
+      "paragraph_index": 203,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "6.4 단계 비교와 다중검정·스캐폴드 군집 보정 결과",
+      "paragraph_context": "6.4 단계 비교와 다중검정·스캐폴드 군집 보정 결과"
+    },
+    {
+      "comment_id": "14",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:39:00Z",
+      "comment_text": "REINVENT4 462종의 warning_unreliable_reg_extrapolation 23.4% 및 통합 647종의 27.2%가 실제 원본 데이터에서 확인되는지 검증할 것. 경고 열 누락이나 결측값을 정상값으로 처리하지 않았는지 확인할 것.",
+      "paragraph_index": 288,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "8.1 적용 가능 영역(AD)의 한계",
+      "paragraph_context": "8.1 적용 가능 영역(AD)의 한계"
+    },
+    {
+      "comment_id": "15",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:51:00Z",
+      "comment_text": "낮은 판별력과 높은 경고율을 구분하여 설명해줘",
+      "paragraph_index": 293,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "이는 ADMET DILI lockbox AUC 0.579의 과다 양성 편향을 포함한 수치",
+      "paragraph_context": "안전성 측면에서는 DILI ≥ 0.5 경고율이 통합 647종에서 93.7%(Tier C1 146종에서 94.5%)로 높고, 이는 ADMET DILI lockbox AUC 0.579의 과다 양성 편향을 포함한 수치이므로 해석 시 주의해야 한다. hERG ≥ 0.50 비율은 통합 647종 61.2%, Tier C1 51.4%였다. 또한 미지정 입체중심을 가진 키랄 플래그 화합물이 통합 647종 중 67종(10.4%), Tier C1 146종 중 24종(16.4%) 있어, 합성 전 거울상이성질체 분할과 확인이 필요하다. 선택성 측면에서는 BACE2나 Cathepsin D·E 등 상동 효소에 대한 선택성 평가가 본 연구에서 수행되지 않았으므로, 후속 단계에서 반드시 다뤄야 한다."
+    },
+    {
+      "comment_id": "16",
+      "author": "DS",
+      "initials": "D",
+      "date": "2026-12-16T13:49:00Z",
+      "comment_text": "‘입체이성질체의 구조 확인 및 개별 평가’로 바꿔",
+      "paragraph_index": 293,
+      "nearest_heading": "(문서 서두 / 제목)",
+      "anchored_text": "거울상이성질체 분할과 확인",
+      "paragraph_context": "안전성 측면에서는 DILI ≥ 0.5 경고율이 통합 647종에서 93.7%(Tier C1 146종에서 94.5%)로 높고, 이는 ADMET DILI lockbox AUC 0.579의 과다 양성 편향을 포함한 수치이므로 해석 시 주의해야 한다. hERG ≥ 0.50 비율은 통합 647종 61.2%, Tier C1 51.4%였다. 또한 미지정 입체중심을 가진 키랄 플래그 화합물이 통합 647종 중 67종(10.4%), Tier C1 146종 중 24종(16.4%) 있어, 합성 전 거울상이성질체 분할과 확인이 필요하다. 선택성 측면에서는 BACE2나 Cathepsin D·E 등 상동 효소에 대한 선택성 평가가 본 연구에서 수행되지 않았으므로, 후속 단계에서 반드시 다뤄야 한다."
+    }
+  ]
+}

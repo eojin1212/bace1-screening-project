@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-15T03:00:00Z",
+  "policy": "All downstream report generation (including future skill/ and Solar Pro 4) MUST read priority_1_ssot_remediation FIRST. Original stage files in priority_2_stage_evidence are preserved unmodified for audit provenance; whenever any historical erratum conflicts with priority_1, priority_1 governs.",
+  "priority_1_ssot_remediation": {
+    "master_tables": {
+      "unified_647_audited": "experiment/final_audit_remediation/tables/final_unified_647_candidates_audited.tsv",
+      "unified_tierC1_146_audited": "experiment/final_audit_remediation/tables/final_unified_tierC1_146_audited.tsv",
+      "unified_tierC2_501_audited": "experiment/final_audit_remediation/tables/final_unified_tierC2_501_audited.tsv",
+      "untested_645_audited": "experiment/final_audit_remediation/tables/final_untested_645_candidates_audited.tsv",
+      "known_bace1_rediscoveries_2": "experiment/final_audit_remediation/tables/known_bace1_experimental_rediscoveries_2.tsv",
+      "denovo_462_schema_harmonized": "experiment/final_audit_remediation/tables/final_denovo_462_schema_harmonized.tsv.gz"
+    },
+    "statistics_fdr_and_cluster": {
+      "stage_matched_effect_sizes_fdr": "experiment/final_audit_remediation/statistics/stage_matched_effect_sizes_fdr_corrected.tsv",
+      "scaffold_cluster_sensitivity": "experiment/final_audit_remediation/statistics/scaffold_cluster_adjusted_sensitivity.tsv",
+      "untested_only_sensitivity": "experiment/final_audit_remediation/statistics/untested_only_sensitivity_check.tsv"
+    },
+    "errata_and_audit_reports": {
+      "errata_and_scientific_addendum": "experiment/final_audit_remediation/docs/errata_and_scientific_addendum.md",
+      "final_research_audit": "experiment/final_research_audit.md",
+      "final_research_audit_resolution": "experiment/final_research_audit_resolution.md",
+      "changelog_manifest": "experiment/final_audit_remediation/changelog_manifest.json"
+    },
+    "reproducibility": {
+      "docker_and_environment_manifest": "experiment/final_audit_remediation/reproducibility/docker_and_environment_manifest.json",
+      "release_assets_manifest": "experiment/final_audit_remediation/reproducibility/release_assets_manifest.json",
+      "portable_pymol_chembl_rep4": "experiment/final_audit_remediation/reproducibility/portable_configs/pymol/inspect_chembl_rep4_in_pymol_portable.pml",
+      "portable_pymol_denovo_rep4": "experiment/final_audit_remediation/reproducibility/portable_configs/pymol/inspect_denovo_rep4_in_pymol_portable.pml",
+      "resolve_portable_configs_script": "experiment/final_audit_remediation/reproducibility/resolve_portable_configs.py",
+      "lockfiles": {
+        "bace_env": "experiment/final_audit_remediation/reproducibility/requirements_bace_env.txt",
+        "admet_gpu_env": "experiment/final_audit_remediation/reproducibility/requirements_admet_gpu_env.txt",
+        "reinvent4_gpu_env": "experiment/final_audit_remediation/reproducibility/requirements_reinvent4_gpu_env.txt"
+      }
+    },
+    "visualizations_300dpi_stamped": {
+      "chembl_rep4_combined_plate": "experiment/final_audit_remediation/visualizations_300dpi/representative_4_combined_plate.png",
+      "chembl_tierC1_43_grid": "experiment/final_audit_remediation/visualizations_300dpi/tierC1_core_43_grid.png",
+      "chembl_flagship12_rescue4_grid": "experiment/final_audit_remediation/visualizations_300dpi/tierC1_flagship12_and_rescue4_grid.png",
+      "denovo_flagship_rescued_grid": "experiment/final_audit_remediation/visualizations_300dpi/denovo_flagship_and_rescued_grid.png",
+      "denovo_tierC1_top40_grid": "experiment/final_audit_remediation/visualizations_300dpi/denovo_tierC1_top40_grid.png",
+      "denovo_trackC_tierC1_grid": "experiment/final_audit_remediation/visualizations_300dpi/denovo_trackC_pure_denovo_tierC1_grid.png"
+    }
+  },
+  "priority_2_stage_evidence": {
+    "funnel_summaries_json": {
+      "stage1_ro5": "experiment/chembl_ro5_filter_summary.json",
+      "stage2_bace_extval": "experiment/chembl_bace_external_validation_summary.json",
+      "stage2_bace_full_screen": "experiment/bace_full_prediction_summary.json",
+      "stage3_admet_pilot_benchmark": "experiment/admet_pilot_benchmark_summary.json",
+      "stage3_admet_optimization": "experiment/admet_optimization_validation.json",
+      "stage4_admet_extval": "experiment/admet_external_validation/admet_external_validation_summary.json",
+      "stage4_admet_tier_selection": "experiment/bace_admet_tier_selection_summary.json",
+      "stage5_admet_52_dist": "experiment/admet_52_distribution_analysis/admet_52_analysis_summary.json",
+      "stage6_gate1_redocking": "experiment/docking_prep/gate1_redocking/gate1_redocking_summary.json",
+      "stage6_gate1_followup": "experiment/docking_prep/gate1_redocking/gate1_followup_summary.json",
+      "stage6_gate2_gate3": "experiment/docking_prep/gate3_results/gate2_gate3_validation_summary.json",
+      "stage7_chembl_5hu1": "experiment/tier1_docking_5HU1_ASP289H/tier1_5HU1_ASP289H_summary.json",
+      "stage8_chembl_4djv": "experiment/tier1_crossdock_4DJV/tier1_4DJV_crossdock_summary.json",
+      "stage8_chembl_optionC_185": "experiment/final_candidates_optionC/final_candidates_integrity_summary.json",
+      "stage9_reinvent4_priors": "experiment/reinvent4_expansion/manifests/priors_sha256_manifest.json",
+      "stage9_reinvent4_bridge": "experiment/reinvent4_expansion/manifests/scoring_bridge_verification.json",
+      "stage9_reinvent4_production": "experiment/reinvent4_expansion/evaluation/integrated_production_summary.json",
+      "stage10_denovo_5hu1": "experiment/reinvent4_expansion/docking_5HU1_ASP289H/denovo_5HU1_ASP289H_summary.json",
+      "stage10_denovo_4djv": "experiment/reinvent4_expansion/crossdock_4DJV/denovo_4DJV_union601_summary.json",
+      "stage10_denovo_optionC_462": "experiment/reinvent4_expansion/final_denovo_optionC/final_denovo_optionC_integrity_and_stats.json"
+    },
+    "publication_figures_300dpi": {
+      "fig1_admet_spotlight": "experiment/admet_52_distribution_analysis/figures/fig_S1_core_admet_spotlight.png",
+      "fig2_admet_cns_alignment": "experiment/admet_52_distribution_analysis/figures/fig_S2_filtering_shift_and_cns_alignment.png",
+      "fig3_admet_bimodality": "experiment/admet_52_distribution_analysis/figures/fig_S3_bimodality_valleys_and_outliers.png",
+      "fig4_chembl185_landscape": "experiment/final_candidates_optionC/visualizations/optionC_185_landscape_summary.png",
+      "fig5_chembl_rep4_plate": "experiment/final_audit_remediation/visualizations_300dpi/representative_4_combined_plate.png",
+      "fig6_rl_learning_curves": "experiment/reinvent4_expansion/figures/fig_P1_rl_learning_curves_and_track_efficiency.png",
+      "fig7_chemspace_pca_scaffolds": "experiment/reinvent4_expansion/figures/fig_P2_chemical_space_expansion_pca_and_scaffolds.png",
+      "fig8_denovo_5hu1_docking": "experiment/reinvent4_expansion/figures/fig_D1_denovo_5hu1_docking_analysis.png",
+      "fig9_denovo_4djv_landscape": "experiment/reinvent4_expansion/final_denovo_optionC/visualizations/fig_F1_denovo_5hu1_vs_4djv_crossdock_landscape.png",
+      "fig10_stage_effect_sizes_pareto": "experiment/reinvent4_expansion/final_denovo_optionC/visualizations/fig_F2_stage_matched_comparison_and_effect_sizes.png",
+      "fig11_denovo_rep4_plate": "experiment/reinvent4_expansion/final_denovo_optionC/visualizations/fig_F3_denovo_top4_representative_binding_plate.png"
+    }
+  },
+  "verified_canonical_counts": {
+    "chembl_raw_rows": 2897819,
+    "chembl_ro5_3of4": 2501910,
+    "bace1_2of3_nonbenchmark": 419865,
+    "admet_mandatory_qualified": 21724,
+    "chembl_tier1": 4367,
+    "chembl_tier2": 17357,
+    "chembl_4djv_union": 306,
+    "chembl_optionC_total": 185,
+    "chembl_tierC1": 43,
+    "chembl_tierC2": 142,
+    "reinvent4_unique_strict_novel": 25795,
+    "reinvent4_tier1": 2758,
+    "reinvent4_4djv_union": 601,
+    "reinvent4_optionC_total": 462,
+    "reinvent4_tierC1": 103,
+    "reinvent4_tierC2": 359,
+    "unified_final_total": 647,
+    "unified_tierC1": 146,
+    "unified_tierC2": 501,
+    "unified_untested_candidates": 645,
+    "unified_known_bace1_rediscoveries": 2,
+    "unified_nonisomeric_murcko_scaffolds": 318,
+    "unified_tierC1_nonisomeric_murcko_scaffolds": 86
+  },
+  "superseded_errata_guardrails": [
+    "Docking seed is 20261213 across all scripts and JSON logs (ignore typo 'seed=42' on line 8 of final_denovo_optionC_report.md).",
+    "ChEMBL Option C 185 includes 2 known human BACE1 inhibitors (CHEMBL3946221 IC50=8.0 nM [calibration split], CHEMBL3965121 IC50=176.6-177.0 nM [blind 4DJV rescue, Rep #4]); report 645 untested + 2 retrospective rediscoveries = 647.",
+    "Standardized non-isomeric Murcko scaffolds for combined 647 = 318 (146 ChEMBL + 172 DeNovo-new, 68 shared); do NOT cite raw string union 322.",
+    "Tier C1 Max 2-State CNNaffinity (raw p=0.0352) does NOT survive BH-FDR (q_within=0.659) or scaffold clustering (p=0.156); describe as non-significant small-effect trend.",
+    "Option C QED (p_scaf=0.893), 5HU1 LLE (p_scaf=0.103), and hERG (p_scaf=0.247) disappear under scaffold-median clustering; 2-State Max CNNaff (delta=+0.273, q=7.63e-5) and 5HU1 CNNaff (delta=+0.252, q=1.71e-4) robustly survive.",
+    "Distinguish REINVENT4 In-Loop 2D reward metrics (GNN/BBB/AMES/hERG/QED) from independent Out-of-Loop 3D GNINA docking metrics (5HU1/4DJV CNNaffinity, Asp contacts, clash rescue)."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "release_tag_recommended": "v1.0-large-artifacts",
+  "created_utc": "2026-12-15T02:58:32.605132+00:00",
+  "excluded_from_public_release_with_reason": {
+    "experiment/reinvent4_expansion/inputs/chembl37_novelty_index.pkl.gz": "Contains DrugBank (CC BY-NC 4.0) derived InChIKey-14 & hashes; rebuild locally in ~2 min via experiment/reinvent4_expansion/scripts/build_novelty_index.py",
+    "experiment/reinvent4_expansion/priors/*.prior": "Official Zenodo DOI 10.5281/zenodo.15641297 assets (344 MB); download directly via scripts/fetch_external_assets.py",
+    "chembl_37_id_smiles.zip": "Official EMBL-EBI ChEMBL 37 source; download directly from EBI FTP via scripts/fetch_external_assets.py"
+  },
+  "assets": [
+    {
+      "filename": "chembl_ro5_unique.tsv",
+      "original_rel_path": "experiment/chembl_ro5_unique.tsv",
+      "bytes": 435015247,
+      "mb": 435.02,
+      "sha256": "a9a6e767db240d785b09f0d6c253177e3c2cbef57df68a692df19519e861fde2",
+      "license": "CC BY-SA 3.0 (ChEMBL 37 derived, 2,501,910 Ro5 3-of-4)"
+    },
+    {
+      "filename": "bace_full_predictions.tsv.gz",
+      "original_rel_path": "experiment/bace_full_predictions.tsv.gz",
+      "bytes": 202820533,
+      "mb": 202.82,
+      "sha256": "3e2595a273a6658156c702a8b0463511b0f34f6b470d0cc5d3c3107e18f5fcb9",
+      "license": "CC BY-SA 3.0 + Apache-2.0 (2,501,910 BACE1 3-GNN predictions)"
+    },
+    {
+      "filename": "bace_admet_full_predictions.tsv.gz",
+      "original_rel_path": "experiment/bace_admet_full_predictions.tsv.gz",
+      "bytes": 222244702,
+      "mb": 222.24,
+      "sha256": "553640adf0926931a3f4b14ee9b28457ea3dd0e018695a190748146c7784517b",
+      "license": "CC BY-SA 3.0 + MIT (419,865 ADMET-AI predictions; derived percentiles only, 0 DrugBank structures)"
+    },
+    {
+      "filename": "chembl_ro5_scaffold_counts.tsv",
+      "original_rel_path": "experiment/chembl_ro5_scaffold_counts.tsv",
+      "bytes": 43731677,
+      "mb": 43.73,
+      "sha256": "d5da149c35e8dc2afaa466aa4c615644da0d6f4bf1cc70fd03717b35ea7c0781",
+      "license": "CC BY-SA 3.0 (781,759 ChEMBL Ro5 cyclic Murcko scaffold counts)"
+    },
+    {
+      "filename": "tier1_5HU1_ASP289H_all_poses.sdf.gz",
+      "original_rel_path": "experiment/tier1_docking_5HU1_ASP289H/tier1_5HU1_ASP289H_all_poses.sdf.gz",
+      "bytes": 35521848,
+      "mb": 35.52,
+      "sha256": "9c13935745b44e54c4985c3967dd1b305d56dd3c33f865e9a63b8a43d3a9382f",
+      "license": "CC BY-SA 3.0 + CC0 (ChEMBL Tier 1 4,367 x 9-mode 5HU1 GNINA poses)"
+    },
+    {
+      "filename": "denovo_5HU1_ASP289H_all_poses.sdf.gz",
+      "original_rel_path": "experiment/reinvent4_expansion/docking_5HU1_ASP289H/denovo_5HU1_ASP289H_all_poses.sdf.gz",
+      "bytes": 27141768,
+      "mb": 27.14,
+      "sha256": "b17da75d514fb43a17d0a3ce72c7adec80ce3a29383800352285bdae272f1e74",
+      "license": "MIT / De Novo generated + CC0 (REINVENT4 Tier 1 2,758 x 9-mode 5HU1 poses)"
+    },
+    {
+      "filename": "denovo_integrated_all_novel.tsv.gz",
+      "original_rel_path": "experiment/reinvent4_expansion/evaluation/denovo_integrated_all_novel.tsv.gz",
+      "bytes": 19547818,
+      "mb": 19.55,
+      "sha256": "836db190ba28292e65294c4986b0d118ab88915c2a1d3ecc043a912f6d398858",
+      "license": "MIT / De Novo generated (25,795 strict-novel integrated REINVENT4 candidates)"
+    }
+  ]
+}
