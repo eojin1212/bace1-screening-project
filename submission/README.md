@@ -2,7 +2,7 @@
 
 ## 정본과 제출 선택
 
-사용자 확정 보고서는 `report/revisions/submission_final/final.md`, `final.docx`, `final.pdf`이며 PDF22쪽·본문11pt·그림8개·대표8종·문헌23편이다. 이 파일들은 더 수정하거나 재렌더링하지 않았다. 정본과 실제 그림8개의 해시는 `file_manifest.json`에 있다. 이번 준비는 **파일 선택 목록과 제외 규칙**을 만든 것이며 파일을 삭제·이동하거나 별도 복제 트리를 만들지 않았다. 최초 GitHub 업로드는 이후 사용자가 검증된 452개 checkout에서 수행했다(commit `7fe283c`).
+사용자 확정 보고서는 `report/revisions/submission_final/final.md`, `final.docx`, `final.pdf`이며 PDF22쪽·본문11pt·그림8개·대표8종·문헌23편이다. 이 파일들은 더 수정하거나 재렌더링하지 않았다. 정본과 실제 그림8개의 해시는 `file_manifest.json`에 있다. 이번 준비는 **파일 선택 목록과 제외 규칙**을 만든 것이며 파일을 삭제·이동하거나 별도 복제 트리를 만들지 않았다. 최초 GitHub 업로드는 검증된 452개 checkout에서 사용자가 수행했고(commit `7fe283c`), Skill v1.4.1 보완은 commit `5ac4335`로 반영했다.
 
 제출 대상은 정본3종, canonical `skill/bace1-screening-report/`, 원자료·기존 계산 결과·보존 자세, 실제 그림과 도구의 비교 자산, 모델/참조 CSV, 기존 렌더러·검증기·의존성·라이선스·이 문서들이다. `.opencode/skills`·`.agents/skills`는 같은 Skill의 로컬 미러이므로 제출에서 중복 제외한다. OpenCode는 `opencode.json`의 `skills.paths=["./skill"]`로 canonical Skill을 찾는다.
 
@@ -27,7 +27,7 @@
 GitHub 링크 + 이 Skill을 참고해서 보고서를 작성해 줘.
 ```
 
-Skill은 이 요청을 **실제 MD·DOCX·PDF 생성 요청**으로 처리한다. 저장소 요약이나 작성 계획만 제시하고 종료하지 않는다. Skill의 최우선 절차에 따라 근거 자료로 본문을 새로 작성하고 `report/reproduced/final.*`(이미 있으면 `report/reproduced/run_YYYYMMDD_HHMM/`)에 출력한다. 정본을 복사·덮어쓰지 않으며, 과거 오류·교정 지시·피드백 번호·AI 지시문·내부 작업 기록을 본문에 쓰지 않는다. 재현 시험 결과와 최초 지시의 한계는 [reproduction_test_record.md](reproduction_test_record.md)에 있다.
+Skill은 이 요청을 **실제 MD·DOCX·PDF 생성 요청**으로 처리한다. 저장소 요약이나 작성 계획만 제시하고 종료하지 않는다. GitHub 링크나 빈 폴더에서 시작한 경우 먼저 저장소를 별도 로컬 경로에 복제하거나 필수 파일(`SKILL.md`·근거 자료·그림 8개·`file_manifest.json`·`md_to_docx.py`·`requirements.txt`)을 확보하고, Python과 렌더링 환경을 사전 확인한다(무단 설치·임의 유료 서비스 사용·누락 렌더러 임의 작성 금지). 그다음 Skill의 최우선 절차에 따라 근거 자료로 본문을 새로 작성하고 `report/reproduced/final.*`(이미 있으면 `report/reproduced/run_YYYYMMDD_HHMM/`)에 MD·DOCX·PDF를 모두 생성한다. MD만 생성된 상태는 전체 보고서 생성 성공으로 판정하지 않으며 환경 제약과 미검증 항목을 사실대로 보고한다. 정본을 복사·덮어쓰지 않으며, 과거 오류·교정 지시·피드백 번호·AI 지시문·내부 작업 기록을 본문에 쓰지 않는다. 재현 시험 결과와 한계는 [reproduction_test_record.md](reproduction_test_record.md)에 있다.
 
 ## 설치와 별도 경로 렌더링
 

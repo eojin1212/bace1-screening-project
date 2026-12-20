@@ -1,5 +1,5 @@
 {
-  "status": "INITIAL_UPLOAD_7fe283c_SKILL_v1.4.1_UPDATE_PENDING_USER_PUSH",
+  "status": "UPLOAD_5ac4335_SKILL_v1.4.2_UPDATE_PENDING_USER_PUSH",
   "generated_utc": "2026-12-20T05:14:12.768837+00:00",
   "selection_method": ".gitignore evaluated using existing pathspec.GitIgnoreSpec; no Git initialization, staging, commit or upload",
   "approved_report": {
@@ -2133,8 +2133,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4390,
-      "sha256": "9f6d1b0f70e21928d1fe1b4bdae7d91a26a2c474e2389151f41fbd19a9fca51a",
+      "bytes": 4865,
+      "sha256": "51a0ddd2e00f8f494718592851eea28e0eae29d6e86bff2d2497b67368883da6",
       "role": "submission_or_reproducibility_support"
     },
     {
@@ -2553,8 +2553,8 @@
     },
     {
       "path": "skill/bace1-screening-report/references/data_contract_and_ssot.md",
-      "bytes": 7356,
-      "sha256": "7b77b0223fcd0fe1040ca037daf43c24350890da1cfeccbc91a74ed1aae5b234",
+      "bytes": 7425,
+      "sha256": "649e12902c63bbe43992c6d92aca17523f52339c0d14f1d9b9c19ba1af8caf08",
       "role": "canonical_skill"
     },
     {
@@ -2601,8 +2601,8 @@
     },
     {
       "path": "skill/bace1-screening-report/references/report_wide_writing_rules.md",
-      "bytes": 13085,
-      "sha256": "cc594d0336cb3db1561182f7d2efb90234246f1c0a64d2e88d453d206e0b6b04",
+      "bytes": 13253,
+      "sha256": "54feec3100ff834e445addefa557c4db902b05454e20bf2aa813436051852f14",
       "role": "canonical_skill"
     },
     {
@@ -2727,8 +2727,8 @@
     },
     {
       "path": "skill/bace1-screening-report/SKILL.md",
-      "bytes": 6772,
-      "sha256": "575967aab03fb8d80b3e69e57ae587eb58855c1edf61c202dd929faa7bb00b62",
+      "bytes": 9128,
+      "sha256": "69090b5acd36e9ed79ee34dac4ff818f0dfe6c8ef90002e3c9ea069f3b0928ea",
       "role": "canonical_skill"
     },
     {
@@ -2757,8 +2757,8 @@
     },
     {
       "path": "submission/README.md",
-      "bytes": 8079,
-      "sha256": "48ca3657632d68a5715985d35c3faf5f47b1ba5334b8893d16480de315780df2",
+      "bytes": 8674,
+      "sha256": "45ce4d01b52fd80fdd4a67a5e6ed14173ed78c8e8c48685898834d4e093f72bc",
       "role": "submission_or_reproducibility_support"
     },
     {
@@ -2769,8 +2769,8 @@
     },
     {
       "path": "submission/reproduction_test_record.md",
-      "bytes": 2806,
-      "sha256": "60c3869add28a69962b7c4a654ca4bc7443a9011fd17005fdc21346074be2769",
+      "bytes": 5591,
+      "sha256": "a82b08dff82aa558d149b30f5aec8110cacb6193a3fd57f17e1602a0e4620e7b",
       "role": "submission_or_reproducibility_support"
     }
   ],
@@ -6586,7 +6586,7 @@
       "reason": "local_helper_or_non_submission_root_file"
     }
   ],
-  "included_total_bytes": 150055730,
+  "included_total_bytes": 150062178,
   "excluded_total_bytes": 335715294,
   "note": "Included file list/totals omit this manifest itself to avoid a circular hash. Raw logs and local originals remain on disk. No physical staging copy or upload was performed.",
   "manifest_self": {
@@ -6633,5 +6633,44 @@
     ],
     "included_file_count_with_manifest": 453,
     "revised_skill_reproduction_tested": false
+  },
+  "post_upload_update_v142_20261220": {
+    "previous_commit": "5ac4335 (local checkout git log; Skill v1.4.1 pushed by user)",
+    "scope": "Skill v1.4.2 adds mandatory local repository acquisition, pre-check of required files/Python/rendering environment, and strict DOCX+PDF completion rule; records v1.4.1 partial-success test (MD only). Approved report, research data, figures, models and scripts unchanged.",
+    "updated_files": [
+      {
+        "path": "README.md",
+        "old_sha256": "9f6d1b0f70e21928d1fe1b4bdae7d91a26a2c474e2389151f41fbd19a9fca51a",
+        "new_sha256": "51a0ddd2e00f8f494718592851eea28e0eae29d6e86bff2d2497b67368883da6"
+      },
+      {
+        "path": "skill/bace1-screening-report/SKILL.md",
+        "old_sha256": "575967aab03fb8d80b3e69e57ae587eb58855c1edf61c202dd929faa7bb00b62",
+        "new_sha256": "69090b5acd36e9ed79ee34dac4ff818f0dfe6c8ef90002e3c9ea069f3b0928ea"
+      },
+      {
+        "path": "skill/bace1-screening-report/references/data_contract_and_ssot.md",
+        "old_sha256": "7b77b0223fcd0fe1040ca037daf43c24350890da1cfeccbc91a74ed1aae5b234",
+        "new_sha256": "649e12902c63bbe43992c6d92aca17523f52339c0d14f1d9b9c19ba1af8caf08"
+      },
+      {
+        "path": "skill/bace1-screening-report/references/report_wide_writing_rules.md",
+        "old_sha256": "cc594d0336cb3db1561182f7d2efb90234246f1c0a64d2e88d453d206e0b6b04",
+        "new_sha256": "54feec3100ff834e445addefa557c4db902b05454e20bf2aa813436051852f14"
+      },
+      {
+        "path": "submission/README.md",
+        "old_sha256": "48ca3657632d68a5715985d35c3faf5f47b1ba5334b8893d16480de315780df2",
+        "new_sha256": "45ce4d01b52fd80fdd4a67a5e6ed14173ed78c8e8c48685898834d4e093f72bc"
+      },
+      {
+        "path": "submission/reproduction_test_record.md",
+        "old_sha256": "60c3869add28a69962b7c4a654ca4bc7443a9011fd17005fdc21346074be2769",
+        "new_sha256": "a82b08dff82aa558d149b30f5aec8110cacb6193a3fd57f17e1602a0e4620e7b"
+      }
+    ],
+    "included_file_count_with_manifest": 453,
+    "v141_reproduction_test_status": "PARTIAL_SUCCESS_MD_ONLY_USER_REPORTED",
+    "v142_reproduction_tested": false
   }
 }

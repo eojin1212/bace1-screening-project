@@ -1,6 +1,6 @@
 # 데이터 계약 및 최우선 진실원천(SSOT) 참조 명세
 
-**확정 제출 지침 (2026-12-20, v1.4.0)**: 정본은 `report/revisions/submission_final/final.*`의 사용자 확정22쪽이다. 수정·재렌더링하지 않는다. 마지막8개 교정은 `final_submission_revision.md`의 확정 절을 따른다. 정본 자산 선택과 해시는 `submission/file_manifest.json`을 따른다. 새 보고서 작성은 명시적 요청 때 별도 경로에만 수행한다.
+**확정 제출 지침 (2026-12-20, v1.4.0)**: 정본은 `report/revisions/submission_final/final.*`의 사용자 확정22쪽이다. 수정·재렌더링하지 않는다. 마지막8개 교정은 `final_submission_revision.md`의 확정 절을 따른다. 정본 자산 선택과 해시는 `submission/file_manifest.json`을 따른다. 보고서 작성·재현 요청을 받으면 `SKILL.md`의 최우선 절차에 따라 별도 경로에 실제 MD·DOCX·PDF를 새로 생성한다.
 
 ## 1. 단일 진실원천(SSOT) 우선순위
 
